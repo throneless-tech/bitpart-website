@@ -1,0 +1,1 @@
+window.BITPART_CONFIG = {};

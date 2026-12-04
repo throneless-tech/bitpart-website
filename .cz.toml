@@ -1,0 +1,3 @@
+[tool.commitizen]
+version_scheme = "semver2"
+version_provider = "npm"
