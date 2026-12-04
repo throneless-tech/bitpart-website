@@ -1,30 +1,21 @@
+import { LOCALES } from "@/app/_i18n/locales";
+
 export const dynamic = "force-static";
 
+const PAGES = [
+  ["", "yearly", 1],
+  ["about/", "yearly", 0.9],
+  ["faq/", "monthly", 0.8],
+  ["tou-and-privacy/", "monthly", 0.7],
+];
+
 export default function sitemap() {
-  return [
-    {
-      url: "https://bitp.art",
+  return LOCALES.flatMap((locale) =>
+    PAGES.map(([path, changeFrequency, priority]) => ({
+      url: `https://bitp.art/${locale}/${path}`,
       lastModified: new Date(),
-      changeFrequency: "yearly",
-      priority: 1,
-    },
-    {
-      url: "https://bitp.art/about",
-      lastModified: new Date(),
-      changeFrequency: "yearly",
-      priority: 0.9,
-    },
-    {
-      url: "https://bitp.art/faq",
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: "https://bitp.art/tou-and-privacy",
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.7,
-    },
-  ];
+      changeFrequency,
+      priority,
+    })),
+  );
 }

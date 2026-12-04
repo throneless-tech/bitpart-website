@@ -1,10 +1,11 @@
 "use client";
+import { Trans } from "@lingui/react/macro";
 
 // base imports
 import React from "react";
 
 // fonts
-import { funnel, geistMono } from "./fonts";
+import { funnel, geistMono } from "@/app/fonts";
 
 // chakra ui imports
 import {
@@ -51,23 +52,29 @@ export default function Home() {
               marginTop={[2, 4, 0]}
               size="6xl"
             >
-              welcome to bitpart.
+              <Trans>welcome to bitpart.</Trans>
             </Heading>
             <Text marginTop={4}>
-              Bitpart is a one-to-many messaging tool that plugs into Signal. It
-              was designed with rights defenders, activists and journalists
-              operating in risky or repressive environments, and is intended for
-              anyone needing to communicate with a large network safely over
-              Signal.
+              <Trans>
+                Bitpart is a one-to-many messaging tool that plugs into Signal.
+                It was designed with rights defenders, activists and journalists
+                operating in risky or repressive environments, and is intended
+                for anyone needing to communicate with a large network safely
+                over Signal.
+              </Trans>
             </Text>
             <Text marginTop={2}>
-              It enables you to send secure, automated messages to a particular
-              community over Signal by creating your own bot. The bot can be
-              used for five different purposes, depending on your needs, all
-              while protecting the privacy of both the senders and recipients of
-              messages.
+              <Trans>
+                It enables you to send secure, automated messages to a
+                particular community over Signal by creating your own bot. The
+                bot can be used for five different purposes, depending on your
+                needs, all while protecting the privacy of both the senders and
+                recipients of messages.
+              </Trans>
             </Text>
-            <Text marginTop={8}>These formats include:</Text>
+            <Text marginTop={8}>
+              <Trans>These formats include:</Trans>
+            </Text>
             <List.Root listStyle="none" marginTop={4}>
               <List.Item>
                 <Text
@@ -76,23 +83,12 @@ export default function Home() {
                   className={geistMono.className}
                   textTransform="uppercase"
                 >
-                  Broadcast channel{" "}
+                  <Trans>Broadcast channel </Trans>
                 </Text>
-                <Text as="span" paddingLeft={3}>
-                  Send alerts and other information to many recipients at once
-                </Text>
-              </List.Item>
-              <List.Item marginTop={4}>
-                <Text
-                  as="span"
-                  borderRight={`1px solid ${color}`}
-                  className={geistMono.className}
-                  textTransform="uppercase"
-                >
-                  Tipline{" "}
-                </Text>
-                <Text as="span" paddingLeft={3}>
-                  Set up a channel to receive tips from anonymous senders
+                <Text as="span" paddingInlineStart={3}>
+                  <Trans>
+                    Send alerts and other information to many recipients at once
+                  </Trans>
                 </Text>
               </List.Item>
               <List.Item marginTop={4}>
@@ -102,23 +98,12 @@ export default function Home() {
                   className={geistMono.className}
                   textTransform="uppercase"
                 >
-                  Helpdesk{" "}
+                  <Trans>Tipline </Trans>
                 </Text>
-                <Text as="span" paddingLeft={3}>
-                  Set up a channel to receive questions and respond to them
-                </Text>
-              </List.Item>
-              <List.Item marginTop={4}>
-                <Text
-                  as="span"
-                  borderRight={`1px solid ${color}`}
-                  className={geistMono.className}
-                  textTransform="uppercase"
-                >
-                  eSim distribution{" "}
-                </Text>
-                <Text as="span" paddingLeft={3}>
-                  Distribute eSIMs to members of your community
+                <Text as="span" paddingInlineStart={3}>
+                  <Trans>
+                    Set up a channel to receive tips from anonymous senders
+                  </Trans>
                 </Text>
               </List.Item>
               <List.Item marginTop={4}>
@@ -128,28 +113,60 @@ export default function Home() {
                   className={geistMono.className}
                   textTransform="uppercase"
                 >
-                  VPN distribution{" "}
+                  <Trans>Helpdesk </Trans>
                 </Text>
-                <Text as="span" paddingLeft={3}>
-                  Distribute VPN codes to members of your community
+                <Text as="span" paddingInlineStart={3}>
+                  <Trans>
+                    Set up a channel to receive questions and respond to them
+                  </Trans>
+                </Text>
+              </List.Item>
+              <List.Item marginTop={4}>
+                <Text
+                  as="span"
+                  borderRight={`1px solid ${color}`}
+                  className={geistMono.className}
+                  textTransform="uppercase"
+                >
+                  <Trans>eSim distribution </Trans>
+                </Text>
+                <Text as="span" paddingInlineStart={3}>
+                  <Trans>Distribute eSIMs to members of your community</Trans>
+                </Text>
+              </List.Item>
+              <List.Item marginTop={4}>
+                <Text
+                  as="span"
+                  borderRight={`1px solid ${color}`}
+                  className={geistMono.className}
+                  textTransform="uppercase"
+                >
+                  <Trans>VPN distribution </Trans>
+                </Text>
+                <Text as="span" paddingInlineStart={3}>
+                  <Trans>
+                    Distribute VPN codes to members of your community
+                  </Trans>
                 </Text>
               </List.Item>
             </List.Root>
             <Box marginTop={10} textAlign="center">
-              <Text marginBottom={4}>Ready to go?</Text>
+              <Text marginBottom={4}>
+                <Trans>Ready to go?</Trans>
+              </Text>
               <Button
                 as="a"
                 colorPalette="purple"
                 href={dashboard ? `${dashboard}/signup` : "#"}
                 marginTop={4}
               >
-                Get started
+                <Trans>Get started</Trans>
               </Button>
               <Text marginTop={8} fontStyle="italic" textStyle="sm">
-                Email us if you have questions:{" "}
+                <Trans>Email us if you have questions:</Trans>{" "}
                 <ClientOnly>
                   <Link color={iconColor} href="mailto:contact@bitp.art">
-                    contact [at] bitp.art
+                    <Trans>contact [at] bitp.art</Trans>
                   </Link>
                 </ClientOnly>
               </Text>

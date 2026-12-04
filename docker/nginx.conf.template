@@ -17,6 +17,10 @@ server {
         return 301 ${DASHBOARD_URL}$request_uri;
     }
 
+    location ~ ^/(about|faq|tou-and-privacy)/?$ {
+        return 301 /en/$1/$is_args$args;
+    }
+
     location /_next/static/ {
         add_header Cache-Control "public, max-age=31536000, immutable";
     }

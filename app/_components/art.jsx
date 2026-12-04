@@ -5,7 +5,7 @@ export default function Art() {
     <Flex
       gap={4}
       justifyContent={["center"]}
-      marginLeft={[0, 4, 4, 20]}
+      marginInlineStart={[0, 4, 4, 20]}
       position="relative"
     >
       <Box
