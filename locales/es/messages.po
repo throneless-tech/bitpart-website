@@ -1,0 +1,1630 @@
+# Machine translation for testing only — replace before production.
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2026-12-07 01:08+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+"Language: es\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Plural-Forms: \n"
+
+#: app/[locale]/faq/page.js:1422
+msgid ", for those who wish to examine it."
+msgstr ", para quienes quieran examinarlo."
+
+#: app/[locale]/faq/page.js:1384
+msgid ", is a technology worker-cooperative specialized in building technology and providing digital security trainings for social justice oriented community organizations, activist groups, and non-profits."
+msgstr ", es una cooperativa de trabajadores tecnológicos especializada en desarrollar tecnología y ofrecer formaciones en seguridad digital a organizaciones comunitarias por la justicia social, grupos activistas y organizaciones sin ánimo de lucro."
+
+#: app/[locale]/faq/page.js:1178
+msgid ", which would allow you to host data on your own servers."
+msgstr ", que te permitiría alojar los datos en tus propios servidores."
+
+#: app/[locale]/faq/page.js:1299
+msgid ". Bot Creators can host data on their own servers."
+msgstr ". Los creadores de bots pueden alojar los datos en sus propios servidores."
+
+#: app/[locale]/faq/page.js:637
+msgid ". Once the bot is set up, all interactions take place over Signal."
+msgstr ". Una vez configurado el bot, todas las interacciones se producen a través de Signal."
+
+#: app/[locale]/faq/page.js:2185
+msgid ". We will respond within 48 hours on weekdays and aim to respond faster."
+msgstr ". Responderemos en un plazo de 48 horas en días laborables e intentaremos hacerlo antes."
+
+#: app/[locale]/faq/page.js:2238
+msgid "\"My Bots.\""
+msgstr "\"Mis bots\"."
+
+#: app/[locale]/faq/page.js:1954
+msgid "(Please see how to use passcodes.)"
+msgstr "(Consulta cómo usar los códigos de acceso)."
+
+#: app/[locale]/faq/page.js:1750
+msgid "(see below)"
+msgstr "(ver más abajo)"
+
+#: app/[locale]/faq/page.js:86
+msgid "<0>Admin:</0> An individual who has been given a bot passcode by a Bot Creator to manage the bot. An Admin is able to send out broadcast messages (broadcast bot) using their own Signal Account, or receive tips reported to a tipline or human support requests sent to a helpdesk, VPN or eSIM distribution, which are forwarded by the bot to the Admin’s Signal account."
+msgstr "<0>Administrador:</0> Una persona a la que un creador de bots ha dado el código de acceso de un bot para gestionarlo. Un administrador puede enviar mensajes de difusión (bot de difusión) desde su propia cuenta de Signal, o recibir denuncias enviadas a un buzón de denuncias o solicitudes de atención humana enviadas a un servicio de ayuda o a una distribución de VPN o eSIM, que el bot reenvía a la cuenta de Signal del administrador."
+
+#: app/[locale]/tou-and-privacy/page.js:585
+msgid "<0>Administrators:</0> Additional users who are able to send messages"
+msgstr "<0>Administradores:</0> Usuarios adicionales que pueden enviar mensajes"
+
+#: app/[locale]/tou-and-privacy/page.js:218
+msgid "<0>Bot Creators:</0> An individual, group or organization who have set up an account and create chatbots using Bitpart."
+msgstr "<0>Creadores de bots:</0> Una persona, grupo u organización que ha creado una cuenta y crea chatbots con Bitpart."
+
+#: app/[locale]/tou-and-privacy/page.js:576
+msgid "<0>Bot Creators:</0> An individual, group or organization who set up a Bitpart account and create chatbots using Bitpart."
+msgstr "<0>Creadores de bots:</0> Una persona, grupo u organización que crea una cuenta de Bitpart y crea chatbots con Bitpart."
+
+#: app/[locale]/tou-and-privacy/page.js:227
+msgid "<0>Bot Users:</0> The people who engage with a bot created by a Bitpart bot creator (for instance, they join a broadcast line, seek help from a helpdesk, report a tip to a tipline, seek to download eSIMs or VPNs distributed by a particular service). Bot Users may not be aware of Bitpart (though it should be clear to them that they are interacting with a bot)."
+msgstr "<0>Usuarios del bot:</0> Las personas que interactúan con un bot creado por un creador de bots de Bitpart (por ejemplo, se unen a un canal de difusión, piden ayuda a un servicio de ayuda, envían una denuncia a un buzón de denuncias o descargan eSIM o VPN distribuidas por un servicio concreto). Puede que los usuarios del bot no conozcan Bitpart (aunque debería quedarles claro que están hablando con un bot)."
+
+#: app/[locale]/tou-and-privacy/page.js:593
+msgid "<0>Bot Users:</0> The people who engage with a bot created by a Bitpart Bot Creator (for instance, they join a broadcast line, seek help from a helpdesk, report a tip to a tipline, seek to download eSIMs or VPNs distributed by a particular service). They should be told in their initial interaction with the bot that they are engaging with an automated system, but they are likely not aware of Bitpart."
+msgstr "<0>Usuarios del bot:</0> Las personas que interactúan con un bot creado por un creador de bots de Bitpart (por ejemplo, se unen a un canal de difusión, piden ayuda a un servicio de ayuda, envían una denuncia a un buzón de denuncias o descargan eSIM o VPN distribuidas por un servicio concreto). En su primera interacción con el bot se les debe decir que están hablando con un sistema automatizado, pero probablemente no conozcan Bitpart."
+
+#: app/[locale]/faq/page.js:99
+msgid "<0>Bot Users:</0> The people who engage with a bot created by a Bitpart Bot Creator or run by an Admin (for instance, they join a broadcast channel, seek help from a helpdesk, report a tip to a tipline, or seek to download the eSIMs or VPNs a Bot Creator is distributing). Your Bot Users may not be aware that you are using Bitpart as a tool to provide them these services, though they may be able to recognize that they are interacting with a bot."
+msgstr "<0>Usuarios del bot:</0> Las personas que interactúan con un bot creado por un creador de bots de Bitpart o gestionado por un administrador (por ejemplo, se unen a un canal de difusión, piden ayuda a un servicio de ayuda, envían una denuncia a un buzón de denuncias o descargan las eSIM o VPN que distribuye un creador de bots). Puede que los usuarios de tu bot no sepan que usas Bitpart como herramienta para ofrecerles estos servicios, aunque quizá se den cuenta de que están hablando con un bot."
+
+#: app/[locale]/faq/page.js:62
+msgid "<0>Bot:</0> A bot is the communications service you create when using the Bitpart messaging tool. The bot can incorporate automated messages, and is tailored to five different purposes currently available on the Bitpart platform: broadcast channel, tipline, helpdesk, eSIM distribution, and VPN distribution."
+msgstr "<0>Bot:</0> Un bot es el servicio de comunicación que creas al usar la herramienta de mensajería Bitpart. El bot puede incluir mensajes automáticos y está adaptado a cinco usos disponibles actualmente en la plataforma Bitpart: canal de difusión, buzón de denuncias, servicio de ayuda, distribución de eSIM y distribución de VPN."
+
+#: app/[locale]/faq/page.js:113
+msgid "<0>Broadcast channel:</0> A Bitpart bot that enables a Bot Creator or an Admin to send broadcast messages to many Signal accounts at once. The Bot Creator and Admin can do so anonymously from their own Signal accounts, with only the bot's Signal account (which relays the broadcast messages) visible to recipients."
+msgstr "<0>Canal de difusión:</0> Un bot de Bitpart que permite a un creador de bots o a un administrador enviar mensajes de difusión a muchas cuentas de Signal a la vez. El creador de bots y el administrador pueden hacerlo de forma anónima desde sus propias cuentas de Signal; los destinatarios solo ven la cuenta de Signal del bot (que reenvía los mensajes de difusión)."
+
+#: app/[locale]/faq/page.js:148
+msgid "<0>eSIM Distribution:</0> A Bitpart bot that distributes eSIMs to Bot Users. A Bot Creator or an Admin can also send personalized messages directly to the member when the support they need is beyond the scope of the automated responses available."
+msgstr "<0>Distribución de eSIM:</0> Un bot de Bitpart que distribuye eSIM a los usuarios del bot. Un creador de bots o un administrador también puede enviar mensajes personalizados directamente a la persona cuando la ayuda que necesita va más allá de las respuestas automáticas disponibles."
+
+#: app/[locale]/faq/page.js:1578
+msgid "<0>For Broadcast channel bots:</0> The passcode you receive at the end of the Bot creation process must be used by whoever will be sending the broadcast messages in order for the bot to work."
+msgstr "<0>Para bots de canal de difusión:</0> Quien vaya a enviar los mensajes de difusión debe usar el código de acceso que recibes al final del proceso de creación del bot para que el bot funcione."
+
+#: app/[locale]/faq/page.js:1588
+msgid "<0>For Tipline, helpdesk, VPN, and eSIM bots:</0> The passcode is optional to use. It allows for messages from Bot Users to be forwarded to another number (such as tips received via a tipline bot; or requests for extra support via the helpdesk, VPN, or eSIM bots). Forwarding may be particularly useful if you have multiple team members or if your bot has many people using it."
+msgstr "<0>Para bots de buzón de denuncias, servicio de ayuda, VPN y eSIM:</0> El código de acceso es opcional. Permite reenviar los mensajes de los usuarios del bot a otro número (como las denuncias recibidas por un buzón de denuncias, o las solicitudes de ayuda adicional en los bots de servicio de ayuda, VPN o eSIM). El reenvío puede ser especialmente útil si tienes varias personas en tu equipo o si mucha gente usa tu bot."
+
+#: app/[locale]/faq/page.js:125
+msgid "<0>Helpdesk:</0> A Bitpart bot that interacts via Signal with a Bot User seeking support, through a series of automated responses that the Bot Creator curates. A Bot Creator or an Admin can also send personalized messages directly to the member when the support they need is beyond the scope of the automated responses available."
+msgstr "<0>Servicio de ayuda:</0> Un bot de Bitpart que interactúa por Signal con un usuario del bot que busca ayuda, mediante una serie de respuestas automáticas que prepara el creador del bot. Un creador de bots o un administrador también puede enviar mensajes personalizados directamente a la persona cuando la ayuda que necesita va más allá de las respuestas automáticas disponibles."
+
+#: app/[locale]/tou-and-privacy/page.js:970
+msgid "<0>Important note:</0> As Bitpart relays messages between Bot Creators and Bot Users, data will be present in the Signal applications and any connected devices that they are using to engage with or run a Bitpart bot. Bitpart can delete from its servers that a conversation took place between a Bot User and a Bitpart chatbot. However, Bitpart is not able to control what data a Bot Creator’s device collects and processes, where and how a Bot Creator stores data, or to delete data from a Bot Creator’s device."
+msgstr "<0>Nota importante:</0> Como Bitpart reenvía mensajes entre creadores de bots y usuarios del bot, habrá datos en las aplicaciones de Signal y en los dispositivos vinculados que usen para interactuar con un bot de Bitpart o gestionarlo. Bitpart puede borrar de sus servidores el registro de que hubo una conversación entre un usuario del bot y un chatbot de Bitpart. Sin embargo, Bitpart no puede controlar qué datos recoge y procesa el dispositivo de un creador de bots, dónde y cómo guarda los datos un creador de bots, ni borrar datos del dispositivo de un creador de bots."
+
+#: app/[locale]/faq/page.js:1134
+msgid "<0>The Bitpart server acts as an “end” in Signal’s end-to-end encryption.</0> Messages are encrypted between your bot and anyone who messages it (as all Signal messages are). In order for Bitpart to work, the bot connects to your Signal account as a linked device."
+msgstr "<0>El servidor de Bitpart actúa como un “extremo” en el cifrado de extremo a extremo de Signal.</0> Los mensajes se cifran entre tu bot y cualquier persona que le escriba (como todos los mensajes de Signal). Para que Bitpart funcione, el bot se conecta a tu cuenta de Signal como dispositivo vinculado."
+
+#: app/[locale]/faq/page.js:137
+msgid "<0>Tipline:</0> A Bitpart bot that allows anyone with a Signal account to report a tip. The tip is received in the form of a Signal message sent to the Signal account that was used to create the bot, with the option for tips to be forwarded to Bot Creators and Admins."
+msgstr "<0>Buzón de denuncias:</0> Un bot de Bitpart que permite a cualquier persona con una cuenta de Signal enviar una denuncia. La denuncia se recibe como un mensaje de Signal enviado a la cuenta de Signal con la que se creó el bot, con la opción de reenviar las denuncias a los creadores de bots y a los administradores."
+
+#: app/[locale]/faq/page.js:159
+msgid "<0>VPN Distribtuion:</0> Bitpart bot that distributes VPN codes to Bot Users. A Bot Creator or an Admin can also send personalized messages directly to the member when the support they need is beyond the scope of the automated responses available."
+msgstr "<0>Distribución de VPN:</0> Bot de Bitpart que distribuye códigos VPN a los usuarios del bot. Un creador de bots o un administrador también puede enviar mensajes personalizados directamente a la persona cuando la ayuda que necesita va más allá de las respuestas automáticas disponibles."
+
+#: app/[locale]/faq/page.js:1067
+msgid "<0>We appreciate your support</0> to help us run Bitpart."
+msgstr "<0>Agradecemos tu apoyo</0> para ayudarnos a mantener Bitpart."
+
+#: app/[locale]/faq/page.js:842
+msgid "1- way communication only"
+msgstr "Solo comunicación en un sentido"
+
+#: app/[locale]/faq/page.js:901
+msgid "2-way communication, automated responses to frequently asked questions"
+msgstr "Comunicación en ambos sentidos, respuestas automáticas a preguntas frecuentes"
+
+#: app/[locale]/faq/page.js:874
+msgid "2-way communication, but its role is mostly to receive information from your Bot Users Users"
+msgstr "Comunicación en ambos sentidos, pero su función es sobre todo recibir información de los usuarios de tu bot"
+
+#: app/[locale]/faq/page.js:712
+msgid "A Bot Creator can set up forwarding so that the tips received by a tipline bot are forwarded to Admins' Signal accounts. A Bot Creator shares a passcode to the team member they want to make an Admin, who in turn sends the passcode over Signal to the tipline bot Signal account. The tipline bot then recognizes that team member as an Admin. All Admins receive incoming tips directly to their own Signal account. If a tip sender opts in to be contacted, their contact information will be forwarded too."
+msgstr "Un creador de bots puede configurar el reenvío para que las denuncias que recibe un buzón de denuncias se reenvíen a las cuentas de Signal de los administradores. El creador de bots comparte un código de acceso con la persona del equipo que quiere hacer administradora, que a su vez envía el código por Signal a la cuenta de Signal del buzón de denuncias. El bot reconoce entonces a esa persona como administradora. Todos los administradores reciben las denuncias directamente en su propia cuenta de Signal. Si quien envía la denuncia acepta que le contacten, también se reenviarán sus datos de contacto."
+
+#: app/[locale]/faq/page.js:1803
+msgid "A person receiving messages from a Bitpart bot can delete conversations from Bitpart by entering \"Delete\" at any time and following the instructions (typically, they will simply be asked to confirm and enter \"Delete\" again). This deletes the record of there being a conversation from Bitpart's servers, but does not delete any data from either the bot's Signal account or the recipient's Signal account."
+msgstr "Una persona que recibe mensajes de un bot de Bitpart puede borrar conversaciones de Bitpart escribiendo \"Borrar\" en cualquier momento y siguiendo las instrucciones (normalmente solo se le pedirá que lo confirme escribiendo \"Borrar\" otra vez). Esto borra de los servidores de Bitpart el registro de que hubo una conversación, pero no borra ningún dato de la cuenta de Signal del bot ni de la del destinatario."
+
+#: app/[locale]/about/page.js:54
+msgid "About us"
+msgstr "Quiénes somos"
+
+#: app/_components/header.js:47
+msgid "About Us"
+msgstr "Quiénes somos"
+
+#: app/[locale]/tou-and-privacy/page.js:95
+#: app/[locale]/tou-and-privacy/page.js:281
+msgid "Acceptable Behavior"
+msgstr "Comportamiento aceptable"
+
+#: app/[locale]/tou-and-privacy/page.js:100
+#: app/[locale]/tou-and-privacy/page.js:329
+msgid "Account"
+msgstr "Cuenta"
+
+#: app/[locale]/tou-and-privacy/page.js:687
+msgid "Account information, including username, and an (optional) email address."
+msgstr "Información de la cuenta, incluido el nombre de usuario y un correo electrónico (opcional)."
+
+#: app/[locale]/faq/page.js:653
+msgid "Accounts on the Bitpart platform are intended for individuals. There is currently no way to connect accounts and share bots across a team (though this is something we are considering for the future)."
+msgstr "Las cuentas de la plataforma Bitpart son individuales. De momento no es posible conectar cuentas ni compartir bots entre un equipo (aunque lo estamos valorando para el futuro)."
+
+#: app/[locale]/tou-and-privacy/page.js:192
+#: app/[locale]/tou-and-privacy/page.js:1169
+msgid "Acknowledgements"
+msgstr "Agradecimientos"
+
+#: app/[locale]/faq/page.js:1941
+msgid "After connecting the Signal account to your bot when creating your bot, you will use passcodes to send out broadcast messages from your own Signal account (in the case of a broadcast bot) or receive tips and support requests that Bitpart will forward to your own Signal account."
+msgstr "Después de conectar la cuenta de Signal al crear tu bot, usarás códigos de acceso para enviar mensajes de difusión desde tu propia cuenta de Signal (en el caso de un bot de difusión) o para recibir las denuncias y solicitudes de ayuda que Bitpart reenviará a tu propia cuenta de Signal."
+
+#: app/[locale]/faq/page.js:1768
+msgid "Alternatively, if you want multiple people on a team to view bot messages but don't necessarily want messages forwarded, you may want to consider linking a desktop or iPad version of Signal instead of using the passcode. This would involve using the linked device to see the messages that are being sent and received by the bot. You will then be able to see which devices are linked to the primary device in the Signal account settings, giving greater overview. Guidance on how to link a device can be found in Signal's support pages:"
+msgstr "Si quieres que varias personas de un equipo vean los mensajes del bot pero no quieres necesariamente que se reenvíen, puedes vincular una versión de Signal para escritorio o iPad en lugar de usar el código de acceso. Así usarías el dispositivo vinculado para ver los mensajes que el bot envía y recibe. Podrás ver qué dispositivos están vinculados al dispositivo principal en los ajustes de la cuenta de Signal, lo que te da más control. Encontrarás cómo vincular un dispositivo en las páginas de ayuda de Signal:"
+
+#: app/[locale]/faq/page.js:1765
+msgid "Alternatives to passcode: linking devices"
+msgstr "Alternativas al código de acceso: vincular dispositivos"
+
+#: app/[locale]/faq/page.js:77
+msgid "An individual who has an account on"
+msgstr "Una persona que tiene una cuenta en"
+
+#: app/[locale]/tou-and-privacy/page.js:693
+msgid "An optional phone number associated with a bot (i.e. the number a Bot User will message)."
+msgstr "Un número de teléfono opcional asociado a un bot (es decir, el número al que escribirá un usuario del bot)."
+
+#: app/[locale]/faq/page.js:1398
+msgid "and"
+msgstr "y"
+
+#: app/[locale]/faq/page.js:83
+msgid "and can create, edit, and delete bots."
+msgstr "y puede crear, editar y borrar bots."
+
+#: app/[locale]/faq/page.js:1620
+msgid "and identifying your bot."
+msgstr "e identificar tu bot."
+
+#: app/[locale]/tou-and-privacy/page.js:1030
+msgid "As a tool designed to be used with Signal, Bitpart works to follow Signal’s privacy policies and standards while developing our own policies to better safeguard your data."
+msgstr "Como herramienta diseñada para usarse con Signal, Bitpart procura seguir las políticas y estándares de privacidad de Signal, a la vez que desarrolla sus propias políticas para proteger mejor tus datos."
+
+#: app/[locale]/faq/page.js:1419
+#: app/[locale]/faq/page.js:1529
+msgid "available on Github"
+msgstr "disponible en Github"
+
+#: app/[locale]/tou-and-privacy/page.js:1122
+msgid "Based on your jurisdiction, you may also have the right to lodge a complaint with your local supervisory authority, if you feel your rights have been infringed. You can find a list of the current EU/EEA supervisory authorities here: <0>https://www.edpb.europa.eu/about-edpb/about-edpb/members_en</0> and the UK authority here: <1>https://ico.org.uk</1>."
+msgstr "Según tu jurisdicción, también puedes tener derecho a presentar una reclamación ante tu autoridad de control local si crees que se han vulnerado tus derechos. Puedes encontrar una lista de las autoridades de control de la UE/EEE aquí: <0>https://www.edpb.europa.eu/about-edpb/about-edpb/members_en</0> y la autoridad del Reino Unido aquí: <1>https://ico.org.uk</1>."
+
+#: app/[locale]/tou-and-privacy/page.js:749
+msgid "Basis"
+msgstr "Base jurídica"
+
+#: app/[locale]/faq/page.js:80
+#: app/[locale]/faq/page.js:634
+msgid "bitp.art"
+msgstr "bitp.art"
+
+#: app/_components/header.js:68
+msgid "Bitpart"
+msgstr "Bitpart"
+
+#: app/[locale]/tou-and-privacy/page.js:664
+msgid "Bitpart allows people to create bots over Signal. One of the benefits of Signal is end-to-end encryption, so that message content is secured and only visible to the sender and receiver. Bitpart works by relaying messages. It acts as an “end” point. When a message is sent by a person on Signal using a Bitpart chatbot, it is received by Bitpart, before relaying the message on. Message contents are therefore ‘opened’ by the Bitpart server. This is momentary, as once the message is relayed on, the message content is not stored."
+msgstr "Bitpart permite crear bots en Signal. Una de las ventajas de Signal es el cifrado de extremo a extremo, que protege el contenido de los mensajes para que solo lo vean quien envía y quien recibe. Bitpart funciona reenviando mensajes. Actúa como un “extremo”. Cuando una persona envía un mensaje por Signal a un chatbot de Bitpart, Bitpart lo recibe antes de reenviarlo. Por tanto, el servidor de Bitpart “abre” el contenido de los mensajes. Es algo momentáneo, ya que una vez reenviado el mensaje, su contenido no se guarda."
+
+#: app/[locale]/tou-and-privacy/page.js:176
+#: app/[locale]/tou-and-privacy/page.js:1027
+msgid "Bitpart and Signal"
+msgstr "Bitpart y Signal"
+
+#: app/[locale]/tou-and-privacy/page.js:1060
+msgid "Bitpart believes in upholding and protecting your data rights."
+msgstr "Bitpart cree en defender y proteger tus derechos sobre tus datos."
+
+#: app/[locale]/faq/page.js:549
+msgid "Bitpart can be used by individuals and organizations to set up a broadcast channel, a helpdesk or a tipline, or to distribute VPNs or eSIMs to members of their network."
+msgstr "Personas y organizaciones pueden usar Bitpart para crear un canal de difusión, un servicio de ayuda o un buzón de denuncias, o para distribuir VPN o eSIM entre las personas de su red."
+
+#: app/[locale]/faq/page.js:788
+msgid "Bitpart currently offers 5 different bots: broadcast channel, helpdesk, tipline, VPN distribution, and eSIM distribution. These are tailored to specific uses, and offer the following features:"
+msgstr "Bitpart ofrece actualmente 5 bots distintos: canal de difusión, servicio de ayuda, buzón de denuncias, distribución de VPN y distribución de eSIM. Están adaptados a usos concretos y ofrecen estas funciones:"
+
+#: app/[locale]/about/page.js:78
+msgid "Bitpart has been made possible through a grant and support from the Open Technology Fund (OTF), which in turn receives funding from the US government. You can read more about OTF's funding <0>here</0>. Many privacy-focused technologies have received funding from OTF, such as <1>Signal</1>, <2>Tails</2>, and <3>Tor.</3>"
+msgstr "Bitpart ha sido posible gracias a una subvención y al apoyo del Open Technology Fund (OTF), que a su vez recibe fondos del Gobierno de EE. UU. Puedes leer más sobre la financiación del OTF <0>aquí</0>. Muchas tecnologías centradas en la privacidad han recibido fondos del OTF, como <1>Signal</1>, <2>Tails</2> y <3>Tor.</3>"
+
+#: app/[locale]/tou-and-privacy/page.js:473
+msgid "Bitpart has been security audited. Please email us <0>contact@bitp.art</0> if you would like more information."
+msgstr "Bitpart ha pasado una auditoría de seguridad. Escríbenos a <0>contact@bitp.art</0> si quieres más información."
+
+#: app/[locale]/tou-and-privacy/page.js:43
+msgid "Bitpart is a messaging tool designed for human rights organizations, activists, journalists and human rights defenders working in repressive political environments at risk of surveillance. It enables you to send and receive secure, automated messages to a particular community over Signal by creating your own bot. These can be used for broadcast messaging, helpdesks, tiplines, and distributing eSIMs or VPNs."
+msgstr "Bitpart es una herramienta de mensajería diseñada para organizaciones de derechos humanos, activistas, periodistas y defensores de derechos humanos que trabajan en entornos políticos represivos con riesgo de vigilancia. Te permite enviar y recibir mensajes seguros y automatizados a una comunidad concreta por Signal creando tu propio bot. Puedes usarlo para mensajes de difusión, servicios de ayuda, buzones de denuncias y para distribuir eSIM o VPN."
+
+#: app/[locale]/faq/page.js:540
+#: app/[locale]/layout.js:27
+#: app/[locale]/page.js:58
+msgid "Bitpart is a one-to-many messaging tool that plugs into Signal. It was designed with rights defenders, activists and journalists operating in risky or repressive environments, and is intended for anyone needing to communicate with a large network safely over Signal."
+msgstr "Bitpart es una herramienta de mensajería de uno a muchos que se conecta a Signal. Se diseñó pensando en defensores de derechos, activistas y periodistas que trabajan en entornos peligrosos o represivos, y está pensada para cualquiera que necesite comunicarse con una red grande de forma segura por Signal."
+
+#: app/[locale]/about/page.js:58
+msgid "Bitpart is a project developed by <0>Throneless Tech</0>, a technology worker-cooperative specialized in building technology and providing digital security trainings for social justice oriented community organizations, activist groups, and non-profits."
+msgstr "Bitpart es un proyecto desarrollado por <0>Throneless Tech</0>, una cooperativa de trabajadores tecnológicos especializada en desarrollar tecnología y ofrecer formaciones en seguridad digital a organizaciones comunitarias por la justicia social, grupos activistas y organizaciones sin ánimo de lucro."
+
+#: app/[locale]/faq/page.js:599
+msgid "Bitpart is a tool for building and running bots on Signal messenger. Bitpart has five purposes. It offers the ability to:"
+msgstr "Bitpart es una herramienta para crear y gestionar bots en la aplicación de mensajería Signal. Bitpart tiene cinco usos. Permite:"
+
+#: app/[locale]/tou-and-privacy/page.js:250
+msgid "Bitpart is a tool to help support organizers, journalists, and human rights defenders. Bitpart should only be used for the 5 formats it has been created for: broadcasting messages for organizing purposes; tiplines; helpdesks; distributing eSIMs; distributing VPNs."
+msgstr "Bitpart es una herramienta para apoyar a organizadores, periodistas y defensores de derechos humanos. Bitpart solo debe usarse para los 5 formatos para los que se ha creado: difundir mensajes con fines organizativos; buzones de denuncias; servicios de ayuda; distribuir eSIM; distribuir VPN."
+
+#: app/[locale]/tou-and-privacy/page.js:536
+msgid "Bitpart is a tool which relays messages that are sent using Signal. Please bear in mind that when you are using Bitpart, you are also using Signal. Please adhere to <0>Signal’s Terms of Service</0>. This includes being at least 13 years old (may be older in some countries); registering for a Signal account using a phone number; and being responsible for data and mobile carrier fees and taxes associated with the devices on which you use Signal."
+msgstr "Bitpart es una herramienta que reenvía mensajes enviados con Signal. Ten en cuenta que, cuando usas Bitpart, también usas Signal. Respeta las <0>Condiciones del servicio de Signal</0>. Esto incluye tener al menos 13 años (puede ser más en algunos países), registrarte en Signal con un número de teléfono y hacerte cargo de las tarifas de datos y del operador móvil y de los impuestos asociados a los dispositivos en los que usas Signal."
+
+#: app/[locale]/faq/page.js:2310
+msgid "Bitpart is an open source project and we welcome contributions. You can find"
+msgstr "Bitpart es un proyecto de código abierto y las contribuciones son bienvenidas. Puedes encontrar"
+
+#: app/[locale]/tou-and-privacy/page.js:376
+msgid "Bitpart is designed to never store any message content. Bitpart works over Signal, which is end-to-end encrypted. <0>In order for Bitpart to work, the Bitpart server acts as an “end” in Signal’s end-to-end encryption.</0> The server receives a message via Signal, and relays it from someone using your Bitpart chatbot to the creator of the Bitpart chatbot, or vice versa. In the moment that it is received by the server and relayed on, the encrypted message content is momentarily stored to allow for the transmission of information. It is subsequently deleted and not stored further."
+msgstr "Bitpart está diseñado para no guardar nunca el contenido de los mensajes. Bitpart funciona sobre Signal, que tiene cifrado de extremo a extremo. <0>Para que Bitpart funcione, el servidor de Bitpart actúa como un “extremo” en el cifrado de extremo a extremo de Signal.</0> El servidor recibe un mensaje por Signal y lo reenvía de alguien que usa tu chatbot de Bitpart a quien lo creó, o viceversa. En el momento en que el servidor lo recibe y lo reenvía, el contenido cifrado del mensaje se guarda momentáneamente para permitir la transmisión de la información. Después se borra y no se guarda."
+
+#: app/[locale]/faq/page.js:1065
+msgid "Bitpart is free to use."
+msgstr "Bitpart es gratuito."
+
+#: app/[locale]/faq/page.js:1111
+msgid "Bitpart is hosted on a secure platform to which only Bitpart’s three-person development team has administrative access. The platform is continuously updated with the latest security measures. Any security-related components of the configuration (including API keys and encryption keys) are stored in encrypted fashion. As Bitpart’s development team, we employ a security observability and enforcement framework on the platform that continually monitors it for security threats or unusual behavior. Bitpart was also independently audited by a third-party security consultant for any potential vulnerabilities before release."
+msgstr "Bitpart está alojado en una plataforma segura a la que solo tiene acceso de administración el equipo de desarrollo de Bitpart, formado por tres personas. La plataforma se actualiza continuamente con las últimas medidas de seguridad. Todos los componentes de la configuración relacionados con la seguridad (incluidas las claves de API y de cifrado) se guardan cifrados. Como equipo de desarrollo de Bitpart, usamos en la plataforma un sistema de observabilidad y protección de la seguridad que la vigila continuamente en busca de amenazas o comportamientos inusuales. Antes de su lanzamiento, una consultora de seguridad externa también auditó Bitpart de forma independiente en busca de posibles vulnerabilidades."
+
+#: app/[locale]/tou-and-privacy/page.js:506
+msgid "Bitpart is offered free of charge. We do not seek to profit from Bitpart, and want it to be as accessible as possible to activists, journalists and human rights defenders. So far, Bitpart has been funded through grants. In order to cover maintenance costs we may need to charge for Bitpart in future, and if so, we would aim to still have a free option and be accessible to activists, journalists and human rights defenders in repressive contexts."
+msgstr "Bitpart es gratuito. No buscamos obtener beneficios con Bitpart y queremos que sea lo más accesible posible para activistas, periodistas y defensores de derechos humanos. Hasta ahora, Bitpart se ha financiado con subvenciones. Para cubrir los costes de mantenimiento puede que en el futuro tengamos que cobrar por Bitpart; en ese caso, intentaríamos mantener una opción gratuita y accesible para activistas, periodistas y defensores de derechos humanos en contextos represivos."
+
+#: app/[locale]/tou-and-privacy/page.js:1005
+msgid "Bitpart is run by a worker cooperative and has not had any personnel changes. If a new team member joins, we explain best practices for keeping their devices secure and maintaining the security of their online accounts."
+msgstr "Bitpart lo gestiona una cooperativa de trabajadores y no ha tenido cambios de personal. Si se une alguien nuevo al equipo, le explicamos las buenas prácticas para mantener seguros sus dispositivos y sus cuentas en línea."
+
+#: app/[locale]/faq/page.js:660
+msgid "Bitpart offers the ability for Admins to help manage bots, using passcodes. Admins do not need access to your Bot Creator account on this platform. Bitpart generates a unique passcode for each bot at the end of the “Create your bot\" process. Bot Creators can share this passcode with members of their team. Messaging the bot one time with the passcode means that the sender is recognized by Bitpart as an Admin. An Admin will be able to send messages to the channel (broadcast bot) or receive select messages that Bitpart forwards, such as tips (tipline bot) or requests for human support (helpdesk, VPN, eSIM)."
+msgstr "Bitpart permite que los administradores ayuden a gestionar los bots mediante códigos de acceso. Los administradores no necesitan acceso a tu cuenta de creador de bots en esta plataforma. Bitpart genera un código de acceso único para cada bot al final del proceso “Crea tu bot\". Los creadores de bots pueden compartir este código con personas de su equipo. Basta con escribir una vez al bot con el código de acceso para que Bitpart reconozca a quien lo envía como administrador. Un administrador podrá enviar mensajes al canal (bot de difusión) o recibir determinados mensajes que Bitpart reenvía, como denuncias (buzón de denuncias) o solicitudes de atención humana (servicio de ayuda, VPN, eSIM)."
+
+#: app/[locale]/faq/page.js:2321
+msgid "Bitpart on Github"
+msgstr "Bitpart en Github"
+
+#: app/[locale]/faq/page.js:1258
+msgid "Bitpart’s repository is open source, and like all open source projects, we cannot guarantee that it won’t be used by bad actors."
+msgstr "El repositorio de Bitpart es de código abierto y, como en todos los proyectos de código abierto, no podemos garantizar que no lo use gente con malas intenciones."
+
+#: app/[locale]/faq/page.js:75
+msgid "Bot Creator:"
+msgstr "Creador de bots:"
+
+#: app/[locale]/tou-and-privacy/page.js:936
+msgid "Bot Creators on Bitpart can delete the bots they create at any time by navigating to the dashboard and deleting their chatbots. In order to delete an account after it has been made, Bot Creators can contact us via <0>contact@bitp.art</0> . We aim to delete your account and any associated data from our services and servers within two working days."
+msgstr "Los creadores de bots de Bitpart pueden borrar los bots que crean en cualquier momento desde el panel. Para borrar una cuenta una vez creada, los creadores de bots pueden contactarnos en <0>contact@bitp.art</0> . Intentamos borrar tu cuenta y todos los datos asociados de nuestros servicios y servidores en un plazo de dos días laborables."
+
+#: app/[locale]/tou-and-privacy/page.js:683
+msgid "Bot Creators:"
+msgstr "Creadores de bots:"
+
+#: app/[locale]/faq/page.js:959
+msgid "Bot Users are sent an eSIM code after verifying that their device is eSIM compatible and that they are in an area covered by the eSIM."
+msgstr "Los usuarios del bot reciben un código eSIM después de comprobar que su dispositivo es compatible con eSIM y que están en una zona con cobertura de la eSIM."
+
+#: app/[locale]/tou-and-privacy/page.js:718
+msgid "Bot Users:"
+msgstr "Usuarios del bot:"
+
+#: app/[locale]/tou-and-privacy/page.js:882
+msgid "Both servers are in European jurisdictions and we will only pass data to third parties outside of these jurisdictions where appropriate safeguards are in place as defined by applicable data protection laws."
+msgstr "Ambos servidores están en jurisdicciones europeas y solo transferiremos datos a terceros fuera de estas jurisdicciones cuando existan las garantías adecuadas definidas por la legislación de protección de datos aplicable."
+
+#: app/[locale]/faq/page.js:825
+msgid "Broadcast channel"
+msgstr "Canal de difusión"
+
+#: app/[locale]/page.js:86
+msgid "Broadcast channel "
+msgstr "Canal de difusión "
+
+#: app/[locale]/faq/page.js:687
+msgid "Broadcast channel:"
+msgstr "Canal de difusión:"
+
+#: app/[locale]/tou-and-privacy/page.js:293
+msgid "By using Bitpart you promise not to send spam, infringing, obscene, threatening, libelous, or otherwise illegal material through Bitpart's services. For instance this includes: sexualized language or images and sexual attention or advances of any kind; trolling, insulting or derogatory comments; harassment; publishing others' private information, such as a physical or email address, without their explicit permission."
+msgstr "Al usar Bitpart te comprometes a no enviar a través de los servicios de Bitpart spam ni material que infrinja derechos, obsceno, amenazante, difamatorio o ilegal de cualquier otro modo. Por ejemplo: lenguaje o imágenes sexualizadas y atención o insinuaciones sexuales de cualquier tipo; trolear, insultar o hacer comentarios despectivos; acosar; publicar información privada de otras personas, como una dirección postal o de correo electrónico, sin su permiso explícito."
+
+#: app/[locale]/faq/page.js:331
+#: app/[locale]/faq/page.js:1567
+msgid "Can a Bitpart bot be managed by multiple Admins?"
+msgstr "¿Pueden gestionar un bot de Bitpart varios administradores?"
+
+#: app/[locale]/faq/page.js:213
+#: app/[locale]/faq/page.js:648
+msgid "Can a Bitpart bot be managed by multiple members of my team?"
+msgstr "¿Pueden gestionar un bot de Bitpart varias personas de mi equipo?"
+
+#: app/[locale]/faq/page.js:1296
+msgid "can be found on Github"
+msgstr "se puede encontrar en Github"
+
+#: app/[locale]/faq/page.js:275
+#: app/[locale]/faq/page.js:1189
+msgid "Can Bitpart be used by malicious actors?"
+msgstr "¿Puede usar Bitpart gente con malas intenciones?"
+
+#: app/[locale]/faq/page.js:285
+#: app/[locale]/faq/page.js:1308
+msgid "Can Bitpart see my messages?"
+msgstr "¿Puede Bitpart ver mis mensajes?"
+
+#: app/[locale]/faq/page.js:476
+#: app/[locale]/faq/page.js:2270
+msgid "Can I build a new bot on a Signal account I had previously used for a bot?"
+msgstr "¿Puedo crear un bot nuevo con una cuenta de Signal que ya usé para otro bot?"
+
+#: app/[locale]/faq/page.js:200
+#: app/[locale]/faq/page.js:581
+msgid "Can I make a Bitpart bot for other messaging platforms besides Signal?"
+msgstr "¿Puedo crear un bot de Bitpart para otras plataformas de mensajería además de Signal?"
+
+#: app/[locale]/faq/page.js:436
+#: app/[locale]/faq/page.js:2129
+msgid "Can I reset my password?"
+msgstr "¿Puedo restablecer mi contraseña?"
+
+#: app/[locale]/faq/page.js:466
+#: app/[locale]/faq/page.js:2212
+msgid "Can I turn my bot off & on?"
+msgstr "¿Puedo apagar y encender mi bot?"
+
+#: app/[locale]/faq/page.js:1925
+msgid "Can I use my own device to run a Bitpart bot that has been set up on a different device?"
+msgstr "¿Puedo usar mi propio dispositivo para gestionar un bot de Bitpart configurado en otro dispositivo?"
+
+#: app/[locale]/faq/page.js:363
+msgid "Can I use my own device to run a Bitpart bot?"
+msgstr "¿Puedo usar mi propio dispositivo para gestionar un bot de Bitpart?"
+
+#: app/[locale]/faq/page.js:502
+#: app/[locale]/faq/page.js:2307
+msgid "Can we collaborate on building Bitpart?"
+msgstr "¿Podemos colaborar en el desarrollo de Bitpart?"
+
+#: app/[locale]/tou-and-privacy/page.js:186
+#: app/[locale]/tou-and-privacy/page.js:1148
+msgid "Changes to This Policy"
+msgstr "Cambios en esta política"
+
+#: app/[locale]/faq/page.js:2117
+msgid "Check the number of linked devices to the Signal account you want to use for the bot, to ensure you haven't reached the maximum."
+msgstr "Comprueba cuántos dispositivos hay vinculados a la cuenta de Signal que quieres usar para el bot, para asegurarte de que no has llegado al máximo."
+
+#: app/[locale]/faq/page.js:494
+#: app/[locale]/faq/page.js:2297
+msgid "Collaboration"
+msgstr "Colaboración"
+
+#: app/[locale]/tou-and-privacy/page.js:771
+msgid "Connect Bitpart to the Signal account that will be associated with a bot"
+msgstr "Conectar Bitpart a la cuenta de Signal que se asociará al bot"
+
+#: app/[locale]/page.js:169
+msgid "contact [at] bitp.art"
+msgstr "contact [arroba] bitp.art"
+
+#: app/[locale]/tou-and-privacy/page.js:74
+msgid "Contact us at <0>contact@bitp.art</0> if you have any questions. We welcome your feedback."
+msgstr "Escríbenos a <0>contact@bitp.art</0> si tienes alguna pregunta. Tus comentarios son bienvenidos."
+
+#: app/[locale]/faq/page.js:1050
+#: app/[locale]/faq/page.js:1273
+#: app/[locale]/faq/page.js:1555
+#: app/[locale]/faq/page.js:1913
+#: app/[locale]/faq/page.js:2158
+#: app/[locale]/faq/page.js:2182
+#: app/[locale]/faq/page.js:2346
+msgid "contact@bitp.art"
+msgstr "contact@bitp.art"
+
+#: app/[locale]/tou-and-privacy/page.js:837
+msgid "Contacting us for technical support"
+msgstr "Contactar con nosotros para recibir asistencia técnica"
+
+#: app/[locale]/tou-and-privacy/page.js:780
+msgid "Contract - This is necessary for us to connect the bot you are creating to a Signal account, in order for your bot to function."
+msgstr "Contrato: es necesario para conectar el bot que estás creando a una cuenta de Signal y que tu bot funcione."
+
+#: app/[locale]/tou-and-privacy/page.js:762
+msgid "Contract - This is necessary for us to identify you correctly so that you can return to the bots that you have created."
+msgstr "Contrato: es necesario para identificarte correctamente y que puedas volver a los bots que has creado."
+
+#: app/[locale]/tou-and-privacy/page.js:809
+msgid "Contract - We store a small amount of information through cookies. This is necessary for us to deliver login and logout functionality, to ensure a Bot Creator is able to access the correct data."
+msgstr "Contrato: guardamos una pequeña cantidad de información en cookies. Es necesario para ofrecer el inicio y cierre de sesión y asegurar que un creador de bots accede a los datos correctos."
+
+#: app/[locale]/tou-and-privacy/page.js:828
+msgid "Contract - We store a small amount of metadata in our database, such as timestamps, in order for Bitpart to function correctly."
+msgstr "Contrato: guardamos una pequeña cantidad de metadatos en nuestra base de datos, como marcas de tiempo, para que Bitpart funcione correctamente."
+
+#: app/[locale]/faq/page.js:1034
+msgid "Currently Bitpart is only in English. Adding more languages is a priority."
+msgstr "Ahora mismo Bitpart solo está en inglés. Añadir más idiomas es una prioridad."
+
+#: app/[locale]/faq/page.js:2215
+msgid "Currently you cannot turn your bot off and on. This feature has been requested in testing and is on our list to develop for future releases of Bitpart."
+msgstr "Ahora mismo no puedes apagar y encender tu bot. Es una función que se pidió durante las pruebas y que está en nuestra lista para próximas versiones de Bitpart."
+
+#: app/[locale]/tou-and-privacy/page.js:746
+msgid "Data (key elements)"
+msgstr "Datos (elementos clave)"
+
+#: app/[locale]/faq/page.js:1334
+msgid "Data for Bitpart is hosted on a secure server in a European country and is therefore in a jurisdiction under the General Data Protection Regulation (GDPR). For more information on what data is stored and where, please see our"
+msgstr "Los datos de Bitpart se alojan en un servidor seguro en un país europeo y, por tanto, en una jurisdicción sujeta al Reglamento General de Protección de Datos (RGPD). Para más información sobre qué datos se guardan y dónde, consulta nuestra"
+
+#: app/[locale]/tou-and-privacy/page.js:105
+#: app/[locale]/tou-and-privacy/page.js:357
+msgid "Data Processing"
+msgstr "Tratamiento de datos"
+
+#: app/[locale]/tou-and-privacy/page.js:110
+#: app/[locale]/tou-and-privacy/page.js:455
+msgid "Data Security"
+msgstr "Seguridad de los datos"
+
+#: app/[locale]/faq/page.js:1156
+msgid "Data that is stored on the server is encrypted at rest in the database using AES256 encryption from the SQLCipher Project."
+msgstr "Los datos guardados en el servidor se cifran en reposo en la base de datos con cifrado AES256 del proyecto SQLCipher."
+
+#: app/[locale]/faq/page.js:58
+#: app/[locale]/tou-and-privacy/page.js:215
+#: app/[locale]/tou-and-privacy/page.js:573
+msgid "Definitions"
+msgstr "Definiciones"
+
+#: app/[locale]/tou-and-privacy/page.js:163
+#: app/[locale]/tou-and-privacy/page.js:927
+msgid "Delete Your Data"
+msgstr "Borrar tus datos"
+
+#: app/[locale]/faq/page.js:458
+#: app/[locale]/faq/page.js:2202
+msgid "Deleting / Closing a bot"
+msgstr "Borrar / cerrar un bot"
+
+#: app/[locale]/faq/page.js:1684
+msgid "Deleting the conversation history deletes the passcode and Bitpart's recognition of this Signal account as an Admin."
+msgstr "Al borrar el historial de la conversación se borra el código de acceso y Bitpart deja de reconocer esta cuenta de Signal como administradora."
+
+#: app/[locale]/faq/page.js:1220
+msgid "designing the bots in such a way that they cannot initiate conversations."
+msgstr "diseñar los bots de forma que no puedan iniciar conversaciones."
+
+#: app/[locale]/faq/page.js:810
+msgid "Direction of messages"
+msgstr "Sentido de los mensajes"
+
+#: app/[locale]/page.js:134
+msgid "Distribute eSIMs to members of your community"
+msgstr "Distribuir eSIM entre las personas de tu comunidad"
+
+#: app/[locale]/faq/page.js:624
+msgid "Distribute eSIMs to Signal accounts"
+msgstr "Distribuir eSIM a cuentas de Signal"
+
+#: app/[locale]/page.js:147
+msgid "Distribute VPN codes to members of your community"
+msgstr "Distribuir códigos VPN entre las personas de tu comunidad"
+
+#: app/[locale]/faq/page.js:627
+msgid "Distribute VPN codes to Signal accounts"
+msgstr "Distribuir códigos VPN a cuentas de Signal"
+
+#: app/[locale]/faq/page.js:193
+#: app/[locale]/faq/page.js:562
+msgid "Do I need a Signal account to create and manage a Bitpart bot?"
+msgstr "¿Necesito una cuenta de Signal para crear y gestionar un bot de Bitpart?"
+
+#: app/[locale]/faq/page.js:230
+#: app/[locale]/faq/page.js:1014
+msgid "Do I need to download software or an app to use Bitpart?"
+msgstr "¿Tengo que descargar algún programa o app para usar Bitpart?"
+
+#: app/[locale]/faq/page.js:386
+#: app/[locale]/faq/page.js:2014
+msgid "Do I need to upload a list of contacts to create my broadcast channel?"
+msgstr "¿Tengo que subir una lista de contactos para crear mi canal de difusión?"
+
+#: app/_components/header.js:113
+#: app/_components/header.js:144
+msgid "Donate"
+msgstr "Donar"
+
+#: app/[locale]/faq/page.js:631
+msgid "Each bot is set up by creating an account on"
+msgstr "Cada bot se configura creando una cuenta en"
+
+#: app/[locale]/tou-and-privacy/page.js:953
+msgid "Each chatbot flow includes information about how a Bot User can delete their data from Bitpart (often by using a keyword like \"Delete my data\"). Once a Bot User has completed the data deletion flow in the chatbot, their data will be automatically deleted from our services and servers. You may also contact us via <0>contact@bitp.art</0> at any time to delete your data."
+msgstr "Cada flujo de chatbot incluye información sobre cómo puede un usuario del bot borrar sus datos de Bitpart (a menudo con una palabra clave como \"Borrar mis datos\"). Cuando un usuario del bot completa el flujo de borrado de datos en el chatbot, sus datos se borran automáticamente de nuestros servicios y servidores. También puedes contactarnos en <0>contact@bitp.art</0> en cualquier momento para borrar tus datos."
+
+#: app/[locale]/page.js:166
+msgid "Email us if you have questions:"
+msgstr "Escríbenos si tienes preguntas:"
+
+#: app/[locale]/tou-and-privacy/page.js:840
+msgid "Email, message, any personal data you choose to share like name, etc."
+msgstr "Correo electrónico, mensaje y cualquier dato personal que decidas compartir, como el nombre, etc."
+
+#: app/[locale]/faq/page.js:1226
+msgid "ensuring recipients of bot messages consent to interact with a bot, and can withdraw that consent at any time by deleting the conversation (i.e. sending \"Delete\"), or by blocking the Signal account that the bot uses."
+msgstr "asegurar que quienes reciben los mensajes del bot aceptan interactuar con un bot y pueden retirar ese consentimiento en cualquier momento borrando la conversación (es decir, enviando \"Borrar\") o bloqueando la cuenta de Signal que usa el bot."
+
+#: app/[locale]/faq/page.js:956
+msgid "eSIM distribution"
+msgstr "Distribución de eSIM"
+
+#: app/[locale]/page.js:131
+msgid "eSim distribution "
+msgstr "Distribución de eSIM "
+
+#: app/_components/header.js:48
+msgid "FAQ"
+msgstr "FAQ"
+
+#: app/[locale]/faq/page.js:1610
+msgid "Find the passcode by navigating to"
+msgstr "Encuentra el código de acceso en"
+
+#: app/[locale]/faq/page.js:2231
+msgid "First, navigate to"
+msgstr "Primero, ve a"
+
+#: app/[locale]/faq/page.js:1859
+msgid "Follow"
+msgstr "Sigue"
+
+#: app/[locale]/faq/page.js:1679
+msgid "Follow instructions to Delete the conversation with the bot."
+msgstr "Sigue las instrucciones para borrar la conversación con el bot."
+
+#: app/[locale]/faq/page.js:1498
+msgid "Follow Signal's instructions"
+msgstr "Sigue las instrucciones de Signal"
+
+#: app/[locale]/faq/page.js:1642
+msgid "for a broadcast bot, any messages that the Signal account (connected by passcode) sends to the bot will be forwarded on to everyone who has signed up to the broadcast bot."
+msgstr "en un bot de difusión, cualquier mensaje que la cuenta de Signal (conectada con el código de acceso) envíe al bot se reenviará a todas las personas suscritas al bot de difusión."
+
+#: app/[locale]/faq/page.js:1655
+msgid "for a helpdesk, VPN, or eSIM bot, any requests to connect to human support or for help beyond the frequently asked questions will be forwarded to the Signal account."
+msgstr "en un bot de servicio de ayuda, VPN o eSIM, cualquier solicitud de hablar con una persona o de ayuda más allá de las preguntas frecuentes se reenviará a la cuenta de Signal."
+
+#: app/[locale]/faq/page.js:690
+msgid "For a message to be broadcast out, Bot Creators (and anyone they wish to designate as an Admin) must send a \"passcode\" to their bot's Signal account just once. The bot will then recognize those 'Admin' Signal accounts as broadcasters, and forward their message to everyone who has signed up to the broadcast channel. This means that messages are sent without revealing the Signal account of the Admins or Bot Creator sending the broadcasts. It also means that the device and Signal account used to run the Bitpart bot can be left in a safe place (during a protest, for instance), while Admins use their own devices to broadcast messages."
+msgstr "Para difundir un mensaje, los creadores de bots (y cualquier persona que quieran designar como administradora) deben enviar una sola vez un \"código de acceso\" a la cuenta de Signal de su bot. El bot reconocerá entonces esas cuentas de Signal de 'administración' como emisoras y reenviará sus mensajes a todas las personas suscritas al canal de difusión. Así, los mensajes se envían sin revelar la cuenta de Signal de los administradores o del creador del bot que hace las difusiones. También significa que el dispositivo y la cuenta de Signal con los que funciona el bot de Bitpart pueden quedarse en un lugar seguro (durante una protesta, por ejemplo), mientras los administradores usan sus propios dispositivos para difundir mensajes."
+
+#: app/[locale]/faq/page.js:1649
+msgid "for a tipline bot, any tips that are received will be forwarded to the Signal account (connected by passcode)."
+msgstr "en un buzón de denuncias, todas las denuncias recibidas se reenviarán a la cuenta de Signal (conectada con el código de acceso)."
+
+#: app/[locale]/faq/page.js:994
+msgid "For all bot types, Bot Users have to message the bot first. A bot cannot initiate a conversation."
+msgstr "En todos los tipos de bot, los usuarios del bot tienen que escribir primero al bot. Un bot no puede iniciar una conversación."
+
+#: app/[locale]/faq/page.js:732
+msgid "For these bots, a Bot Creator can set up message forwarding to receive alerts when someone using the bot needs additional support. Sending a passcode via Signal to the bot allows for Bitpartit to recognize those Signal aAccounts as Admins. Bitpart will then immediately forward any requests for human support to Admins. This 'flags' support requests which might otherwise get lost in the conversations, especially if there are many people engaging with your bot or if the bot's Signal account is not closely monitored."
+msgstr "En estos bots, un creador de bots puede configurar el reenvío de mensajes para recibir avisos cuando alguien que usa el bot necesita ayuda adicional. Enviar un código de acceso por Signal al bot permite que Bitpart reconozca esas cuentas de Signal como administradoras. Bitpart reenviará entonces de inmediato a los administradores cualquier solicitud de atención humana. Así se 'marcan' las solicitudes de ayuda que de otro modo podrían perderse entre las conversaciones, sobre todo si mucha gente interactúa con tu bot o si nadie vigila de cerca la cuenta de Signal del bot."
+
+#: app/[locale]/tou-and-privacy/page.js:90
+#: app/[locale]/tou-and-privacy/page.js:246
+msgid "Formats"
+msgstr "Formatos"
+
+#: app/[locale]/faq/page.js:43
+msgid "Frequently Asked Questions"
+msgstr "Preguntas frecuentes"
+
+#: app/[locale]/faq/page.js:1672
+msgid "From a Signal account that previously sent a passcode to the bot, send a message to the bot saying \"Help\"."
+msgstr "Desde una cuenta de Signal que haya enviado antes un código de acceso al bot, envía al bot un mensaje que diga \"Ayuda\"."
+
+#: app/[locale]/page.js:163
+msgid "Get started"
+msgstr "Empezar"
+
+#: app/[locale]/faq/page.js:892
+msgid "Helpdesk"
+msgstr "Servicio de ayuda"
+
+#: app/[locale]/page.js:116
+msgid "Helpdesk "
+msgstr "Servicio de ayuda "
+
+#: app/[locale]/faq/page.js:916
+msgid "Helpdesk name; Referral/ emergency contact; About; Response time; Data retention policy; Data rights policy; Frequently asked questions and responses"
+msgstr "Nombre del servicio de ayuda; contacto de derivación o emergencia; descripción; tiempo de respuesta; política de conservación de datos; política de derechos sobre los datos; preguntas frecuentes y respuestas"
+
+#: app/[locale]/faq/page.js:729
+msgid "Helpdesk, VPN, eSIM:"
+msgstr "Servicio de ayuda, VPN, eSIM:"
+
+#: app/[locale]/faq/page.js:353
+#: app/[locale]/faq/page.js:1856
+msgid "How can I change the bot name?"
+msgstr "¿Cómo puedo cambiar el nombre del bot?"
+
+#: app/[locale]/faq/page.js:1713
+msgid "How can I change the passcode?"
+msgstr "¿Cómo puedo cambiar el código de acceso?"
+
+#: app/[locale]/faq/page.js:343
+#: app/[locale]/faq/page.js:1800
+msgid "How can I delete conversations?"
+msgstr "¿Cómo puedo borrar conversaciones?"
+
+#: app/[locale]/faq/page.js:471
+#: app/[locale]/faq/page.js:2228
+msgid "How can I delete my bot?"
+msgstr "¿Cómo puedo borrar mi bot?"
+
+#: app/[locale]/faq/page.js:348
+#: app/[locale]/faq/page.js:1838
+msgid "How can I edit the text in my bot?"
+msgstr "¿Cómo puedo editar el texto de mi bot?"
+
+#: app/[locale]/faq/page.js:402
+#: app/[locale]/faq/page.js:2067
+msgid "How can I remove someone who has signed up to receive messages from my broadcast channel?"
+msgstr "¿Cómo puedo quitar a alguien que se ha suscrito a mi canal de difusión?"
+
+#: app/[locale]/faq/page.js:394
+#: app/[locale]/faq/page.js:2044
+msgid "How can I see who is using my bot? How can I see who subscribed to my broadcast channel?"
+msgstr "¿Cómo puedo ver quién usa mi bot? ¿Cómo puedo ver quién se ha suscrito a mi canal de difusión?"
+
+#: app/[locale]/faq/page.js:336
+#: app/[locale]/faq/page.js:1606
+msgid "How can I set up forwarding? How do I use the passcode?"
+msgstr "¿Cómo configuro el reenvío? ¿Cómo uso el código de acceso?"
+
+#: app/[locale]/faq/page.js:1734
+msgid "How can I tell who has the passcode?"
+msgstr "¿Cómo puedo saber quién tiene el código de acceso?"
+
+#: app/[locale]/faq/page.js:295
+#: app/[locale]/faq/page.js:1358
+msgid "How do I know I can trust Bitpart?"
+msgstr "¿Cómo sé que puedo confiar en Bitpart?"
+
+#: app/[locale]/faq/page.js:326
+#: app/[locale]/faq/page.js:1466
+msgid "How do I set up a new Signal account?"
+msgstr "¿Cómo creo una cuenta nueva de Signal?"
+
+#: app/[locale]/faq/page.js:220
+#: app/[locale]/faq/page.js:761
+msgid "How does Bitpart connect to Signal?"
+msgstr "¿Cómo se conecta Bitpart a Signal?"
+
+#: app/[locale]/faq/page.js:208
+#: app/[locale]/faq/page.js:596
+msgid "How does Bitpart work?"
+msgstr "¿Cómo funciona Bitpart?"
+
+#: app/[locale]/faq/page.js:807
+msgid "How it works"
+msgstr "Cómo funciona"
+
+#: app/[locale]/tou-and-privacy/page.js:158
+#: app/[locale]/tou-and-privacy/page.js:911
+msgid "How Long We Keep Your Data"
+msgstr "Cuánto tiempo guardamos tus datos"
+
+#: app/[locale]/faq/page.js:1696
+msgid "How many accounts can use the passcode?"
+msgstr "¿Cuántas cuentas pueden usar el código de acceso?"
+
+#: app/[locale]/faq/page.js:1668
+msgid "How to remove forwarding / passcode:"
+msgstr "Cómo quitar el reenvío o el código de acceso:"
+
+#: app/[locale]/tou-and-privacy/page.js:171
+#: app/[locale]/tou-and-privacy/page.js:991
+msgid "How We Secure Your Data"
+msgstr "Cómo protegemos tus datos"
+
+#: app/[locale]/faq/page.js:813
+msgid "Human in the loop?"
+msgstr "¿Hay una persona al otro lado?"
+
+#: app/[locale]/faq/page.js:441
+#: app/[locale]/faq/page.js:2170
+msgid "I have another issue or question, how can I contact you?"
+msgstr "Tengo otro problema o pregunta, ¿cómo puedo contactaros?"
+
+#: app/[locale]/faq/page.js:507
+#: app/[locale]/faq/page.js:2333
+msgid "I’ve reviewed Bitpart’s code and have an idea / a report / a question. How can I contact you?"
+msgstr "He revisado el código de Bitpart y tengo una idea, un informe o una pregunta. ¿Cómo puedo contactaros?"
+
+#: app/[locale]/tou-and-privacy/page.js:518
+msgid "If for any reason we were to \"sunset\" Bitpart, we would let you know with as much advance notice as possible, and seek to share alternative options."
+msgstr "Si por cualquier motivo tuviéramos que \"cerrar\" Bitpart, te avisaríamos con la mayor antelación posible e intentaríamos compartir alternativas."
+
+#: app/[locale]/tou-and-privacy/page.js:467
+msgid "If there was a data breach, we would inform you within 48 hours of discovery."
+msgstr "Si hubiera una brecha de datos, te informaríamos en un plazo de 48 horas desde que la descubramos."
+
+#: app/[locale]/faq/page.js:1040
+msgid "If there's a language in which you would like to build your bot, please email us, as we will prioritize languages based on need. ("
+msgstr "Si hay un idioma en el que te gustaría crear tu bot, escríbenos, ya que daremos prioridad a los idiomas según la necesidad. ("
+
+#: app/[locale]/faq/page.js:1903
+msgid "If you are concerned about any suspicious activity, please contact Bitpart’s support team at"
+msgstr "Si te preocupa alguna actividad sospechosa, contacta con el equipo de soporte de Bitpart en"
+
+#: app/[locale]/faq/page.js:1000
+msgid "If you are not sure which bot type to use, we recommend thinking about if you mostly want to be sharing information out (broadcast channel), receiving information (tipline), or answering questions (helpdesk)."
+msgstr "Si no sabes qué tipo de bot usar, te recomendamos pensar si quieres sobre todo compartir información (canal de difusión), recibir información (buzón de denuncias) o responder preguntas (servicio de ayuda)."
+
+#: app/[locale]/faq/page.js:1264
+msgid "If you have any concerns of suspicious activity, please notify us:"
+msgstr "Si te preocupa alguna actividad sospechosa, avísanos:"
+
+#: app/[locale]/about/page.js:105
+msgid "If you have any feedback, or want to know more, please contact us: <0>contact@bitp.art</0>"
+msgstr "Si tienes comentarios o quieres saber más, contáctanos: <0>contact@bitp.art</0>"
+
+#: app/[locale]/faq/page.js:2161
+msgid "if you need help."
+msgstr "si necesitas ayuda."
+
+#: app/[locale]/tou-and-privacy/page.js:304
+msgid "If you violate acceptable behaviour we can remove your account."
+msgstr "Si incumples las normas de comportamiento aceptable, podemos eliminar tu cuenta."
+
+#: app/[locale]/tou-and-privacy/page.js:1107
+msgid "If you would like to access the rights listed above, or any other legal rights you have over your data under current legislation, please get in touch with us at <0>contact@bitp.art</0>."
+msgstr "Si quieres ejercer los derechos indicados arriba, o cualquier otro derecho legal que tengas sobre tus datos según la legislación vigente, contáctanos en <0>contact@bitp.art</0>."
+
+#: app/[locale]/faq/page.js:2148
+msgid "If your account doesn't have an email address, we can't reset your password. Please email us at"
+msgstr "Si tu cuenta no tiene correo electrónico, no podemos restablecer tu contraseña. Escríbenos a"
+
+#: app/[locale]/tou-and-privacy/page.js:659
+msgid "Important notice on end-to-end encryption and message data"
+msgstr "Aviso importante sobre el cifrado de extremo a extremo y los datos de los mensajes"
+
+#: app/[locale]/faq/page.js:1392
+msgid "In building Bitpart, we have taken safety measures"
+msgstr "Al desarrollar Bitpart, hemos tomado medidas de seguridad"
+
+#: app/[locale]/faq/page.js:1311
+msgid "In order for Bitpart to work, the bot connects to your Signal account as a linked device. The Bitpart server acts as an “end” in Signal’s end-to-end encryption. In the moment that the encrypted message is received by the server, the content of the message is briefly stored to allow for the transmission of information. Once the information has been transmitted, the messages are deleted almost instantly, and are not ever saved in the database. Bitpart’s developers cannot access or read any of your messages, but you should be aware that they briefly pass through Bitpart's servers in order for automation or broadcasting functionality."
+msgstr "Para que Bitpart funcione, el bot se conecta a tu cuenta de Signal como dispositivo vinculado. El servidor de Bitpart actúa como un “extremo” en el cifrado de extremo a extremo de Signal. En el momento en que el servidor recibe el mensaje cifrado, su contenido se guarda brevemente para permitir la transmisión de la información. Una vez transmitida la información, los mensajes se borran casi al instante y nunca se guardan en la base de datos. Los desarrolladores de Bitpart no pueden acceder a tus mensajes ni leerlos, pero debes saber que pasan brevemente por los servidores de Bitpart para que funcionen la automatización y la difusión."
+
+#: app/[locale]/faq/page.js:1145
+msgid "In the moment that the encrypted message is received by the server, the content is briefly stored to allow for the transmission of information. The messages are deleted almost instantly and are not ever saved in the database. We (Throneless Tech, the team that runs Bitpart) cannot access or read any of your messages, but you should be aware that they do briefly pass through Bitpart's servers in order for automation or broadcasting functionality."
+msgstr "En el momento en que el servidor recibe el mensaje cifrado, su contenido se guarda brevemente para permitir la transmisión de la información. Los mensajes se borran casi al instante y nunca se guardan en la base de datos. Nosotros (Throneless Tech, el equipo que gestiona Bitpart) no podemos acceder a tus mensajes ni leerlos, pero debes saber que pasan brevemente por los servidores de Bitpart para que funcionen la automatización y la difusión."
+
+#: app/[locale]/faq/page.js:816
+msgid "Information a Bot Creator needs to provide to make a bot"
+msgstr "Información que debe dar un creador de bots para crear un bot"
+
+#: app/[locale]/faq/page.js:1201
+msgid "intentionally researching the needs of our community and designing bots with formats that directly respond to the needs of our community."
+msgstr "investigar a conciencia las necesidades de nuestra comunidad y diseñar bots con formatos que respondan directamente a esas necesidades."
+
+#: app/[locale]/faq/page.js:270
+#: app/[locale]/faq/page.js:1131
+msgid "Is Bitpart encrypted?"
+msgstr "¿Bitpart está cifrado?"
+
+#: app/[locale]/faq/page.js:280
+#: app/[locale]/faq/page.js:1285
+msgid "Is Bitpart open source?"
+msgstr "¿Bitpart es de código abierto?"
+
+#: app/[locale]/faq/page.js:265
+#: app/[locale]/faq/page.js:1108
+msgid "Is Bitpart safe to use?"
+msgstr "¿Es seguro usar Bitpart?"
+
+#: app/[locale]/page.js:67
+msgid "It enables you to send secure, automated messages to a particular community over Signal by creating your own bot. The bot can be used for five different purposes, depending on your needs, all while protecting the privacy of both the senders and recipients of messages."
+msgstr "Te permite enviar mensajes seguros y automatizados a una comunidad concreta por Signal creando tu propio bot. El bot puede usarse para cinco fines distintos, según lo que necesites, protegiendo siempre la privacidad de quienes envían y reciben los mensajes."
+
+#: app/[locale]/faq/page.js:1986
+msgid "it is how you can delete conversations and block users."
+msgstr "es la forma de borrar conversaciones y bloquear usuarios."
+
+#: app/[locale]/faq/page.js:1973
+msgid "it is the only complete way to see who is engaging with your bot (such as who has opted in to receive your broadcasts, for example)."
+msgstr "es la única forma completa de ver quién interactúa con tu bot (por ejemplo, quién se ha suscrito a tus difusiones)."
+
+#: app/[locale]/faq/page.js:1980
+msgid "it is the only way to manage your Signal account's settings, such as profile and disappearing messages."
+msgstr "es la única forma de gestionar los ajustes de tu cuenta de Signal, como el perfil y los mensajes temporales."
+
+#: app/[locale]/faq/page.js:1895
+msgid "Just as you would if someone is spamming a Signal account, take actions within the Signal account that is connected to your bot. For instance, you may want to block the account that is spamming your bot, or block and report it."
+msgstr "Igual que harías si alguien enviara spam a una cuenta de Signal, actúa desde la cuenta de Signal conectada a tu bot. Por ejemplo, puedes bloquear la cuenta que envía spam a tu bot, o bloquearla y denunciarla."
+
+#: app/[locale]/faq/page.js:1192
+msgid "Just like any publicly available privacy-orientated messaging tool, there is the risk that Bitpart be used by those with malicious intent. However, we have taken a number of measures to prevent this, such as:"
+msgstr "Como cualquier herramienta de mensajería pública centrada en la privacidad, existe el riesgo de que Bitpart lo use gente con malas intenciones. Sin embargo, hemos tomado varias medidas para evitarlo, como:"
+
+#: app/_components/languageSwitcher.jsx:27
+msgid "Language"
+msgstr "Idioma"
+
+#: app/[locale]/tou-and-privacy/page.js:846
+msgid "Legitimate interests - It is necessary for us to read and store your message so that we can respond in the way that you would expect."
+msgstr "Interés legítimo: es necesario que leamos y guardemos tu mensaje para poder responder como esperarías."
+
+#: app/[locale]/faq/page.js:1214
+msgid "limiting how many accounts can be created from the same network in a short period of time."
+msgstr "limitar cuántas cuentas se pueden crear desde la misma red en poco tiempo."
+
+#: app/_components/header.js:96
+#: app/_components/header.js:147
+msgid "Login"
+msgstr "Iniciar sesión"
+
+#: app/[locale]/faq/page.js:1405
+msgid "measures to prevent malicious use"
+msgstr "medidas para evitar usos malintencionados"
+
+#: app/_components/header.js:79
+msgid "Menu"
+msgstr "Menú"
+
+#: app/[locale]/tou-and-privacy/page.js:792
+msgid "Message content"
+msgstr "Contenido de los mensajes"
+
+#: app/[locale]/tou-and-privacy/page.js:722
+msgid "Messages (collected and processed, but not stored)."
+msgstr "Mensajes (recogidos y procesados, pero no guardados)."
+
+#: app/[locale]/tou-and-privacy/page.js:699
+msgid "Messages from end-to-end encrypted conversations in Signal (collected and processed, then deleted and not stored further)."
+msgstr "Mensajes de conversaciones de Signal con cifrado de extremo a extremo (recogidos y procesados, después borrados y no guardados)."
+
+#: app/[locale]/tou-and-privacy/page.js:711
+#: app/[locale]/tou-and-privacy/page.js:725
+msgid "Metadata associated with conversations, such as when conversations are initiated and closed."
+msgstr "Metadatos asociados a las conversaciones, como cuándo empiezan y terminan."
+
+#: app/[locale]/tou-and-privacy/page.js:822
+msgid "Metadata e.g. associated with conversations, such as when conversations are initiated and closed"
+msgstr "Metadatos, por ejemplo los asociados a las conversaciones, como cuándo empiezan y terminan"
+
+#: app/[locale]/tou-and-privacy/page.js:361
+msgid "Minimal data is collected on people engaging with chatbots created using Bitpart."
+msgstr "Se recogen muy pocos datos de las personas que interactúan con chatbots creados con Bitpart."
+
+#: app/[locale]/faq/page.js:1234
+msgid "monitoring for unusual activity on the Bitpart dashboard."
+msgstr "vigilar la actividad inusual en el panel de Bitpart."
+
+#: app/[locale]/faq/page.js:966
+msgid "Mostly 1-way communication (delivery of codes), although Bot Users receiving the eSIMs are able to interact"
+msgstr "Sobre todo comunicación en un sentido (entrega de códigos), aunque los usuarios del bot que reciben las eSIM pueden interactuar"
+
+#: app/[locale]/faq/page.js:934
+msgid "Mostly 1-way communication (delivery of codes), although your Bot Users receiving the codes are able to interact"
+msgstr "Sobre todo comunicación en un sentido (entrega de códigos), aunque los usuarios de tu bot que reciben los códigos pueden interactuar"
+
+#: app/[locale]/faq/page.js:358
+#: app/[locale]/faq/page.js:1892
+msgid "My bot is getting spammed. What can I do?"
+msgstr "Mi bot recibe spam. ¿Qué puedo hacer?"
+
+#: app/[locale]/faq/page.js:887
+msgid "Name; Data rights policy"
+msgstr "Nombre; política de derechos sobre los datos"
+
+#: app/[locale]/faq/page.js:1841
+msgid "Navigate to your Dashboard/My bots page. There you will see a list of the bots you have created. Click the \"Edit\" button on the bot your wish to edit. You will see the information you previously entered when creating the bot. Change the information you would like to edit, then confirm by pressing \"Edit.\""
+msgstr "Ve a tu panel, a la página Mis bots. Allí verás la lista de los bots que has creado. Pulsa el botón \"Editar\" del bot que quieres editar. Verás la información que introdujiste al crear el bot. Cambia lo que quieras editar y confirma pulsando \"Editar\"."
+
+#: app/[locale]/faq/page.js:1019
+msgid "No. A Bitpart bot operates via the messenging platform, Signal, and does not require users to download any additional software."
+msgstr "No. Un bot de Bitpart funciona a través de la plataforma de mensajería Signal y los usuarios no tienen que descargar ningún programa adicional."
+
+#: app/[locale]/faq/page.js:587
+msgid "No. For now, Bitpart operates only through Signal."
+msgstr "No. De momento, Bitpart solo funciona con Signal."
+
+#: app/[locale]/faq/page.js:845
+msgid "No. However the Bot Creator should specify a contact (i.e. a Signal username or email) should people need support."
+msgstr "No. Pero el creador del bot debería indicar un contacto (por ejemplo, un nombre de usuario de Signal o un correo electrónico) por si alguien necesita ayuda."
+
+#: app/[locale]/faq/page.js:1634
+msgid "Note that whichever Signal account you used to send the passcode to the bot is now identified by the Bitpart system as an Admin. This means that:"
+msgstr "Ten en cuenta que la cuenta de Signal que usaste para enviar el código de acceso al bot queda identificada en el sistema de Bitpart como administradora. Esto significa que:"
+
+#: app/[locale]/faq/page.js:867
+msgid "Offers a way for people in your network to share information with the Bot Creator / Admin. They can also specify if they want to be contacted for follow up or not."
+msgstr "Ofrece a las personas de tu red una forma de compartir información con el creador del bot o los administradores. También pueden indicar si quieren que les contacten después o no."
+
+#: app/[locale]/faq/page.js:895
+msgid "Offers approximately up to 4 or 5 issues and automated replies."
+msgstr "Ofrece aproximadamente hasta 4 o 5 problemas con respuestas automáticas."
+
+#: app/[locale]/faq/page.js:1829
+msgid "on how to Delete messages or chats."
+msgstr "sobre cómo borrar mensajes o chats."
+
+#: app/[locale]/faq/page.js:1865
+msgid "on how to edit my bot to edit the name of your bot."
+msgstr "sobre cómo editar tu bot para cambiar su nombre."
+
+#: app/[locale]/faq/page.js:1452
+msgid "Once a bot is connected to a Signal account, any messages received by that account will trigger the bot. Therefore, if you use your personal number or account, anyone messaging you will receive messages from the bot."
+msgstr "Una vez conectado un bot a una cuenta de Signal, cualquier mensaje que reciba esa cuenta activará el bot. Por eso, si usas tu número o cuenta personal, cualquiera que te escriba recibirá mensajes del bot."
+
+#: app/[locale]/faq/page.js:772
+msgid "Once Bitpart is connected, the bot replies to all messages received by the Signal account you’ve added. This is why we don't recommend using your personal Signal account."
+msgstr "Una vez conectado Bitpart, el bot responde a todos los mensajes que recibe la cuenta de Signal que has añadido. Por eso no recomendamos usar tu cuenta personal de Signal."
+
+#: app/[locale]/faq/page.js:1367
+msgid "One of the reasons why Bitpart is built on Signal is because it is a messaging platform that focuses on privacy. Many activists, human rights defenders and journalists already use Signal for this reason."
+msgstr "Uno de los motivos por los que Bitpart funciona sobre Signal es que es una plataforma de mensajería centrada en la privacidad. Muchos activistas, defensores de derechos humanos y periodistas ya usan Signal por este motivo."
+
+#: app/[locale]/faq/page.js:1175
+msgid "open source code available on Github"
+msgstr "código abierto disponible en Github"
+
+#: app/[locale]/tou-and-privacy/page.js:819
+msgid "Operation of the service"
+msgstr "Funcionamiento del servicio"
+
+#: app/[locale]/faq/page.js:1535
+msgid "Option 1 is straightforward and relatively easy to set up. Because some countries require sim SIM cards to be registered with an identity document, it depends on your context and threat model if this is suitable for you."
+msgstr "La opción 1 es sencilla y relativamente fácil de configurar. Como algunos países exigen registrar las tarjetas SIM con un documento de identidad, que te convenga depende de tu contexto y de tu modelo de amenazas."
+
+#: app/[locale]/faq/page.js:1480
+msgid "Option 1: SIM card and mobile phone."
+msgstr "Opción 1: tarjeta SIM y teléfono móvil."
+
+#: app/[locale]/faq/page.js:1543
+msgid "Option 2 requires more technical know-how. If you do not have the technical capacity to set up a new Signal account using the CLI but Option 1, using a physical SIM card, would place you at great risk, please get in touch with our team at"
+msgstr "La opción 2 requiere más conocimientos técnicos. Si no tienes capacidad técnica para crear una cuenta nueva de Signal con la CLI, pero la opción 1, usar una tarjeta SIM física, te pondría en grave riesgo, contacta con nuestro equipo en"
+
+#: app/[locale]/faq/page.js:1511
+msgid "Option 2: Commandline interface (CLI) and a phone number."
+msgstr "Opción 2: interfaz de línea de comandos (CLI) y un número de teléfono."
+
+#: app/[locale]/faq/page.js:987
+msgid "Optional: FAQs"
+msgstr "Opcional: preguntas frecuentes"
+
+#: app/[locale]/faq/page.js:858
+msgid "OPTIONAL: Safety tips, FAQs"
+msgstr "OPCIONAL: consejos de seguridad, preguntas frecuentes"
+
+#: app/[locale]/faq/page.js:928
+msgid "People are sent VPN codes (up to a maximum number set by the Bot Creator)."
+msgstr "Las personas reciben códigos VPN (hasta un número máximo que fija el creador del bot)."
+
+#: app/[locale]/faq/page.js:829
+msgid "People opt in to receive messages. Broadcast messages are sent from the Bot Creator or Admin's phone."
+msgstr "Las personas se suscriben para recibir mensajes. Los mensajes de difusión se envían desde el teléfono del creador del bot o de un administrador."
+
+#: app/[locale]/tou-and-privacy/page.js:705
+msgid "Personal data shared when contacting Bitpart for technical support through email."
+msgstr "Datos personales que compartes al contactar con Bitpart por correo electrónico para recibir asistencia técnica."
+
+#: app/[locale]/tou-and-privacy/page.js:146
+#: app/[locale]/tou-and-privacy/page.js:655
+msgid "Personal Data That Bitpart Collects and Processes"
+msgstr "Datos personales que Bitpart recoge y trata"
+
+#: app/[locale]/tou-and-privacy/page.js:309
+msgid "Please email us <0>contact@bitp.art</0> to report any misuse of Bitpart."
+msgstr "Escríbenos a <0>contact@bitp.art</0> para informar de cualquier uso indebido de Bitpart."
+
+#: app/[locale]/faq/page.js:2175
+#: app/[locale]/faq/page.js:2339
+msgid "Please email us at"
+msgstr "Escríbenos a"
+
+#: app/[locale]/faq/page.js:1080
+msgid "Please note that you need a separate Signal account to run Bitpart, and this will likely have costs (such as the cost of a phone number and device)."
+msgstr "Ten en cuenta que necesitas una cuenta de Signal aparte para usar Bitpart, y probablemente tenga costes (como el de un número de teléfono y un dispositivo)."
+
+#: app/[locale]/tou-and-privacy/page.js:1037
+msgid "Please refer to Signal’s full <0>Privacy Policy</0> to understand how Signal handles the information you provide when using its applications and services."
+msgstr "Consulta la <0>Política de privacidad</0> completa de Signal para saber cómo trata Signal la información que das al usar sus aplicaciones y servicios."
+
+#: app/[locale]/faq/page.js:674
+msgid "Please see more about multiple Admins here."
+msgstr "Consulta más información sobre varios administradores aquí."
+
+#: app/[locale]/faq/page.js:1346
+#: app/[locale]/tou-and-privacy/page.js:130
+#: app/[locale]/tou-and-privacy/page.js:565
+msgid "Privacy Policy"
+msgstr "Política de privacidad"
+
+#: app/[locale]/faq/page.js:852
+msgid "Public name for the bot; info about the channel; a contact if people need extra support."
+msgstr "Nombre público del bot; información sobre el canal; un contacto por si alguien necesita más ayuda."
+
+#: app/[locale]/faq/page.js:948
+msgid "Public name, About, Maximum number of downloads; Response time; CSV file with VPN codes"
+msgstr "Nombre público, descripción, número máximo de descargas; tiempo de respuesta; archivo CSV con los códigos VPN"
+
+#: app/[locale]/faq/page.js:981
+msgid "Public name; About; Data rights; Activation instructions; CSV file with eSIM codes."
+msgstr "Nombre público; descripción; derechos sobre los datos; instrucciones de activación; archivo CSV con los códigos eSIM."
+
+#: app/[locale]/tou-and-privacy/page.js:743
+msgid "Purpose"
+msgstr "Finalidad"
+
+#: app/[locale]/faq/page.js:1753
+msgid "rather than using the passcode, as this will allow you to see which devices are linked through the Signal account."
+msgstr "en lugar de usar el código de acceso, ya que así podrás ver qué dispositivos están vinculados a través de la cuenta de Signal."
+
+#: app/[locale]/page.js:155
+msgid "Ready to go?"
+msgstr "¿Todo listo?"
+
+#: app/[locale]/faq/page.js:618
+msgid "Receive tips and reports from Signal accounts in the form of a tipline"
+msgstr "Recibir denuncias e informes de cuentas de Signal mediante un buzón de denuncias"
+
+#: app/[locale]/faq/page.js:835
+msgid "Recipients cannot see the identities of other recipients nor of those sending out broadcast messages."
+msgstr "Los destinatarios no pueden ver la identidad de los demás destinatarios ni de quienes envían los mensajes de difusión."
+
+#: app/[locale]/faq/page.js:1868
+msgid "Remember that the profile name and profile picture on the Signal account that you use for you bot will be visible to everyone who interacts with it. Within the Signal app itself,"
+msgstr "Recuerda que el nombre y la foto de perfil de la cuenta de Signal que uses para tu bot serán visibles para todas las personas que interactúen con él. En la propia app de Signal,"
+
+#: app/[locale]/tou-and-privacy/page.js:123
+#: app/[locale]/tou-and-privacy/page.js:532
+msgid "Respecting the Terms of Messaging Platforms"
+msgstr "Respetar las condiciones de las plataformas de mensajería"
+
+#: app/[locale]/faq/page.js:378
+#: app/[locale]/faq/page.js:2004
+msgid "Running a broadcast channel"
+msgstr "Gestionar un canal de difusión"
+
+#: app/[locale]/faq/page.js:257
+#: app/[locale]/faq/page.js:1098
+msgid "Security"
+msgstr "Seguridad"
+
+#: app/[locale]/faq/page.js:750
+msgid "See below for more information on passcodes."
+msgstr "Más abajo encontrarás más información sobre los códigos de acceso."
+
+#: app/[locale]/faq/page.js:1624
+msgid "Send a message over Signal to the Bot, with just the password."
+msgstr "Envía al bot un mensaje por Signal que contenga solo la contraseña."
+
+#: app/[locale]/page.js:89
+msgid "Send alerts and other information to many recipients at once"
+msgstr "Enviar avisos y otra información a muchos destinatarios a la vez"
+
+#: app/[locale]/faq/page.js:606
+msgid "Send messages to many Signal accounts at once, in the form of a broadcast channel"
+msgstr "Enviar mensajes a muchas cuentas de Signal a la vez mediante un canal de difusión"
+
+#: app/[locale]/tou-and-privacy/page.js:115
+#: app/[locale]/tou-and-privacy/page.js:493
+msgid "Service Availability"
+msgstr "Disponibilidad del servicio"
+
+#: app/[locale]/page.js:119
+msgid "Set up a channel to receive questions and respond to them"
+msgstr "Crear un canal para recibir preguntas y responderlas"
+
+#: app/[locale]/page.js:104
+msgid "Set up a channel to receive tips from anonymous senders"
+msgstr "Crear un canal para recibir denuncias de remitentes anónimos"
+
+#: app/[locale]/faq/page.js:612
+msgid "Set up automated responses to individual Signal accounts, in the form of a helpdesk"
+msgstr "Configurar respuestas automáticas a cuentas de Signal individuales mediante un servicio de ayuda"
+
+#: app/[locale]/faq/page.js:1208
+msgid "setting limitations in each bot type's design of what can be changed within them."
+msgstr "limitar en el diseño de cada tipo de bot qué se puede cambiar en él."
+
+#: app/[locale]/tou-and-privacy/page.js:777
+msgid "Signal account"
+msgstr "Cuenta de Signal"
+
+#: app/[locale]/faq/page.js:1826
+msgid "Signal has instructions here"
+msgstr "Signal tiene instrucciones aquí"
+
+#: app/[locale]/tou-and-privacy/page.js:756
+msgid "Signing up as an Bot Creator"
+msgstr "Registrarse como creador de bots"
+
+#: app/[locale]/faq/page.js:677
+msgid "Soon you will be able to change passcodes for greater security."
+msgstr "Pronto podrás cambiar los códigos de acceso para mayor seguridad."
+
+#: app/[locale]/faq/page.js:1786
+msgid "support.signal.org/hc/en-us/articles/360007320551-Linked-Devices"
+msgstr "support.signal.org/hc/en-us/articles/360007320551-Linked-Devices"
+
+#: app/[locale]/faq/page.js:2256
+msgid "support.signal.org/hc/en-us/articles/360007321111-Unlinking-devices"
+msgstr "support.signal.org/hc/en-us/articles/360007321111-Unlinking-devices"
+
+#: app/[locale]/tou-and-privacy/page.js:85
+#: app/[locale]/tou-and-privacy/page.js:207
+msgid "Terms of Use"
+msgstr "Condiciones de uso"
+
+#: app/[locale]/tou-and-privacy/page.js:39
+msgid "Terms of Use & Privacy Policy"
+msgstr "Condiciones de uso y política de privacidad"
+
+#: app/_components/header.js:49
+msgid "Terms of Use and Privacy"
+msgstr "Condiciones de uso y privacidad"
+
+#: app/[locale]/tou-and-privacy/page.js:64
+msgid "The <0>Privacy Policy</0> outlines how we collect, use, and safeguard your personal information when you interact with our organization and services."
+msgstr "La <0>Política de privacidad</0> explica cómo recogemos, usamos y protegemos tu información personal cuando interactúas con nuestra organización y nuestros servicios."
+
+#: app/[locale]/tou-and-privacy/page.js:54
+msgid "The <0>Terms of Use</0> sets out what we offer and what we expect from you if you would like to use Bitpart."
+msgstr "Las <0>Condiciones de uso</0> explican qué ofrecemos y qué esperamos de ti si quieres usar Bitpart."
+
+#: app/[locale]/faq/page.js:180
+#: app/[locale]/faq/page.js:527
+msgid "The basics"
+msgstr "Lo básico"
+
+#: app/[locale]/faq/page.js:1411
+msgid "The code for Bitpart is also"
+msgstr "El código de Bitpart también está"
+
+#: app/[locale]/faq/page.js:1288
+msgid "The code for Bitpart is open source and"
+msgstr "El código de Bitpart es de código abierto y"
+
+#: app/[locale]/tou-and-privacy/page.js:732
+msgid "The following table explains in more detail the types of data we collect and the legal basis, under current data protection legislation, on which this data is processed."
+msgstr "La siguiente tabla explica con más detalle los tipos de datos que recogemos y la base jurídica, según la legislación de protección de datos vigente, por la que se tratan."
+
+#: app/[locale]/faq/page.js:1862
+msgid "the instructions above"
+msgstr "las instrucciones de arriba"
+
+#: app/[locale]/faq/page.js:2073
+msgid "The only way to do this currently would be to use functionalities within Signal, such as blocking an account you do not want to receive messages from you."
+msgstr "Ahora mismo, la única forma de hacerlo es usar funciones de Signal, como bloquear una cuenta que no quieres que reciba tus mensajes."
+
+#: app/[locale]/tou-and-privacy/page.js:367
+msgid "The Signal profile information that is processed by Bitpart and bot creators is what the person chooses to make visible in their Signal account. Bitpart does not store Signal profile information and instead works by assigning random identification numbers to each Bot User."
+msgstr "La información de perfil de Signal que tratan Bitpart y los creadores de bots es la que cada persona decide hacer visible en su cuenta de Signal. Bitpart no guarda información de perfil de Signal; en su lugar, asigna números de identificación aleatorios a cada usuario del bot."
+
+#: app/[locale]/faq/page.js:1374
+msgid "The team behind Bitpart,"
+msgstr "El equipo detrás de Bitpart,"
+
+#: app/[locale]/tou-and-privacy/page.js:1094
+msgid "The UK Information Commissioner’s Office (ICO) website provides guidance on these rights: <0>https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights</0> "
+msgstr "La web de la Oficina del Comisionado de Información del Reino Unido (ICO) ofrece orientación sobre estos derechos: <0>https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights</0> "
+
+#: app/[locale]/faq/page.js:2243
+msgid "Then go to the Signal profile on the device which your bot was linked to. Navigate to \"Settings\", then \"linked devices\" and click on the bot and \"unlink device\". See detailed instructions on how to do this from Signal:"
+msgstr "Después ve al perfil de Signal del dispositivo al que estaba vinculado tu bot. Ve a \"Ajustes\" y luego a \"Dispositivos vinculados\", pulsa en el bot y en \"Desvincular dispositivo\". Consulta las instrucciones detalladas de Signal:"
+
+#: app/[locale]/faq/page.js:1699
+msgid "There are no limits to how many times a passcode can be used. Depending on your risk model, you may want multiple people to use the passcode (for instance, if you have a broadcast bot that you are using for an action and you anticipate that organizers may be detained)."
+msgstr "No hay límite de veces que se pueda usar un código de acceso. Según tu modelo de riesgo, puede que quieras que varias personas usen el código (por ejemplo, si tienes un bot de difusión para una acción y prevés que puedan detener a algunas personas de la organización)."
+
+#: app/[locale]/faq/page.js:1469
+msgid "There are two ways to set up a new Signal account to use for your bot:"
+msgstr "Hay dos formas de crear una cuenta nueva de Signal para tu bot:"
+
+#: app/[locale]/page.js:76
+msgid "These formats include:"
+msgstr "Estos formatos son:"
+
+#: app/[locale]/faq/page.js:2108
+msgid "This error can occur if the Signal account you are using is already connected to a bot. You can only use a Signal account for one bot at a time. Go to your dashboard to view your existing bots. Alternatively you can check the Signal account you are trying to use by messaging it."
+msgstr "Este error puede aparecer si la cuenta de Signal que usas ya está conectada a un bot. Solo puedes usar una cuenta de Signal para un bot a la vez. Ve a tu panel para ver tus bots. También puedes comprobar la cuenta de Signal que intentas usar escribiéndole."
+
+#: app/[locale]/tou-and-privacy/page.js:795
+msgid "This is necessary for Bitpart to function (i.e. relay the messages) but is not stored"
+msgstr "Es necesario para que Bitpart funcione (es decir, reenvíe los mensajes), pero no se guarda"
+
+#: app/[locale]/faq/page.js:1959
+msgid "This means that during a protest or other action, the device with the Signal account that the bot is connected to can be left in a safe place - you do not need to take it with you."
+msgstr "Esto significa que, durante una protesta u otra acción, el dispositivo con la cuenta de Signal a la que está conectado el bot puede quedarse en un lugar seguro: no tienes que llevarlo contigo."
+
+#: app/[locale]/faq/page.js:1381
+msgid "Throneless Tech"
+msgstr "Throneless Tech"
+
+#: app/[locale]/tou-and-privacy/page.js:615
+msgid "Throneless Tech is a technology worker-cooperative based in Washington, DC. We provide the Bitpart messaging tool. We can be reached at <0>contact@bitp.art</0>."
+msgstr "Throneless Tech es una cooperativa de trabajadores tecnológicos con sede en Washington D. C. Ofrecemos la herramienta de mensajería Bitpart. Puedes contactarnos en <0>contact@bitp.art</0>."
+
+#: app/[locale]/faq/page.js:864
+msgid "Tipline"
+msgstr "Buzón de denuncias"
+
+#: app/[locale]/page.js:101
+msgid "Tipline "
+msgstr "Buzón de denuncias "
+
+#: app/[locale]/faq/page.js:709
+msgid "Tipline:"
+msgstr "Buzón de denuncias:"
+
+#: app/[locale]/faq/page.js:1814
+msgid "To completely delete all records of the conversation, a recipient and a Bot Creator will both need to delete messages within their Signal accounts. If you're not sure how to do this,"
+msgstr "Para borrar por completo todo registro de la conversación, tanto el destinatario como el creador del bot tendrán que borrar los mensajes en sus cuentas de Signal. Si no sabes cómo hacerlo,"
+
+#: app/[locale]/faq/page.js:1501
+msgid "to register your new phone number and create a new Signal account."
+msgstr "para registrar tu nuevo número de teléfono y crear una cuenta nueva de Signal."
+
+#: app/[locale]/tou-and-privacy/page.js:789
+msgid "To relay messages to and from Signal"
+msgstr "Para reenviar mensajes desde y hacia Signal"
+
+#: app/[locale]/faq/page.js:1558
+msgid "to see if we're able to help."
+msgstr "para ver si podemos ayudarte."
+
+#: app/[locale]/faq/page.js:420
+#: app/[locale]/faq/page.js:2092
+msgid "Troubleshooting"
+msgstr "Solución de problemas"
+
+#: app/[locale]/faq/page.js:804
+msgid "Type of bot"
+msgstr "Tipo de bot"
+
+#: app/[locale]/faq/page.js:1245
+msgid "undergoing a Security Audit from a trusted third-party organization."
+msgstr "pasar una auditoría de seguridad realizada por una organización externa de confianza."
+
+#: app/[locale]/faq/page.js:1239
+msgid "undergoing a Threat Modeling & Risk Assessment from a trusted third-party organization."
+msgstr "pasar un modelado de amenazas y una evaluación de riesgos realizados por una organización externa de confianza."
+
+#: app/[locale]/faq/page.js:1716
+msgid "Unfortunately, at this time you cannot reset or change a passcode, though this feature will be available soon. Remember, the passcode gives someone access to send out messages (broadcast bot) or receive messages (tipline, helpdesk, VPN & eSIM bots) from people using your bot. <0>Please keep your passcode safe and private</0>."
+msgstr "Por desgracia, ahora mismo no puedes restablecer ni cambiar un código de acceso, aunque esta función estará disponible pronto. Recuerda que el código de acceso permite a alguien enviar mensajes (bot de difusión) o recibir mensajes (bots de buzón de denuncias, servicio de ayuda, VPN y eSIM) de las personas que usan tu bot. <0>Guarda tu código de acceso en un lugar seguro y no lo compartas</0>."
+
+#: app/[locale]/faq/page.js:1737
+msgid "Unfortunately, at this time you cannot tell who has the passcode, beyond who you know you as a Bot Creator have distributed it to. We recommend erring on the side of caution and understanding the risks for your specific situation before sharing the passcode. Consider linking devices"
+msgstr "Por desgracia, ahora mismo no puedes saber quién tiene el código de acceso, más allá de las personas a las que tú, como creador del bot, sabes que se lo has dado. Te recomendamos ser prudente y entender los riesgos de tu situación concreta antes de compartir el código de acceso. Plantéate vincular dispositivos"
+
+#: app/[locale]/tou-and-privacy/page.js:759
+msgid "Username, password, email address (optional)."
+msgstr "Nombre de usuario, contraseña, correo electrónico (opcional)."
+
+#: app/[locale]/faq/page.js:310
+#: app/[locale]/faq/page.js:1436
+msgid "Using Bitpart"
+msgstr "Usar Bitpart"
+
+#: app/[locale]/faq/page.js:1966
+msgid "Using the Signal account and device to which your bot is connected may be important for a number of reasons:"
+msgstr "Usar la cuenta de Signal y el dispositivo a los que está conectado tu bot puede ser importante por varios motivos:"
+
+#: app/[locale]/faq/page.js:925
+msgid "VPN distribution"
+msgstr "Distribución de VPN"
+
+#: app/[locale]/page.js:144
+msgid "VPN distribution "
+msgstr "Distribución de VPN "
+
+#: app/[locale]/tou-and-privacy/page.js:890
+msgid "We are using the abovementioned third parties purely for the purposes of providing the service. Such third parties process data on our behalf and only under our instructions, and we have in place data processing agreements that fulfil our legal obligations in relation to the use of third party data processors."
+msgstr "Usamos los terceros mencionados únicamente para prestar el servicio. Estos terceros tratan los datos en nuestro nombre y solo siguiendo nuestras instrucciones, y tenemos acuerdos de tratamiento de datos que cumplen nuestras obligaciones legales respecto al uso de encargados de tratamiento externos."
+
+#: app/[locale]/tou-and-privacy/page.js:259
+msgid "We created these formats to prevent misuse of Bitpart. You do not have permission to use Bitpart for another use, and if you do so we can remove your account. Please email us <0>contact@bitp.art</0> if there is another format you would like to see."
+msgstr "Creamos estos formatos para evitar usos indebidos de Bitpart. No tienes permiso para usar Bitpart para otro fin y, si lo haces, podemos eliminar tu cuenta. Escríbenos a <0>contact@bitp.art</0> si hay otro formato que te gustaría ver."
+
+#: app/[locale]/tou-and-privacy/page.js:285
+msgid "We expect you to use Bitpart in ways that create a positive environment for the people using the chatbots you create on Bitpart. Please use Bitpart in a way that is kind and empathetic."
+msgstr "Esperamos que uses Bitpart de forma que cree un entorno positivo para las personas que usan los chatbots que creas en Bitpart. Usa Bitpart con amabilidad y empatía."
+
+#: app/[locale]/tou-and-privacy/page.js:392
+msgid "We have designed Bitpart so that we do not access and read message content. Access to the server is tightly controlled (only four team members have access)."
+msgstr "Hemos diseñado Bitpart para no acceder al contenido de los mensajes ni leerlo. El acceso al servidor está muy controlado (solo cuatro personas del equipo tienen acceso)."
+
+#: app/[locale]/faq/page.js:1395
+msgid "we have taken safety measures"
+msgstr "hemos tomado medidas de seguridad"
+
+#: app/[locale]/faq/page.js:1252
+msgid "We have tried our best to balance potential abuse without compromising user privacy."
+msgstr "Hemos intentado equilibrar lo mejor posible la prevención de abusos sin comprometer la privacidad de los usuarios."
+
+#: app/[locale]/tou-and-privacy/page.js:1151
+msgid "We may modify this Privacy Policy from time to time and will publish the most current version on our platform. If a modification meaningfully reduces your rights, we'll notify people whose personal data we hold and is affected."
+msgstr "Podemos modificar esta política de privacidad de vez en cuando y publicaremos la versión más reciente en nuestra plataforma. Si un cambio reduce de forma significativa tus derechos, avisaremos a las personas afectadas cuyos datos personales tengamos."
+
+#: app/[locale]/tou-and-privacy/page.js:899
+msgid "We may share personal data with additional third parties when we are legally required to do so."
+msgstr "Podemos compartir datos personales con otros terceros cuando la ley nos obligue a hacerlo."
+
+#: app/[locale]/tou-and-privacy/page.js:639
+msgid "We practice privacy by design and collect as little data as possible. The information we do collect is used to provide Bitpart’s services and functionality, such as account data so that you save and come back to the chatbot you create; message data so that messages are relayed by Bitpart; and any data you share when contacting us for support."
+msgstr "Aplicamos la privacidad desde el diseño y recogemos los menos datos posibles. La información que recogemos se usa para prestar los servicios y funciones de Bitpart, como los datos de la cuenta, para que puedas guardar y volver al chatbot que creas; los datos de los mensajes, para que Bitpart los reenvíe; y cualquier dato que compartas al pedirnos ayuda."
+
+#: app/[locale]/faq/page.js:1483
+msgid "We recommend getting a new phone number by purchasing a physical SIM card or eSIM which can receive SMS messages. The Signal app only works with one phone number at a time, so you will need a mobile device to run the Signal app on."
+msgstr "Te recomendamos conseguir un número de teléfono nuevo comprando una tarjeta SIM física o una eSIM que pueda recibir SMS. La app de Signal solo funciona con un número de teléfono a la vez, así que necesitarás un dispositivo móvil en el que usar la app de Signal."
+
+#: app/[locale]/tou-and-privacy/page.js:425
+msgid "We recommend that Bot Creators and Bot Users take measures to minimise risks and protect their privacy within Signal, such as <0>setting disappearing message timers</0> on conversations; and considering using a pseudonym as your Signal name (see how to <1>edit your Profile settings</1> )."
+msgstr "Recomendamos que los creadores de bots y los usuarios del bot tomen medidas para reducir riesgos y proteger su privacidad en Signal, como <0>configurar mensajes temporales</0> en las conversaciones y plantearse usar un seudónimo como nombre en Signal (consulta cómo <1>editar los ajustes de tu perfil</1> )."
+
+#: app/[locale]/tou-and-privacy/page.js:418
+msgid "We recommend that Bot Creators provide Bot Users with information on any additional processing of their personal data, carried out outside of and independently from the Bitpart tool."
+msgstr "Recomendamos que los creadores de bots informen a los usuarios del bot sobre cualquier tratamiento adicional de sus datos personales que se haga fuera de la herramienta Bitpart y de forma independiente."
+
+#: app/[locale]/tou-and-privacy/page.js:914
+msgid "We seek to only ever ask for the minimum amount of data needed for any associated purpose, and we delete that data promptly once it is no longer required."
+msgstr "Intentamos pedir siempre solo los datos mínimos necesarios para cada finalidad, y borramos esos datos en cuanto dejan de ser necesarios."
+
+#: app/[locale]/tou-and-privacy/page.js:930
+msgid "We seek to protect your right to delete your personal information from our platform."
+msgstr "Queremos proteger tu derecho a borrar tu información personal de nuestra plataforma."
+
+#: app/[locale]/faq/page.js:1361
+msgid "We understand that using Bitpart requires trust - especially this hosted platform."
+msgstr "Entendemos que usar Bitpart requiere confianza, sobre todo en esta plataforma alojada."
+
+#: app/[locale]/tou-and-privacy/page.js:994
+msgid "We use a combination of physical, technical, and administrative safeguards to protect the information we collect. We carefully choose our services and tools at Bitpart. It’s important that they follow good security practices, like HTTPS, two-factor authentication and the ability to set a strong password. We've reviewed the privacy policies and security practices of everything we use, such as the hosting services."
+msgstr "Usamos una combinación de medidas físicas, técnicas y administrativas para proteger la información que recogemos. En Bitpart elegimos con cuidado nuestros servicios y herramientas. Es importante que sigan buenas prácticas de seguridad, como HTTPS, la verificación en dos pasos y la posibilidad de usar una contraseña segura. Hemos revisado las políticas de privacidad y las prácticas de seguridad de todo lo que usamos, como los servicios de alojamiento."
+
+#: app/[locale]/tou-and-privacy/page.js:866
+msgid "We use a third party hosting service for the data repository for Bitpart, to process and store the data needed to run Bitpart (such as message data, randomly generated numbers used to identify unique Bot Users interacting with a bot, metadata from conversations, etc)."
+msgstr "Usamos un servicio de alojamiento externo para el repositorio de datos de Bitpart, para tratar y guardar los datos necesarios para que Bitpart funcione (como datos de mensajes, números generados aleatoriamente para identificar a cada usuario que interactúa con un bot, metadatos de conversaciones, etc.)."
+
+#: app/[locale]/tou-and-privacy/page.js:875
+msgid "We use another third party hosting service for our email server, to process and store data that is needed to support users of Bitpart make enquiries or seek help over email."
+msgstr "Usamos otro servicio de alojamiento externo para nuestro servidor de correo, para tratar y guardar los datos necesarios para que los usuarios de Bitpart puedan hacer consultas o pedir ayuda por correo electrónico."
+
+#: app/[locale]/tou-and-privacy/page.js:459
+msgid "We use robust and state of the art security measures to ensure that data on the Bitpart website and server cannot be hacked, but there is always a chance. Please bear this in mind when using Bitpart."
+msgstr "Usamos medidas de seguridad sólidas y avanzadas para que no se puedan hackear los datos de la web y el servidor de Bitpart, pero siempre existe un riesgo. Tenlo en cuenta al usar Bitpart."
+
+#: app/[locale]/tou-and-privacy/page.js:1172
+msgid "We used a variety of different resources and inspirations to draft the above Terms and Privacy Policy. We would like to acknowledge and thank <0>Gender Rights in Tech</0>, <1>Terms-we-Serve-With</1>, <2>Tunnel Bear</2>, <3>Contributor Covenant</3>, <4>IAPP</4>, <5>White Fuse</5>, and <6>Projects By If</6> for their examples. We would also like to thank <7>Superbloom</7> for their support in drafting the Privacy Policy."
+msgstr "Para redactar las condiciones y la política de privacidad anteriores nos basamos en diversos recursos e inspiraciones. Queremos reconocer y agradecer sus ejemplos a <0>Gender Rights in Tech</0>, <1>Terms-we-Serve-With</1>, <2>Tunnel Bear</2>, <3>Contributor Covenant</3>, <4>IAPP</4>, <5>White Fuse</5> y <6>Projects By If</6>. También queremos agradecer a <7>Superbloom</7> su apoyo en la redacción de la política de privacidad."
+
+#: app/[locale]/about/page.js:70
+msgid "We were inspired to develop Bitpart by the need we saw for it within communities we are a part of and work with. Dormant, similar projects such as Ionosphere and Signalboost also brought us inspiration."
+msgstr "Nos animamos a desarrollar Bitpart por la necesidad que vimos en las comunidades de las que formamos parte y con las que trabajamos. También nos inspiraron proyectos similares ya inactivos, como Ionosphere y Signalboost."
+
+#: app/[locale]/tou-and-privacy/page.js:497
+msgid "We will do our best to keep Bitpart working smoothly. In some instances there may be delays or outages for reasons beyond our control (like emergencies, network problems, third party services, etc.) If the issue lies with Bitpart, we will inform you and get things working again as soon as possible."
+msgstr "Haremos todo lo posible para que Bitpart funcione sin problemas. En algunos casos puede haber retrasos o interrupciones por motivos ajenos a nosotros (como emergencias, problemas de red, servicios de terceros, etc.). Si el problema es de Bitpart, te informaremos y lo solucionaremos lo antes posible."
+
+#: app/[locale]/faq/page.js:1162
+msgid "We’re taking all precautions, but there are some inherent risks. Depending on your privacy needs, context, and technological capacity, you may want to consider setting up your own instance of Bitpart using"
+msgstr "Tomamos todas las precauciones, pero hay algunos riesgos inherentes. Según tus necesidades de privacidad, tu contexto y tu capacidad técnica, puede que quieras instalar tu propia instancia de Bitpart usando el"
+
+#: app/[locale]/tou-and-privacy/page.js:803
+msgid "Website (dashboard) functionality"
+msgstr "Funciones de la web (panel)"
+
+#: app/[locale]/tou-and-privacy/page.js:806
+msgid "Website login/out collected through cookies"
+msgstr "Inicio y cierre de sesión en la web, recogidos mediante cookies"
+
+#: app/[locale]/page.js:55
+msgid "welcome to bitpart."
+msgstr "te damos la bienvenida a bitpart."
+
+#: app/[locale]/faq/page.js:225
+#: app/[locale]/faq/page.js:785
+msgid "What can I use a Bitpart bot for?"
+msgstr "¿Para qué puedo usar un bot de Bitpart?"
+
+#: app/[locale]/faq/page.js:242
+#: app/[locale]/faq/page.js:1062
+msgid "What does it cost to use Bitpart?"
+msgstr "¿Cuánto cuesta usar Bitpart?"
+
+#: app/[locale]/faq/page.js:188
+#: app/[locale]/faq/page.js:537
+msgid "What is Bitpart?"
+msgstr "¿Qué es Bitpart?"
+
+#: app/[locale]/faq/page.js:237
+msgid "What languages are available for Bitpart?"
+msgstr "¿En qué idiomas está disponible Bitpart?"
+
+#: app/[locale]/faq/page.js:1031
+msgid "What languages does Bitpart come in?"
+msgstr "¿En qué idiomas está Bitpart?"
+
+#: app/[locale]/faq/page.js:764
+msgid "When setting up a bot using your Bitpart dashboard, you will be requested to add a Signal account as a linked device. You'll therefore be able to see all bot conversations on the device you used to set up your bot, and any other linked devices."
+msgstr "Al configurar un bot desde tu panel de Bitpart, se te pedirá que añadas una cuenta de Signal como dispositivo vinculado. Así podrás ver todas las conversaciones del bot en el dispositivo que usaste para configurarlo y en cualquier otro dispositivo vinculado."
+
+#: app/[locale]/tou-and-privacy/page.js:153
+#: app/[locale]/tou-and-privacy/page.js:863
+msgid "When We Share Your Data"
+msgstr "Cuándo compartimos tus datos"
+
+#: app/[locale]/tou-and-privacy/page.js:678
+msgid "When you use Bitpart, we collect the following information:"
+msgstr "Cuando usas Bitpart, recogemos esta información:"
+
+#: app/[locale]/faq/page.js:290
+#: app/[locale]/faq/page.js:1331
+msgid "Where does Bitpart store my data?"
+msgstr "¿Dónde guarda Bitpart mis datos?"
+
+#: app/[locale]/tou-and-privacy/page.js:408
+msgid "While Bitpart can delete records that a conversation took place between a Bot User and a Bitpart chatbot, it is not able to control what data a Bot Creator’s device collects and processes (such as all conversations and message content), where and how a Bot Creator stores data, or to delete data from a Bot Creator’s device."
+msgstr "Aunque Bitpart puede borrar el registro de que hubo una conversación entre un usuario del bot y un chatbot de Bitpart, no puede controlar qué datos recoge y procesa el dispositivo de un creador de bots (como todas las conversaciones y el contenido de los mensajes), dónde y cómo guarda los datos un creador de bots, ni borrar datos del dispositivo de un creador de bots."
+
+#: app/[locale]/tou-and-privacy/page.js:1013
+msgid "While we use these precautions to safeguard your information, we cannot guarantee the security of the networks, systems, servers, devices, and databases we operate or that are operated on our behalf."
+msgstr "Aunque usamos estas precauciones para proteger tu información, no podemos garantizar la seguridad de las redes, sistemas, servidores, dispositivos y bases de datos que gestionamos o que se gestionan en nuestro nombre."
+
+#: app/[locale]/tou-and-privacy/page.js:136
+#: app/[locale]/tou-and-privacy/page.js:612
+msgid "Who are we?"
+msgstr "¿Quiénes somos?"
+
+#: app/[locale]/faq/page.js:428
+#: app/[locale]/faq/page.js:2102
+msgid "Why do I get an error message when I try to connect my bot to the Signal account?"
+msgstr "¿Por qué me sale un mensaje de error al intentar conectar mi bot a la cuenta de Signal?"
+
+#: app/[locale]/tou-and-privacy/page.js:141
+#: app/[locale]/tou-and-privacy/page.js:636
+msgid "Why Do We Collect Your Data?"
+msgstr "¿Por qué recogemos tus datos?"
+
+#: app/[locale]/faq/page.js:318
+#: app/[locale]/faq/page.js:1446
+msgid "Why shouldn’t I use my personal number/personal Signal account for the bot?"
+msgstr "¿Por qué no debería usar mi número o mi cuenta personal de Signal para el bot?"
+
+#: app/[locale]/faq/page.js:1516
+msgid "With this method, you can use a virtual (VoIP) number, so long as it receives SMS or calls. Setting up the CLI does require some technical capacity and familiarity with the terminal. The commandline interface and documentation are"
+msgstr "Con este método puedes usar un número virtual (VoIP), siempre que reciba SMS o llamadas. Configurar la CLI requiere cierta capacidad técnica y familiaridad con la terminal. La interfaz de línea de comandos y su documentación están"
+
+#: app/[locale]/tou-and-privacy/page.js:399
+msgid "Within each conversation with a Bitpart bot, a Bot User is able to opt whether to agree to Bitpart’s data policy or delete their data by sending “Delete” to the bot. Selecting to delete their data will end the conversation and the bot will delete the Bot User’s data from Bitpart’s server."
+msgstr "En cada conversación con un bot de Bitpart, el usuario del bot puede elegir si acepta la política de datos de Bitpart o borra sus datos enviando “Borrar” al bot. Si decide borrar sus datos, la conversación terminará y el bot borrará los datos del usuario del servidor de Bitpart."
+
+#: app/[locale]/faq/page.js:907
+msgid "Yes, a person using your helpdesk can opt to speak directly with an Admin, should they have a question that is beyond the scope of the helpdesk’s automated responses. The Bot Creator can set up Admins to whom messages are forwarded for these requests."
+msgstr "Sí, una persona que usa tu servicio de ayuda puede pedir hablar directamente con un administrador si tiene una pregunta que va más allá de las respuestas automáticas del servicio. El creador del bot puede configurar administradores a los que se reenvían los mensajes para estas solicitudes."
+
+#: app/[locale]/faq/page.js:940
+msgid "Yes, if a Bot User needs additional help, they can opt to speak to a human (the Bot Creator or an Admin). The Bot Creator can set up Admins to whom messages are forwarded for these requests."
+msgstr "Sí, si un usuario del bot necesita más ayuda, puede pedir hablar con una persona (el creador del bot o un administrador). El creador del bot puede configurar administradores a los que se reenvían los mensajes para estas solicitudes."
+
+#: app/[locale]/faq/page.js:972
+msgid "Yes, if a Bot User needs additional\\ help, they can opt to speak to a human (the Bot Creator or an Admin). The Bot Creator can set up Admins to whom messages are forwarded for these requests."
+msgstr "Sí, si un usuario del bot necesita más\\ ayuda, puede pedir hablar con una persona (el creador del bot o un administrador). El creador del bot puede configurar administradores a los que se reenvían los mensajes para estas solicitudes."
+
+#: app/[locale]/faq/page.js:2132
+msgid "Yes, if your account has an email address. Use the <0>Forgot your password?</0> link on the login page and we'll email you a link to choose a new password. Once you've confirmed an email address, reset links are only sent to that confirmed address. You can add or change your email address from your Settings page while logged in."
+msgstr "Sí, si tu cuenta tiene un correo electrónico. Usa el enlace <0>¿Has olvidado tu contraseña?</0> de la página de inicio de sesión y te enviaremos un enlace para elegir una contraseña nueva. Una vez confirmado un correo electrónico, los enlaces de restablecimiento solo se envían a esa dirección confirmada. Puedes añadir o cambiar tu correo electrónico desde la página de Ajustes con la sesión iniciada."
+
+#: app/[locale]/faq/page.js:1570
+msgid "Yes. At the end of the “Create your bot” process, the last step (\"Use your Bot\") gives you a passcode. A Bot Creator can share the passcode with those members of their team that would be administering the bot, referred to here as \"Admins.\""
+msgstr "Sí. Al final del proceso “Crea tu bot”, el último paso (\"Usa tu bot\") te da un código de acceso. Un creador de bots puede compartir el código con las personas de su equipo que vayan a administrar el bot, a las que aquí llamamos \"administradores\"."
+
+#: app/[locale]/faq/page.js:880
+msgid "Yes. Tips can be forwarded to members of your team (Admins). An Admin or Bot Creator can also follow up with the person who sent the tip, if they opted in to be contacted. "
+msgstr "Sí. Las denuncias se pueden reenviar a personas de tu equipo (administradores). Un administrador o el creador del bot también puede hacer seguimiento con la persona que envió la denuncia, si aceptó que la contacten. "
+
+#: app/[locale]/faq/page.js:567
+msgid "Yes. You will be asked to link a Signal account when creating a Bitpart bot. The Signal account with which you create your bot will be the same number you use to interact with your Bot Users on your Signal app."
+msgstr "Sí. Se te pedirá que vincules una cuenta de Signal al crear un bot de Bitpart. La cuenta de Signal con la que crees tu bot será el mismo número que usarás para hablar con los usuarios de tu bot en tu app de Signal."
+
+#: app/[locale]/faq/page.js:1931
+msgid "Yes. Your Bitpart bot will continue to work even if the device that the Signal account your bot is connected to is turned off. We recommend turning on your device at least once every 30 days to make sure that the Signal account running your bot is working. For better responsiveness and management, you may also wish to frequently check the Signal account your bot is connected to."
+msgstr "Sí. Tu bot de Bitpart seguirá funcionando aunque esté apagado el dispositivo de la cuenta de Signal a la que está conectado. Te recomendamos encender el dispositivo al menos una vez cada 30 días para asegurarte de que la cuenta de Signal de tu bot funciona. Para responder mejor y gestionarlo, también te puede interesar revisar a menudo la cuenta de Signal a la que está conectado tu bot."
+
+#: app/[locale]/faq/page.js:2050
+msgid "You are able to see all bot conversations on the primary device (where you set up the Signal account you use for your bot) and any other linked devices. The conversations are not visible on the Bitpart site. There is no list of users (as Bitpart does not collect or store this information). The best way to see who has interacted with your bot is by checking the Signal account your bot uses on the primary device (i.e. a phone) or any other linked devices."
+msgstr "Puedes ver todas las conversaciones del bot en el dispositivo principal (donde configuraste la cuenta de Signal que usas para tu bot) y en cualquier otro dispositivo vinculado. Las conversaciones no se ven en la web de Bitpart. No hay lista de usuarios (porque Bitpart no recoge ni guarda esa información). La mejor forma de ver quién ha interactuado con tu bot es revisar la cuenta de Signal de tu bot en el dispositivo principal (es decir, un teléfono) o en cualquier otro dispositivo vinculado."
+
+#: app/[locale]/faq/page.js:2276
+msgid "You can delete a bot, and set up a new bot which uses the same number and Signal username. Please be mindful of who you might have already shared the number and Signal username with previously. Please note that when you delete a bot, it deletes all past conversations on the Bitpart server but not on the Signal account and device, unless you do this manually."
+msgstr "Puedes borrar un bot y crear otro nuevo que use el mismo número y nombre de usuario de Signal. Ten en cuenta con quién puedes haber compartido antes el número y el nombre de usuario de Signal. Al borrar un bot se borran todas las conversaciones anteriores del servidor de Bitpart, pero no de la cuenta de Signal ni del dispositivo, a menos que lo hagas manualmente."
+
+#: app/[locale]/faq/page.js:1880
+msgid "you can edit your profile"
+msgstr "puedes editar tu perfil"
+
+#: app/[locale]/faq/page.js:2029
+msgid "You cannot see who is subscribed to your broadcast channel in the form of a 'list,' and Bitpart does not collect or store this data. You are able to see all conversations on the primary device (where you set up the Signal account you use for your bot) and any other linked devices."
+msgstr "No puedes ver en forma de 'lista' quién está suscrito a tu canal de difusión, y Bitpart no recoge ni guarda estos datos. Puedes ver todas las conversaciones en el dispositivo principal (donde configuraste la cuenta de Signal que usas para tu bot) y en cualquier otro dispositivo vinculado."
+
+#: app/[locale]/faq/page.js:2020
+msgid "You cannot upload a list of contacts to the broadcast bot. Instead, you will have to share the Signal username or phone number to which your bot is connected, and individuals must actively opt in to your broadcast channel. Bitpart is designed this way to better protect your privacy, and that of your channel subscribers."
+msgstr "No puedes subir una lista de contactos al bot de difusión. En su lugar, tendrás que compartir el nombre de usuario o el número de teléfono de Signal al que está conectado tu bot, y cada persona debe suscribirse activamente a tu canal de difusión. Bitpart está diseñado así para proteger mejor tu privacidad y la de quienes se suscriben a tu canal."
+
+#: app/[locale]/tou-and-privacy/page.js:1065
+msgid "You have a range of rights over your data, which include the following:"
+msgstr "Tienes diversos derechos sobre tus datos, entre ellos:"
+
+#: app/[locale]/tou-and-privacy/page.js:1078
+msgid "You have the right of access to your information."
+msgstr "Tienes derecho a acceder a tu información."
+
+#: app/[locale]/tou-and-privacy/page.js:1072
+msgid "You have the right to ask for rectification and/or deletion of your information."
+msgstr "Tienes derecho a pedir la rectificación o el borrado de tu información."
+
+#: app/[locale]/tou-and-privacy/page.js:1081
+msgid "You have the right to have the processing of your personal data restricted."
+msgstr "Tienes derecho a que se limite el tratamiento de tus datos personales."
+
+#: app/[locale]/tou-and-privacy/page.js:1087
+msgid "You have the right to object to the processing of your personal data."
+msgstr "Tienes derecho a oponerte al tratamiento de tus datos personales."
+
+#: app/[locale]/tou-and-privacy/page.js:333
+msgid "You need to create an account in order to use Bitpart. We ask you for username and password, with the option to add an email. You can delete chatbots you have created in the dashboard of your account, and delete your account at any time by emailing us (<0>contact@bitp.art</0>)."
+msgstr "Tienes que crear una cuenta para usar Bitpart. Te pedimos un nombre de usuario y una contraseña, y puedes añadir un correo electrónico. Puedes borrar los chatbots que hayas creado desde el panel de tu cuenta y borrar tu cuenta en cualquier momento escribiéndonos (<0>contact@bitp.art</0>)."
+
+#: app/[locale]/faq/page.js:1630
+msgid "You should receive a confirmation from the bot."
+msgstr "Deberías recibir una confirmación del bot."
+
+#: app/[locale]/faq/page.js:1617
+msgid "your dashboard"
+msgstr "tu panel"
+
+#: app/[locale]/tou-and-privacy/page.js:181
+#: app/[locale]/tou-and-privacy/page.js:1057
+msgid "Your Data Rights"
+msgstr "Tus derechos sobre tus datos"

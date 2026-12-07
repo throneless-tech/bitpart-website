@@ -2,7 +2,7 @@ export const SOURCE_LOCALE = "en";
 
 export const PSEUDO_LOCALE = "ar-XB";
 
-export const SHIPPED_LOCALES = ["en"];
+export const SHIPPED_LOCALES = ["en", "es"];
 
 const RTL = ["ar", "fa", "he", "ur", "ps", "ku-arab", "yi", "dv"];
 
@@ -13,6 +13,7 @@ export const LOCALES =
 
 export const LOCALE_NAMES = {
   en: "English",
+  es: "Español",
   "ar-XB": "RTL test (pseudo)",
 };
 
