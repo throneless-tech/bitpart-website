@@ -532,7 +532,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="what-is-bitpart"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>What is Bitpart?</Trans>
         </Heading>
@@ -557,7 +557,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="do-i-need-signal"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>
             Do I need a Signal account to create and manage a Bitpart bot?
@@ -576,7 +576,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="other-platforms"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>
             Can I make a Bitpart bot for other messaging platforms besides
@@ -591,7 +591,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="how-does-bitpart-work"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>How does Bitpart work?</Trans>
         </Heading>
@@ -643,7 +643,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="multiple-admins"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>
             Can a Bitpart bot be managed by multiple members of my team?
@@ -682,7 +682,7 @@ export default function FAQ() {
           as="h4"
           className={geistMono.className}
           marginTop={6}
-          size="lg"
+          size="md"
         >
           <Trans>Broadcast channel:</Trans>
         </Heading>
@@ -704,7 +704,7 @@ export default function FAQ() {
           as="h4"
           className={geistMono.className}
           marginTop={6}
-          size="lg"
+          size="md"
         >
           <Trans>Tipline:</Trans>
         </Heading>
@@ -724,7 +724,7 @@ export default function FAQ() {
           as="h4"
           className={geistMono.className}
           marginTop={6}
-          size="lg"
+          size="md"
         >
           <Trans>Helpdesk, VPN, eSIM:</Trans>
         </Heading>
@@ -756,7 +756,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="how-does-bitpart-connect-to-signal"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>How does Bitpart connect to Signal?</Trans>
         </Heading>
@@ -780,7 +780,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="what-can-i-use-bitpart-for"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>What can I use a Bitpart bot for?</Trans>
         </Heading>
@@ -1009,7 +1009,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="is-separate-software-needed"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>
             Do I need to download software or an app to use Bitpart?
@@ -1026,7 +1026,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="what-languages-available"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>What languages does Bitpart come in?</Trans>
         </Heading>
@@ -1057,7 +1057,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="what-is-cost"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>What does it cost to use Bitpart?</Trans>
         </Heading>
@@ -1103,7 +1103,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="is-bitpart-safe"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>Is Bitpart safe to use?</Trans>
         </Heading>
@@ -1126,7 +1126,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="is-bitpart-encrypted"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>Is Bitpart encrypted?</Trans>
         </Heading>
@@ -1184,7 +1184,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="can-bitpart-be-used-maliciously"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>Can Bitpart be used by malicious actors?</Trans>
         </Heading>
@@ -1280,7 +1280,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="where-does-bitpart-store-data"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>Is Bitpart open source?</Trans>
         </Heading>
@@ -1303,7 +1303,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="can-bitpart-see-my-messages"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>Can Bitpart see my messages?</Trans>
         </Heading>
@@ -1326,7 +1326,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="where-does-bitpart-store-data"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>Where does Bitpart store my data?</Trans>
         </Heading>
@@ -1353,7 +1353,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="how-do-i-know-i-can-trust-bitpart"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>How do I know I can trust Bitpart?</Trans>
         </Heading>
@@ -1441,7 +1441,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="why-shouldnt-i-use-my-personal-number"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>
             Why shouldn’t I use my personal number/personal Signal account for
@@ -1461,7 +1461,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="how-do-i-set-up-new-signal-account"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>How do I set up a new Signal account?</Trans>
         </Heading>
@@ -1475,7 +1475,7 @@ export default function FAQ() {
           as="h4"
           className={geistMono.className}
           marginTop={8}
-          size="lg"
+          size="md"
         >
           <Trans>Option 1: SIM card and mobile phone.</Trans>
         </Heading>
@@ -1506,7 +1506,7 @@ export default function FAQ() {
           as="h4"
           className={geistMono.className}
           marginTop={8}
-          size="lg"
+          size="md"
         >
           <Trans>
             Option 2: Commandline interface (CLI) and a phone number.
@@ -1562,7 +1562,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="multiple-admins-2"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>Can a Bitpart bot be managed by multiple Admins?</Trans>
         </Heading>
@@ -1601,7 +1601,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="forwarding-and-passcodes"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>How can I set up forwarding? How do I use the passcode?</Trans>
         </Heading>
@@ -1663,7 +1663,7 @@ export default function FAQ() {
           as="h4"
           className={geistMono.className}
           marginTop={8}
-          size="lg"
+          size="md"
         >
           <Trans>How to remove forwarding / passcode:</Trans>
         </Heading>
@@ -1691,7 +1691,7 @@ export default function FAQ() {
           as="h4"
           className={geistMono.className}
           marginTop={8}
-          size="lg"
+          size="md"
         >
           <Trans>How many accounts can use the passcode?</Trans>
         </Heading>
@@ -1708,7 +1708,7 @@ export default function FAQ() {
           as="h4"
           className={geistMono.className}
           marginTop={8}
-          size="lg"
+          size="md"
         >
           <Trans>How can I change the passcode?</Trans>
         </Heading>
@@ -1729,7 +1729,7 @@ export default function FAQ() {
           as="h4"
           className={geistMono.className}
           marginTop={8}
-          size="lg"
+          size="md"
         >
           <Trans>How can I tell who has the passcode?</Trans>
         </Heading>
@@ -1760,7 +1760,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="alternatives-to-passcode"
           marginTop={8}
-          size="lg"
+          size="md"
         >
           <Trans>Alternatives to passcode: linking devices</Trans>
         </Heading>
@@ -1795,7 +1795,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="how-can-i-delete-conversations"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>How can I delete conversations?</Trans>
         </Heading>
@@ -1833,7 +1833,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="how-can-i-edit-text"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>How can I edit the text in my bot?</Trans>
         </Heading>
@@ -1851,7 +1851,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="how-can-i-change-bot-name"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>How can I change the bot name?</Trans>
         </Heading>
@@ -1887,7 +1887,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="how-can-i-edit-text"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>My bot is getting spammed. What can I do?</Trans>
         </Heading>
@@ -1920,7 +1920,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="can-i-use-my-device"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>
             Can I use my own device to run a Bitpart bot that has been set up on
@@ -2009,7 +2009,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="broadcast-channel-contacts"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>
             Do I need to upload a list of contacts to create my broadcast
@@ -2039,7 +2039,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="broadcast-channel-who-is-using-it"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>
             How can I see who is using my bot? How can I see who subscribed to
@@ -2062,7 +2062,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="broadcast-channel-remove"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>
             How can I remove someone who has signed up to receive messages from
@@ -2097,7 +2097,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="why-do-i-get-an-error-message"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>
             Why do I get an error message when I try to connect my bot to the
@@ -2124,7 +2124,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="can-i-reset-password"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>Can I reset my password?</Trans>
         </Heading>
@@ -2165,7 +2165,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="how-can-i-contact-you"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>
             I have another issue or question, how can I contact you?
@@ -2207,7 +2207,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="can-i-turn-bot-off-on"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>Can I turn my bot off & on?</Trans>
         </Heading>
@@ -2223,7 +2223,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="how-can-i-delete-bot"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>How can I delete my bot?</Trans>
         </Heading>
@@ -2265,7 +2265,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="can-i-reuse-bot"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>
             Can I build a new bot on a Signal account I had previously used for
@@ -2302,7 +2302,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="can-we-collaborate"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>Can we collaborate on building Bitpart?</Trans>
         </Heading>
@@ -2328,7 +2328,7 @@ export default function FAQ() {
           className={geistMono.className}
           id="how-can-i-contact-you-code"
           marginTop={8}
-          size="xl"
+          size="2xl"
         >
           <Trans>
             I’ve reviewed Bitpart’s code and have an idea / a report / a
