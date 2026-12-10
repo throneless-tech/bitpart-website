@@ -1,4 +1,5 @@
 const { defineConfig } = require("@lingui/cli");
+const { formatter } = require("@lingui/format-po");
 
 module.exports = defineConfig({
   sourceLocale: "en",
@@ -21,6 +22,6 @@ module.exports = defineConfig({
       include: ["<rootDir>/app"],
     },
   ],
-  format: "po",
+  format: formatter({ lineNumbers: false }),
   compileNamespace: "json",
 });
