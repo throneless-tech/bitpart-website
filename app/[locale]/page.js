@@ -1,5 +1,5 @@
 "use client";
-import { Trans } from "@lingui/react/macro";
+import { Trans, useLingui } from "@lingui/react/macro";
 
 // base imports
 import React from "react";
@@ -28,6 +28,7 @@ import { useColorModeValue } from "@/app/_components/ui/color-mode";
 
 export default function Home() {
   const dashboard = useDashboardUrl();
+  const { i18n } = useLingui();
 
   // color mode
   const color = useColorModeValue("black", "white");
@@ -157,7 +158,9 @@ export default function Home() {
               <Button
                 as="a"
                 colorPalette="purple"
-                href={dashboard ? `${dashboard}/signup` : "#"}
+                href={
+                  dashboard ? `${dashboard}/signup?lang=${i18n.locale}` : "#"
+                }
                 marginTop={4}
               >
                 <Trans>Get started</Trans>

@@ -51,7 +51,7 @@ export default function Header() {
   const color = useColorModeValue("black", "white");
   const textColor = useColorModeValue("purple.600", "purple.400");
   const dashboard = useDashboardUrl();
-  const loginUrl = dashboard ? `${dashboard}/login` : "#";
+  const loginUrl = dashboard ? `${dashboard}/login?lang=${locale}` : "#";
 
   return (
     <Box

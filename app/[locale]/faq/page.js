@@ -1611,7 +1611,7 @@ export default function FAQ() {
             <ClientOnly>
               <Link
                 color={color}
-                href={`${dashboard}/my-bots`}
+                href={`${dashboard}/my-bots?lang=${i18n.locale}`}
                 variant="underline"
               >
                 <Trans>your dashboard</Trans>
@@ -2133,7 +2133,7 @@ export default function FAQ() {
             Yes, if your account has an email address. Use the{" "}
             <Link
               color={color}
-              href={`${dashboard}/forgot-password`}
+              href={`${dashboard}/forgot-password?lang=${i18n.locale}`}
               variant="underline"
             >
               Forgot your password?
@@ -2232,7 +2232,7 @@ export default function FAQ() {
           <ClientOnly>
             <Link
               color={color}
-              href={`${dashboard}/my-bots`}
+              href={`${dashboard}/my-bots?lang=${i18n.locale}`}
               variant="underline"
             >
               <Trans>"My Bots."</Trans>
