@@ -50,3 +50,20 @@ push `ghcr.io/throneless-tech/bitpart-website`.
 ## License
 
 [GNU Affero General Public License v3.0](LICENSE.md)
+
+## Translating
+
+Pages are translated with [Lingui](https://lingui.dev) and gettext catalogs in
+`locales/<language>/messages.po`; English (`locales/en/messages.po`) is the source. Each
+language is built as its own static pages under `/<language>/`, and `/` sends visitors to the
+best match for their browser (with plain links when JavaScript is off). The pages that existed
+before translations (`/about`, `/faq`, `/tou-and-privacy`) redirect to `/en/…`.
+
+Translations are managed on [Hosted Weblate](https://hosted.weblate.org): gettext PO files, file
+mask `locales/*/messages.po`, base `locales/en/messages.po`, push branch `develop`. To ship a
+language, add it to `SHIPPED_LOCALES` and `LOCALE_NAMES` in `app/_i18n/locales.js`; the language
+switcher appears once there's more than one. Right-to-left languages switch direction
+automatically. Outside production builds a pseudo-localized right-to-left test language (`ar-XB`)
+is included.
+
+`npm run i18n:extract` updates the catalogs and CI runs `npm run i18n:check`.

@@ -1,0 +1,2014 @@
+# Machine translation for testing only — replace before production.
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2026-12-09 22:48+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+"Language: sr-Cyrl\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Plural-Forms: \n"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid ", for those who wish to examine it."
+msgstr ", за оне који желе да га прегледају."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid ", is a technology worker-cooperative specialized in building technology and providing digital security trainings for social justice oriented community organizations, activist groups, and non-profits."
+msgstr ", је технолошка радничка задруга специјализована за изградњу технологије и држање обука о дигиталној безбедности за друштвене организације, активистичке групе и непрофитне организације посвећене социјалној правди."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid ", which would allow you to host data on your own servers."
+msgstr ", што би ти омогућило да чуваш податке на сопственим серверима."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid ". Bot Creators can host data on their own servers."
+msgstr ". Креатори ботова могу да чувају податке на сопственим серверима."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid ". Once the bot is set up, all interactions take place over Signal."
+msgstr ". Када се бот подеси, сва комуникација се одвија преко Signal-а."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid ". We will respond within 48 hours on weekdays and aim to respond faster."
+msgstr ". Одговорићемо у року од 48 сати радним данима, а трудимо се да одговоримо и брже."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "\"My Bots.\""
+msgstr "„Моји ботови“."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "(Please see how to use passcodes.)"
+msgstr "(Погледај како се користе приступни кодови.)"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "(see below)"
+msgstr "(види испод)"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "<0>Admin:</0> An individual who has been given a bot passcode by a Bot Creator to manage the bot. An Admin is able to send out broadcast messages (broadcast bot) using their own Signal Account, or receive tips reported to a tipline or human support requests sent to a helpdesk, VPN or eSIM distribution, which are forwarded by the bot to the Admin’s Signal account."
+msgstr "<0>Админ:</0> Особа којој је Креатор бота дао приступни код бота да би управљала ботом. Админ може да шаље поруке на канал за емитовање (бот за емитовање) са сопственог Signal налога или да прима дојаве послате линији за дојаве или захтеве за подршку уживо послате хелпдеску, дистрибуцији VPN-а или eSIM-а, које бот прослеђује на Signal налог админа."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "<0>Administrators:</0> Additional users who are able to send messages"
+msgstr "<0>Администратори:</0> Додатни корисници који могу да шаљу поруке"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "<0>Bot Creators:</0> An individual, group or organization who have set up an account and create chatbots using Bitpart."
+msgstr "<0>Креатори ботова:</0> Особа, група или организација која је направила налог и прави чет-ботове помоћу Bitpart-а."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "<0>Bot Creators:</0> An individual, group or organization who set up a Bitpart account and create chatbots using Bitpart."
+msgstr "<0>Креатори ботова:</0> Особа, група или организација која направи Bitpart налог и прави чет-ботове помоћу Bitpart-а."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "<0>Bot Users:</0> The people who engage with a bot created by a Bitpart bot creator (for instance, they join a broadcast line, seek help from a helpdesk, report a tip to a tipline, seek to download eSIMs or VPNs distributed by a particular service). Bot Users may not be aware of Bitpart (though it should be clear to them that they are interacting with a bot)."
+msgstr "<0>Корисници бота:</0> Људи који комуницирају са ботом који је направио Bitpart креатор бота (на пример, придружују се каналу за емитовање, траже помоћ од хелпдеска, шаљу дојаву линији за дојаве, желе да преузму eSIM или VPN који дели одређена служба). Корисници бота можда не знају за Bitpart (иако би требало да им буде јасно да комуницирају са ботом)."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "<0>Bot Users:</0> The people who engage with a bot created by a Bitpart Bot Creator (for instance, they join a broadcast line, seek help from a helpdesk, report a tip to a tipline, seek to download eSIMs or VPNs distributed by a particular service). They should be told in their initial interaction with the bot that they are engaging with an automated system, but they are likely not aware of Bitpart."
+msgstr "<0>Корисници бота:</0> Људи који комуницирају са ботом који је направио Bitpart Креатор бота (на пример, придружују се каналу за емитовање, траже помоћ од хелпдеска, шаљу дојаву линији за дојаве, желе да преузму eSIM или VPN који дели одређена служба). У првом контакту са ботом треба да им се каже да комуницирају са аутоматизованим системом, али највероватније не знају за Bitpart."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "<0>Bot Users:</0> The people who engage with a bot created by a Bitpart Bot Creator or run by an Admin (for instance, they join a broadcast channel, seek help from a helpdesk, report a tip to a tipline, or seek to download the eSIMs or VPNs a Bot Creator is distributing). Your Bot Users may not be aware that you are using Bitpart as a tool to provide them these services, though they may be able to recognize that they are interacting with a bot."
+msgstr "<0>Корисници бота:</0> Људи који комуницирају са ботом који је направио Bitpart Креатор бота или којим управља Админ (на пример, придружују се каналу за емитовање, траже помоћ од хелпдеска, шаљу дојаву линији за дојаве или желе да преузму eSIM или VPN који Креатор бота дели). Твоји Корисници бота можда не знају да користиш Bitpart као алат за пружање ових услуга, иако могу да препознају да комуницирају са ботом."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "<0>Bot:</0> A bot is the communications service you create when using the Bitpart messaging tool. The bot can incorporate automated messages, and is tailored to five different purposes currently available on the Bitpart platform: broadcast channel, tipline, helpdesk, eSIM distribution, and VPN distribution."
+msgstr "<0>Бот:</0> Бот је комуникациона услуга коју правиш помоћу Bitpart алата за поруке. Бот може да садржи аутоматске поруке и прилагођен је за пет различитих намена које су тренутно доступне на Bitpart платформи: канал за емитовање, линија за дојаве, хелпдеск, дистрибуција eSIM-а и дистрибуција VPN-а."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "<0>Broadcast channel:</0> A Bitpart bot that enables a Bot Creator or an Admin to send broadcast messages to many Signal accounts at once. The Bot Creator and Admin can do so anonymously from their own Signal accounts, with only the bot's Signal account (which relays the broadcast messages) visible to recipients."
+msgstr "<0>Канал за емитовање:</0> Bitpart бот који Креатору бота или Админу омогућава да шаље поруке многим Signal налозима одједном. Креатор бота и Админ то могу да раде анонимно са својих Signal налога, а примаоцима је видљив само Signal налог бота (који преноси поруке)."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "<0>eSIM Distribution:</0> A Bitpart bot that distributes eSIMs to Bot Users. A Bot Creator or an Admin can also send personalized messages directly to the member when the support they need is beyond the scope of the automated responses available."
+msgstr "<0>Дистрибуција eSIM-а:</0> Bitpart бот који дели eSIM картице Корисницима бота. Креатор бота или Админ може и директно да шаље персонализоване поруке члану када му је потребна подршка која превазилази доступне аутоматске одговоре."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "<0>For Broadcast channel bots:</0> The passcode you receive at the end of the Bot creation process must be used by whoever will be sending the broadcast messages in order for the bot to work."
+msgstr "<0>За ботове канала за емитовање:</0> Приступни код који добијеш на крају процеса прављења бота мора да користи свако ко ће слати поруке на канал, да би бот радио."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "<0>For Tipline, helpdesk, VPN, and eSIM bots:</0> The passcode is optional to use. It allows for messages from Bot Users to be forwarded to another number (such as tips received via a tipline bot; or requests for extra support via the helpdesk, VPN, or eSIM bots). Forwarding may be particularly useful if you have multiple team members or if your bot has many people using it."
+msgstr "<0>За ботове линије за дојаве, хелпдеска, VPN-а и eSIM-а:</0> Коришћење приступног кода је опционо. Омогућава да се поруке Корисника бота прослеђују на други број (на пример дојаве примљене преко бота линије за дојаве или захтеви за додатну подршку преко хелпдеска, VPN или eSIM ботова). Прослеђивање може бити посебно корисно ако имаш више чланова тима или ако твог бота користи много људи."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "<0>Helpdesk:</0> A Bitpart bot that interacts via Signal with a Bot User seeking support, through a series of automated responses that the Bot Creator curates. A Bot Creator or an Admin can also send personalized messages directly to the member when the support they need is beyond the scope of the automated responses available."
+msgstr "<0>Хелпдеск:</0> Bitpart бот који преко Signal-а комуницира са Корисником бота коме је потребна подршка, кроз низ аутоматских одговора које уређује Креатор бота. Креатор бота или Админ може и директно да шаље персонализоване поруке члану када му је потребна подршка која превазилази доступне аутоматске одговоре."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "<0>Important note:</0> As Bitpart relays messages between Bot Creators and Bot Users, data will be present in the Signal applications and any connected devices that they are using to engage with or run a Bitpart bot. Bitpart can delete from its servers that a conversation took place between a Bot User and a Bitpart chatbot. However, Bitpart is not able to control what data a Bot Creator’s device collects and processes, where and how a Bot Creator stores data, or to delete data from a Bot Creator’s device."
+msgstr "<0>Важна напомена:</0> Пошто Bitpart преноси поруке између Креатора ботова и Корисника бота, подаци ће постојати у Signal апликацијама и на свим повезаним уређајима које користе за комуникацију са Bitpart ботом или за управљање њиме. Bitpart може са својих сервера да обрише податак да се разговор између Корисника бота и Bitpart чет-бота одиграо. Међутим, Bitpart не може да контролише које податке уређај Креатора бота прикупља и обрађује, где и како Креатор бота чува податке, нити може да брише податке са уређаја Креатора бота."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "<0>The Bitpart server acts as an “end” in Signal’s end-to-end encryption.</0> Messages are encrypted between your bot and anyone who messages it (as all Signal messages are). In order for Bitpart to work, the bot connects to your Signal account as a linked device."
+msgstr "<0>Bitpart сервер делује као „крај“ у Signal енкрипцији с краја на крај.</0> Поруке су шифроване између твог бота и свакога ко му пише (као и све Signal поруке). Да би Bitpart радио, бот се повезује са твојим Signal налогом као повезани уређај."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "<0>Tipline:</0> A Bitpart bot that allows anyone with a Signal account to report a tip. The tip is received in the form of a Signal message sent to the Signal account that was used to create the bot, with the option for tips to be forwarded to Bot Creators and Admins."
+msgstr "<0>Линија за дојаве:</0> Bitpart бот који свакоме ко има Signal налог омогућава да пошаље дојаву. Дојава стиже у облику Signal поруке послате на Signal налог који је коришћен за прављење бота, уз могућност да се дојаве прослеђују Креаторима ботова и Админима."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "<0>VPN Distribtuion:</0> Bitpart bot that distributes VPN codes to Bot Users. A Bot Creator or an Admin can also send personalized messages directly to the member when the support they need is beyond the scope of the automated responses available."
+msgstr "<0>Дистрибуција VPN-а:</0> Bitpart бот који дели VPN кодове Корисницима бота. Креатор бота или Админ може и директно да шаље персонализоване поруке члану када му је потребна подршка која превазилази доступне аутоматске одговоре."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "<0>We appreciate your support</0> to help us run Bitpart."
+msgstr "<0>Захвални смо на твојој подршци</0> која нам помаже да одржавамо Bitpart."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "1- way communication only"
+msgstr "Само једносмерна комуникација"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "2-way communication, automated responses to frequently asked questions"
+msgstr "Двосмерна комуникација, аутоматски одговори на честа питања"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "2-way communication, but its role is mostly to receive information from your Bot Users Users"
+msgstr "Двосмерна комуникација, али је њена улога углавном примање информација од твојих Корисника бота"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "A Bot Creator can set up forwarding so that the tips received by a tipline bot are forwarded to Admins' Signal accounts. A Bot Creator shares a passcode to the team member they want to make an Admin, who in turn sends the passcode over Signal to the tipline bot Signal account. The tipline bot then recognizes that team member as an Admin. All Admins receive incoming tips directly to their own Signal account. If a tip sender opts in to be contacted, their contact information will be forwarded too."
+msgstr "Креатор бота може да подеси прослеђивање тако да се дојаве које прими бот линије за дојаве прослеђују на Signal налоге Админа. Креатор бота дели приступни код са чланом тима кога жели да постави за Админа, а тај члан шаље приступни код преко Signal-а на Signal налог бота линије за дојаве. Бот затим препознаје тог члана тима као Админа. Сви Админи примају нове дојаве директно на свој Signal налог. Ако пошиљалац дојаве пристане да буде контактиран, и његови контакт подаци ће бити прослеђени."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "A person receiving messages from a Bitpart bot can delete conversations from Bitpart by entering \"Delete\" at any time and following the instructions (typically, they will simply be asked to confirm and enter \"Delete\" again). This deletes the record of there being a conversation from Bitpart's servers, but does not delete any data from either the bot's Signal account or the recipient's Signal account."
+msgstr "Особа која прима поруке од Bitpart бота може у било ком тренутку да обрише разговоре из Bitpart-а тако што ће унети „Обриши“ и пратити упутства (обично ће само бити замољена да потврди и поново унесе „Обриши“). Тиме се са Bitpart сервера брише запис о томе да је разговор постојао, али се не бришу никакви подаци ни са Signal налога бота ни са Signal налога примаоца."
+
+#: app/[locale]/about/page.js
+#, fuzzy
+msgid "About us"
+msgstr "О нама"
+
+#: app/_components/header.js
+#, fuzzy
+msgid "About Us"
+msgstr "О нама"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Acceptable Behavior"
+msgstr "Прихватљиво понашање"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Account"
+msgstr "Налог"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Account information, including username, and an (optional) email address."
+msgstr "Подаци о налогу, укључујући корисничко име и (опционо) имејл адресу."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Accounts on the Bitpart platform are intended for individuals. There is currently no way to connect accounts and share bots across a team (though this is something we are considering for the future)."
+msgstr "Налози на Bitpart платформи намењени су појединцима. Тренутно не постоји начин да се налози повежу и ботови деле унутар тима (иако о томе размишљамо за будућност)."
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Acknowledgements"
+msgstr "Захвалнице"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "After connecting the Signal account to your bot when creating your bot, you will use passcodes to send out broadcast messages from your own Signal account (in the case of a broadcast bot) or receive tips and support requests that Bitpart will forward to your own Signal account."
+msgstr "Након што приликом прављења бота повежеш Signal налог са ботом, користићеш приступне кодове да шаљеш поруке на канал са сопственог Signal налога (у случају бота за емитовање) или да примаш дојаве и захтеве за подршку које ће Bitpart прослеђивати на твој Signal налог."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Alternatively, if you want multiple people on a team to view bot messages but don't necessarily want messages forwarded, you may want to consider linking a desktop or iPad version of Signal instead of using the passcode. This would involve using the linked device to see the messages that are being sent and received by the bot. You will then be able to see which devices are linked to the primary device in the Signal account settings, giving greater overview. Guidance on how to link a device can be found in Signal's support pages:"
+msgstr "Ако желиш да више људи у тиму види поруке бота, али не желиш нужно да се поруке прослеђују, можеш да размислиш о повезивању десктоп или iPad верзије Signal-а уместо коришћења приступног кода. То би значило коришћење повезаног уређаја за преглед порука које бот шаље и прима. Тада ћеш у подешавањима Signal налога моћи да видиш који су уређаји повезани са примарним уређајем, што даје бољи преглед. Упутства за повезивање уређаја можеш наћи на Signal страницама за подршку:"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Alternatives to passcode: linking devices"
+msgstr "Алтернативе приступном коду: повезивање уређаја"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "An individual who has an account on"
+msgstr "Особа која има налог на"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "An optional phone number associated with a bot (i.e. the number a Bot User will message)."
+msgstr "Опциони број телефона повезан са ботом (тј. број коме ће Корисник бота писати)."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "and"
+msgstr "и"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "and can create, edit, and delete bots."
+msgstr "и може да прави, уређује и брише ботове."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "and identifying your bot."
+msgstr "и идентификовање твог бота."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "As a tool designed to be used with Signal, Bitpart works to follow Signal’s privacy policies and standards while developing our own policies to better safeguard your data."
+msgstr "Као алат намењен коришћењу са Signal-ом, Bitpart настоји да прати Signal политике и стандарде приватности, док развија сопствене политике за бољу заштиту твојих података."
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "available on Github"
+msgstr "доступан на Github-у"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Based on your jurisdiction, you may also have the right to lodge a complaint with your local supervisory authority, if you feel your rights have been infringed. You can find a list of the current EU/EEA supervisory authorities here: <0>https://www.edpb.europa.eu/about-edpb/about-edpb/members_en</0> and the UK authority here: <1>https://ico.org.uk</1>."
+msgstr "У зависности од твоје јурисдикције, можда имаш и право да поднесеш притужбу локалном надзорном органу ако сматраш да су ти права повређена. Листу тренутних надзорних органа ЕУ/ЕЕП можеш наћи овде: <0>https://www.edpb.europa.eu/about-edpb/about-edpb/members_en</0>, а орган Уједињеног Краљевства овде: <1>https://ico.org.uk</1>."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Basis"
+msgstr "Основ"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "bitp.art"
+msgstr "bitp.art"
+
+#: app/_components/header.js
+#, fuzzy
+msgid "Bitpart"
+msgstr "Bitpart"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Bitpart allows people to create bots over Signal. One of the benefits of Signal is end-to-end encryption, so that message content is secured and only visible to the sender and receiver. Bitpart works by relaying messages. It acts as an “end” point. When a message is sent by a person on Signal using a Bitpart chatbot, it is received by Bitpart, before relaying the message on. Message contents are therefore ‘opened’ by the Bitpart server. This is momentary, as once the message is relayed on, the message content is not stored."
+msgstr "Bitpart омогућава људима да праве ботове на Signal-у. Једна од предности Signal-а је енкрипција с краја на крај, тако да је садржај поруке заштићен и видљив само пошиљаоцу и примаоцу. Bitpart ради тако што преноси поруке. Делује као „крајња“ тачка. Када особа на Signal-у пошаље поруку преко Bitpart чет-бота, Bitpart је прима пре него што је проследи даље. Садржај порука се зато „отвара“ на Bitpart серверу. То траје само тренутак, јер се садржај поруке не чува када се порука проследи."
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Bitpart and Signal"
+msgstr "Bitpart и Signal"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Bitpart believes in upholding and protecting your data rights."
+msgstr "Bitpart верује у поштовање и заштиту твојих права на податке."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Bitpart can be used by individuals and organizations to set up a broadcast channel, a helpdesk or a tipline, or to distribute VPNs or eSIMs to members of their network."
+msgstr "Bitpart могу да користе појединци и организације да подесе канал за емитовање, хелпдеск или линију за дојаве, или да деле VPN или eSIM члановима своје мреже."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Bitpart currently offers 5 different bots: broadcast channel, helpdesk, tipline, VPN distribution, and eSIM distribution. These are tailored to specific uses, and offer the following features:"
+msgstr "Bitpart тренутно нуди 5 различитих ботова: канал за емитовање, хелпдеск, линију за дојаве, дистрибуцију VPN-а и дистрибуцију eSIM-а. Прилагођени су одређеним наменама и нуде следеће функције:"
+
+#: app/[locale]/about/page.js
+#, fuzzy
+msgid "Bitpart has been made possible through a grant and support from the Open Technology Fund (OTF), which in turn receives funding from the US government. You can read more about OTF's funding <0>here</0>. Many privacy-focused technologies have received funding from OTF, such as <1>Signal</1>, <2>Tails</2>, and <3>Tor.</3>"
+msgstr "Bitpart је омогућен захваљујући гранту и подршци фонда Open Technology Fund (OTF), који се са своје стране финансира од владе САД. Више о финансирању OTF-а можеш прочитати <0>овде</0>. Многе технологије усмерене на приватност добиле су финансирање од OTF-а, као што су <1>Signal</1>, <2>Tails</2> и <3>Tor.</3>"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Bitpart has been security audited. Please email us <0>contact@bitp.art</0> if you would like more information."
+msgstr "Bitpart је прошао безбедносну ревизију. Пиши нам на <0>contact@bitp.art</0> ако желиш више информација."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Bitpart is a messaging tool designed for human rights organizations, activists, journalists and human rights defenders working in repressive political environments at risk of surveillance. It enables you to send and receive secure, automated messages to a particular community over Signal by creating your own bot. These can be used for broadcast messaging, helpdesks, tiplines, and distributing eSIMs or VPNs."
+msgstr "Bitpart је алат за поруке намењен организацијама за људска права, активистима, новинарима и браниоцима људских права који раде у репресивним политичким окружењима, изложени ризику од надзора. Омогућава ти да шаљеш и примаш безбедне, аутоматске поруке одређеној заједници преко Signal-а тако што направиш свог бота. Може се користити за поруке на каналу за емитовање, хелпдескове, линије за дојаве и поделу eSIM-а или VPN-а."
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/layout.js
+#: app/[locale]/page.js
+#, fuzzy
+msgid "Bitpart is a one-to-many messaging tool that plugs into Signal. It was designed with rights defenders, activists and journalists operating in risky or repressive environments, and is intended for anyone needing to communicate with a large network safely over Signal."
+msgstr "Bitpart је алат за слање порука једног ка многима који се повезује са Signal-ом. Осмишљен је за браниоце људских права, активисте и новинаре који раде у ризичним или репресивним окружењима, и намењен је свима којима је потребно да безбедно комуницирају са великом мрежом путем Signal-а."
+
+#: app/[locale]/about/page.js
+#, fuzzy
+msgid "Bitpart is a project developed by <0>Throneless Tech</0>, a technology worker-cooperative specialized in building technology and providing digital security trainings for social justice oriented community organizations, activist groups, and non-profits."
+msgstr "Bitpart је пројекат који развија <0>Throneless Tech</0>, технолошка радничка задруга специјализована за изградњу технологије и држање обука о дигиталној безбедности за друштвене организације, активистичке групе и непрофитне организације посвећене социјалној правди."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Bitpart is a tool for building and running bots on Signal messenger. Bitpart has five purposes. It offers the ability to:"
+msgstr "Bitpart је алат за прављење и покретање ботова на Signal месинџеру. Bitpart има пет намена. Нуди могућност да:"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Bitpart is a tool to help support organizers, journalists, and human rights defenders. Bitpart should only be used for the 5 formats it has been created for: broadcasting messages for organizing purposes; tiplines; helpdesks; distributing eSIMs; distributing VPNs."
+msgstr "Bitpart је алат за подршку организаторима, новинарима и браниоцима људских права. Bitpart треба користити само за 5 формата за које је направљен: емитовање порука у организаторске сврхе; линије за дојаве; хелпдескове; поделу eSIM-а; поделу VPN-а."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Bitpart is a tool which relays messages that are sent using Signal. Please bear in mind that when you are using Bitpart, you are also using Signal. Please adhere to <0>Signal’s Terms of Service</0>. This includes being at least 13 years old (may be older in some countries); registering for a Signal account using a phone number; and being responsible for data and mobile carrier fees and taxes associated with the devices on which you use Signal."
+msgstr "Bitpart је алат који преноси поруке послате преко Signal-а. Имај на уму да, када користиш Bitpart, користиш и Signal. Придржавај се <0>Signal услова коришћења</0>. То подразумева да имаш најмање 13 година (у неким земљама и више), да се региструјеш за Signal налог помоћу броја телефона и да сносиш трошкове преноса података и мобилног оператера, као и порезе, повезане са уређајима на којима користиш Signal."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Bitpart is an open source project and we welcome contributions. You can find"
+msgstr "Bitpart је пројекат отвореног кода и радо прихватамо доприносе. Можеш наћи"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Bitpart is designed to never store any message content. Bitpart works over Signal, which is end-to-end encrypted. <0>In order for Bitpart to work, the Bitpart server acts as an “end” in Signal’s end-to-end encryption.</0> The server receives a message via Signal, and relays it from someone using your Bitpart chatbot to the creator of the Bitpart chatbot, or vice versa. In the moment that it is received by the server and relayed on, the encrypted message content is momentarily stored to allow for the transmission of information. It is subsequently deleted and not stored further."
+msgstr "Bitpart је осмишљен тако да никада не чува садржај порука. Bitpart ради преко Signal-а, који користи енкрипцију с краја на крај. <0>Да би Bitpart радио, Bitpart сервер делује као „крај“ у Signal енкрипцији с краја на крај.</0> Сервер прима поруку преко Signal-а и преноси је од некога ко користи твог Bitpart чет-бота до креатора тог Bitpart чет-бота, или обрнуто. У тренутку када сервер прими поруку и проследи је, шифровани садржај поруке се накратко чува да би се омогућио пренос информација. Након тога се брише и даље се не чува."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Bitpart is free to use."
+msgstr "Bitpart је бесплатан за коришћење."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Bitpart is hosted on a secure platform to which only Bitpart’s three-person development team has administrative access. The platform is continuously updated with the latest security measures. Any security-related components of the configuration (including API keys and encryption keys) are stored in encrypted fashion. As Bitpart’s development team, we employ a security observability and enforcement framework on the platform that continually monitors it for security threats or unusual behavior. Bitpart was also independently audited by a third-party security consultant for any potential vulnerabilities before release."
+msgstr "Bitpart се хостује на безбедној платформи којој административни приступ има само трочлани развојни тим Bitpart-а. Платформа се стално ажурира најновијим безбедносним мерама. Све безбедносне компоненте конфигурације (укључујући API кључеве и кључеве за шифровање) чувају се шифроване. Као развојни тим Bitpart-а, на платформи користимо систем за праћење и спровођење безбедности који је непрестано надгледа ради безбедносних претњи или необичног понашања. Bitpart је пре објављивања прошао и независну ревизију спољног безбедносног консултанта ради откривања потенцијалних рањивости."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Bitpart is offered free of charge. We do not seek to profit from Bitpart, and want it to be as accessible as possible to activists, journalists and human rights defenders. So far, Bitpart has been funded through grants. In order to cover maintenance costs we may need to charge for Bitpart in future, and if so, we would aim to still have a free option and be accessible to activists, journalists and human rights defenders in repressive contexts."
+msgstr "Bitpart се нуди бесплатно. Не желимо да зарађујемо на Bitpart-у и желимо да буде што доступнији активистима, новинарима и браниоцима људских права. До сада је Bitpart финансиран грантовима. Да бисмо покрили трошкове одржавања, можда ћемо у будућности морати да наплаћујемо Bitpart, а у том случају бисмо се трудили да и даље постоји бесплатна опција и да буде доступан активистима, новинарима и браниоцима људских права у репресивним контекстима."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Bitpart is run by a worker cooperative and has not had any personnel changes. If a new team member joins, we explain best practices for keeping their devices secure and maintaining the security of their online accounts."
+msgstr "Bitpart води радничка задруга и у тиму није било кадровских промена. Ако се придружи нови члан тима, објашњавамо му најбоље праксе за заштиту уређаја и одржавање безбедности онлајн налога."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Bitpart offers the ability for Admins to help manage bots, using passcodes. Admins do not need access to your Bot Creator account on this platform. Bitpart generates a unique passcode for each bot at the end of the “Create your bot\" process. Bot Creators can share this passcode with members of their team. Messaging the bot one time with the passcode means that the sender is recognized by Bitpart as an Admin. An Admin will be able to send messages to the channel (broadcast bot) or receive select messages that Bitpart forwards, such as tips (tipline bot) or requests for human support (helpdesk, VPN, eSIM)."
+msgstr "Bitpart омогућава Админима да помажу у управљању ботовима помоћу приступних кодова. Админима није потребан приступ твом налогу Креатора бота на овој платформи. Bitpart генерише јединствени приступни код за сваки бот на крају процеса „Направи свог бота“. Креатори ботова могу да деле овај приступни код са члановима свог тима. Када пошиљалац једном пошаље боту поруку са приступним кодом, Bitpart га препознаје као Админа. Админ ће моћи да шаље поруке на канал (бот за емитовање) или да прима одабране поруке које Bitpart прослеђује, као што су дојаве (бот линије за дојаве) или захтеви за подршку уживо (хелпдеск, VPN, eSIM)."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Bitpart on Github"
+msgstr "Bitpart на Github-у"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Bitpart’s repository is open source, and like all open source projects, we cannot guarantee that it won’t be used by bad actors."
+msgstr "Bitpart репозиторијум је отвореног кода и, као ни код других пројеката отвореног кода, не можемо да гарантујемо да га неће користити злонамерни актери."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Bot Creator:"
+msgstr "Креатор бота:"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Bot Creators on Bitpart can delete the bots they create at any time by navigating to the dashboard and deleting their chatbots. In order to delete an account after it has been made, Bot Creators can contact us via <0>contact@bitp.art</0> . We aim to delete your account and any associated data from our services and servers within two working days."
+msgstr "Креатори ботова на Bitpart-у могу у било ком тренутку да обришу ботове које су направили тако што оду на контролну таблу и обришу своје чет-ботове. Да би обрисали налог након што је направљен, Креатори ботова могу да нас контактирају на <0>contact@bitp.art</0> . Трудимо се да твој налог и све повезане податке обришемо из наших услуга и са сервера у року од два радна дана."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Bot Creators:"
+msgstr "Креатори ботова:"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Bot Users are sent an eSIM code after verifying that their device is eSIM compatible and that they are in an area covered by the eSIM."
+msgstr "Корисницима бота се шаље eSIM код након што се провери да је њихов уређај компатибилан са eSIM-ом и да се налазе у подручју које eSIM покрива."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Bot Users:"
+msgstr "Корисници бота:"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Both servers are in European jurisdictions and we will only pass data to third parties outside of these jurisdictions where appropriate safeguards are in place as defined by applicable data protection laws."
+msgstr "Оба сервера су у европским јурисдикцијама и податке ћемо прослеђивати трећим лицима ван ових јурисдикција само када постоје одговарајуће мере заштите у складу са важећим законима о заштити података."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Broadcast channel"
+msgstr "Канал за емитовање"
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "Broadcast channel "
+msgstr "Канал за емитовање "
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Broadcast channel:"
+msgstr "Канал за емитовање:"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "By using Bitpart you promise not to send spam, infringing, obscene, threatening, libelous, or otherwise illegal material through Bitpart's services. For instance this includes: sexualized language or images and sexual attention or advances of any kind; trolling, insulting or derogatory comments; harassment; publishing others' private information, such as a physical or email address, without their explicit permission."
+msgstr "Коришћењем Bitpart-а обећаваш да преко Bitpart услуга нећеш слати нежељене поруке (спам), материјал који крши права, опсцен, претећи, клеветнички или на други начин незаконит материјал. На пример, то укључује: сексуализовани језик или слике и сексуалну пажњу или удварање било које врсте; троловање, увредљиве или понижавајуће коментаре; узнемиравање; објављивање туђих приватних података, као што су физичка или имејл адреса, без њиховог изричитог одобрења."
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Can a Bitpart bot be managed by multiple Admins?"
+msgstr "Да ли Bitpart ботом може да управља више Админа?"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Can a Bitpart bot be managed by multiple members of my team?"
+msgstr "Да ли Bitpart ботом може да управља више чланова мог тима?"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "can be found on Github"
+msgstr "може се наћи на Github-у"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Can Bitpart be used by malicious actors?"
+msgstr "Да ли Bitpart могу да користе злонамерни актери?"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Can Bitpart see my messages?"
+msgstr "Да ли Bitpart може да види моје поруке?"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Can I build a new bot on a Signal account I had previously used for a bot?"
+msgstr "Да ли могу да направим новог бота на Signal налогу који сам раније користио за бота?"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Can I make a Bitpart bot for other messaging platforms besides Signal?"
+msgstr "Да ли могу да направим Bitpart бота за друге платформе за поруке осим Signal-а?"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Can I reset my password?"
+msgstr "Да ли могу да ресетујем лозинку?"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Can I turn my bot off & on?"
+msgstr "Да ли могу да искључим и укључим свог бота?"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Can I use my own device to run a Bitpart bot that has been set up on a different device?"
+msgstr "Да ли могу да користим свој уређај за покретање Bitpart бота који је подешен на другом уређају?"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Can I use my own device to run a Bitpart bot?"
+msgstr "Да ли могу да користим свој уређај за покретање Bitpart бота?"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Can we collaborate on building Bitpart?"
+msgstr "Да ли можемо да сарађујемо на развоју Bitpart-а?"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Changes to This Policy"
+msgstr "Измене ове политике"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Check the number of linked devices to the Signal account you want to use for the bot, to ensure you haven't reached the maximum."
+msgstr "Провери број повезаних уређаја на Signal налогу који желиш да користиш за бота, да би био сигуран да ниси достигао максимум."
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Collaboration"
+msgstr "Сарадња"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Connect Bitpart to the Signal account that will be associated with a bot"
+msgstr "Повежи Bitpart са Signal налогом који ће бити повезан са ботом"
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "contact [at] bitp.art"
+msgstr "contact [на] bitp.art"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Contact us at <0>contact@bitp.art</0> if you have any questions. We welcome your feedback."
+msgstr "Контактирај нас на <0>contact@bitp.art</0> ако имаш питања. Радо примамо твоје повратне информације."
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "contact@bitp.art"
+msgstr "contact@bitp.art"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Contacting us for technical support"
+msgstr "Обраћање за техничку подршку"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Contract - This is necessary for us to connect the bot you are creating to a Signal account, in order for your bot to function."
+msgstr "Уговор – Ово нам је неопходно да бисмо бота којег правиш повезали са Signal налогом, како би твој бот радио."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Contract - This is necessary for us to identify you correctly so that you can return to the bots that you have created."
+msgstr "Уговор – Ово нам је неопходно да бисмо те исправно идентификовали, како би могао да се вратиш на ботове које си направио."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Contract - We store a small amount of information through cookies. This is necessary for us to deliver login and logout functionality, to ensure a Bot Creator is able to access the correct data."
+msgstr "Уговор – Чувамо малу количину информација путем колачића. Ово нам је неопходно да бисмо омогућили пријаву и одјаву и осигурали да Креатор бота приступа исправним подацима."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Contract - We store a small amount of metadata in our database, such as timestamps, in order for Bitpart to function correctly."
+msgstr "Уговор – Чувамо малу количину метаподатака у нашој бази података, као што су временске ознаке, да би Bitpart исправно радио."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Currently Bitpart is only in English. Adding more languages is a priority."
+msgstr "Bitpart је тренутно доступан само на енглеском. Додавање више језика је приоритет."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Currently you cannot turn your bot off and on. This feature has been requested in testing and is on our list to develop for future releases of Bitpart."
+msgstr "Тренутно не можеш да искључиш и укључиш свог бота. Ова функција је тражена током тестирања и налази се на нашој листи за развој у будућим издањима Bitpart-а."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Data (key elements)"
+msgstr "Подаци (кључни елементи)"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Data for Bitpart is hosted on a secure server in a European country and is therefore in a jurisdiction under the General Data Protection Regulation (GDPR). For more information on what data is stored and where, please see our"
+msgstr "Подаци за Bitpart се хостују на безбедном серверу у европској земљи и зато су у јурисдикцији Опште уредбе о заштити података (GDPR). За више информација о томе који се подаци чувају и где, погледај нашу"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Data Processing"
+msgstr "Обрада података"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Data Security"
+msgstr "Безбедност података"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Data that is stored on the server is encrypted at rest in the database using AES256 encryption from the SQLCipher Project."
+msgstr "Подаци који се чувају на серверу шифровани су у бази података помоћу AES256 шифровања из пројекта SQLCipher."
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Definitions"
+msgstr "Дефиниције"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Delete Your Data"
+msgstr "Обриши своје податке"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Deleting / Closing a bot"
+msgstr "Брисање / затварање бота"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Deleting the conversation history deletes the passcode and Bitpart's recognition of this Signal account as an Admin."
+msgstr "Брисањем историје разговора брише се приступни код и Bitpart више не препознаје овај Signal налог као Админа."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "designing the bots in such a way that they cannot initiate conversations."
+msgstr "осмишљавање ботова тако да не могу да започну разговор."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Direction of messages"
+msgstr "Смер порука"
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "Distribute eSIMs to members of your community"
+msgstr "Дели eSIM картице члановима своје заједнице"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Distribute eSIMs to Signal accounts"
+msgstr "делиш eSIM картице Signal налозима"
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "Distribute VPN codes to members of your community"
+msgstr "Дели VPN кодове члановима своје заједнице"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Distribute VPN codes to Signal accounts"
+msgstr "делиш VPN кодове Signal налозима"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Do I need a Signal account to create and manage a Bitpart bot?"
+msgstr "Да ли ми је потребан Signal налог да бих направио Bitpart бота и управљао њиме?"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Do I need to download software or an app to use Bitpart?"
+msgstr "Да ли треба да преузмем софтвер или апликацију да бих користио Bitpart?"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Do I need to upload a list of contacts to create my broadcast channel?"
+msgstr "Да ли треба да отпремим листу контаката да бих направио канал за емитовање?"
+
+#: app/_components/header.js
+#: app/_components/header.js
+#, fuzzy
+msgid "Donate"
+msgstr "Донирај"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Each bot is set up by creating an account on"
+msgstr "Сваки бот се подешава прављењем налога на"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Each chatbot flow includes information about how a Bot User can delete their data from Bitpart (often by using a keyword like \"Delete my data\"). Once a Bot User has completed the data deletion flow in the chatbot, their data will be automatically deleted from our services and servers. You may also contact us via <0>contact@bitp.art</0> at any time to delete your data."
+msgstr "Сваки ток чет-бота садржи информације о томе како Корисник бота може да обрише своје податке из Bitpart-а (често помоћу кључне речи као што је „Обриши“). Када Корисник бота заврши ток брисања података у чет-боту, његови подаци ће аутоматски бити обрисани из наших услуга и са сервера. Можеш нас у било ком тренутку контактирати и на <0>contact@bitp.art</0> да обришеш своје податке."
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "Email us if you have questions:"
+msgstr "Пиши нам имејлом ако имаш питања:"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Email, message, any personal data you choose to share like name, etc."
+msgstr "Имејл, порука, сви лични подаци које одлучиш да поделиш, као што је име итд."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "ensuring recipients of bot messages consent to interact with a bot, and can withdraw that consent at any time by deleting the conversation (i.e. sending \"Delete\"), or by blocking the Signal account that the bot uses."
+msgstr "обезбеђивање да примаоци порука бота пристану на комуникацију са ботом и да тај пристанак могу да повуку у било ком тренутку брисањем разговора (тј. слањем „Обриши“) или блокирањем Signal налога који бот користи."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "eSIM distribution"
+msgstr "Дистрибуција eSIM-а"
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "eSim distribution "
+msgstr "Дистрибуција eSIM-а "
+
+#: app/_components/header.js
+#, fuzzy
+msgid "FAQ"
+msgstr "Честа питања"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Find the passcode by navigating to"
+msgstr "Приступни код наћи ћеш ако одеш на"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "First, navigate to"
+msgstr "Прво иди на"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Follow"
+msgstr "Прати"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Follow instructions to Delete the conversation with the bot."
+msgstr "Прати упутства да обришеш разговор са ботом."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Follow Signal's instructions"
+msgstr "Прати Signal упутства"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "for a broadcast bot, any messages that the Signal account (connected by passcode) sends to the bot will be forwarded on to everyone who has signed up to the broadcast bot."
+msgstr "код бота за емитовање, све поруке које Signal налог (повезан приступним кодом) пошаље боту биће прослеђене свима који су се пријавили на бота за емитовање."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "for a helpdesk, VPN, or eSIM bot, any requests to connect to human support or for help beyond the frequently asked questions will be forwarded to the Signal account."
+msgstr "код хелпдеска, VPN или eSIM бота, сви захтеви за повезивање са подршком уживо или за помоћ изван честих питања биће прослеђени на Signal налог."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "For a message to be broadcast out, Bot Creators (and anyone they wish to designate as an Admin) must send a \"passcode\" to their bot's Signal account just once. The bot will then recognize those 'Admin' Signal accounts as broadcasters, and forward their message to everyone who has signed up to the broadcast channel. This means that messages are sent without revealing the Signal account of the Admins or Bot Creator sending the broadcasts. It also means that the device and Signal account used to run the Bitpart bot can be left in a safe place (during a protest, for instance), while Admins use their own devices to broadcast messages."
+msgstr "Да би порука била емитована, Креатори ботова (и сви које желе да одреде за Админе) морају само једном да пошаљу „приступни код“ на Signal налог свог бота. Бот ће затим препознати те „Админ“ Signal налоге као емитере и прослеђивати њихове поруке свима који су се пријавили на канал за емитовање. То значи да се поруке шаљу без откривања Signal налога Админа или Креатора бота који их емитују. Такође значи да уређај и Signal налог који се користе за покретање Bitpart бота могу да остану на безбедном месту (на пример, током протеста), док Админи користе своје уређаје за емитовање порука."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "for a tipline bot, any tips that are received will be forwarded to the Signal account (connected by passcode)."
+msgstr "код бота линије за дојаве, све примљене дојаве биће прослеђене на Signal налог (повезан приступним кодом)."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "For all bot types, Bot Users have to message the bot first. A bot cannot initiate a conversation."
+msgstr "Код свих типова ботова, Корисници бота морају први да пишу боту. Бот не може да започне разговор."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "For these bots, a Bot Creator can set up message forwarding to receive alerts when someone using the bot needs additional support. Sending a passcode via Signal to the bot allows for Bitpartit to recognize those Signal aAccounts as Admins. Bitpart will then immediately forward any requests for human support to Admins. This 'flags' support requests which might otherwise get lost in the conversations, especially if there are many people engaging with your bot or if the bot's Signal account is not closely monitored."
+msgstr "За ове ботове, Креатор бота може да подеси прослеђивање порука да би примао упозорења када некоме ко користи бота треба додатна подршка. Слање приступног кода боту преко Signal-а омогућава Bitpart-у да те Signal налоге препозна као Админе. Bitpart ће затим одмах прослеђивати Админима све захтеве за подршку уживо. Тиме се „означавају“ захтеви за подршку који би се иначе могли изгубити у разговорима, посебно ако много људи комуницира са твојим ботом или ако се Signal налог бота не прати пажљиво."
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Formats"
+msgstr "Формати"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Frequently Asked Questions"
+msgstr "Честа питања"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "From a Signal account that previously sent a passcode to the bot, send a message to the bot saying \"Help\"."
+msgstr "Са Signal налога који је раније послао приступни код боту, пошаљи боту поруку „Помоћ“."
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "Get started"
+msgstr "Почни"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Helpdesk"
+msgstr "Хелпдеск"
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "Helpdesk "
+msgstr "Хелпдеск "
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Helpdesk name; Referral/ emergency contact; About; Response time; Data retention policy; Data rights policy; Frequently asked questions and responses"
+msgstr "Назив хелпдеска; Контакт за упућивање/хитне случајеве; О нама; Време одговора; Политика чувања података; Политика права на податке; Честа питања и одговори"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Helpdesk, VPN, eSIM:"
+msgstr "Хелпдеск, VPN, eSIM:"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How can I change the bot name?"
+msgstr "Како могу да променим назив бота?"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How can I change the passcode?"
+msgstr "Како могу да променим приступни код?"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How can I delete conversations?"
+msgstr "Како могу да обришем разговоре?"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How can I delete my bot?"
+msgstr "Како могу да обришем свог бота?"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How can I edit the text in my bot?"
+msgstr "Како могу да изменим текст у свом боту?"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How can I remove someone who has signed up to receive messages from my broadcast channel?"
+msgstr "Како могу да уклоним некога ко се пријавио да прима поруке са мог канала за емитовање?"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How can I see who is using my bot? How can I see who subscribed to my broadcast channel?"
+msgstr "Како могу да видим ко користи мог бота? Како могу да видим ко се претплатио на мој канал за емитовање?"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How can I set up forwarding? How do I use the passcode?"
+msgstr "Како могу да подесим прослеђивање? Како да користим приступни код?"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How can I tell who has the passcode?"
+msgstr "Како могу да знам ко има приступни код?"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How do I know I can trust Bitpart?"
+msgstr "Како да знам да могу да верујем Bitpart-у?"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How do I set up a new Signal account?"
+msgstr "Како да подесим нови Signal налог?"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How does Bitpart connect to Signal?"
+msgstr "Како се Bitpart повезује са Signal-ом?"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How does Bitpart work?"
+msgstr "Како Bitpart функционише?"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How it works"
+msgstr "Како функционише"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "How Long We Keep Your Data"
+msgstr "Колико дуго чувамо твоје податке"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How many accounts can use the passcode?"
+msgstr "Колико налога може да користи приступни код?"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How to remove forwarding / passcode:"
+msgstr "Како уклонити прослеђивање / приступни код:"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "How We Secure Your Data"
+msgstr "Како штитимо твоје податке"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Human in the loop?"
+msgstr "Да ли је укључена особа?"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "I have another issue or question, how can I contact you?"
+msgstr "Имам други проблем или питање, како могу да вас контактирам?"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "I’ve reviewed Bitpart’s code and have an idea / a report / a question. How can I contact you?"
+msgstr "Прегледао сам Bitpart код и имам идеју / пријаву / питање. Како могу да вас контактирам?"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "If for any reason we were to \"sunset\" Bitpart, we would let you know with as much advance notice as possible, and seek to share alternative options."
+msgstr "Ако из било ког разлога „угасимо“ Bitpart, обавестићемо те што је раније могуће и потрудићемо се да поделимо алтернативне опције."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "If there was a data breach, we would inform you within 48 hours of discovery."
+msgstr "Ако дође до цурења података, обавестићемо те у року од 48 сати од откривања."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "If there's a language in which you would like to build your bot, please email us, as we will prioritize languages based on need. ("
+msgstr "Ако постоји језик на коме би желео да направиш свог бота, пиши нам имејлом, јер ћемо језицима давати приоритет према потребама. ("
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "If you are concerned about any suspicious activity, please contact Bitpart’s support team at"
+msgstr "Ако те брине нека сумњива активност, контактирај Bitpart тим за подршку на"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "If you are not sure which bot type to use, we recommend thinking about if you mostly want to be sharing information out (broadcast channel), receiving information (tipline), or answering questions (helpdesk)."
+msgstr "Ако ниси сигуран који тип бота да користиш, препоручујемо да размислиш да ли углавном желиш да делиш информације (канал за емитовање), примаш информације (линија за дојаве) или одговараш на питања (хелпдеск)."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "If you have any concerns of suspicious activity, please notify us:"
+msgstr "Ако те брине нека сумњива активност, обавести нас:"
+
+#: app/[locale]/about/page.js
+#, fuzzy
+msgid "If you have any feedback, or want to know more, please contact us: <0>contact@bitp.art</0>"
+msgstr "Ако имаш повратне информације или желиш да сазнаш више, контактирај нас: <0>contact@bitp.art</0>"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "if you need help."
+msgstr "ако ти је потребна помоћ."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "If you violate acceptable behaviour we can remove your account."
+msgstr "Ако прекршиш правила прихватљивог понашања, можемо да уклонимо твој налог."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "If you would like to access the rights listed above, or any other legal rights you have over your data under current legislation, please get in touch with us at <0>contact@bitp.art</0>."
+msgstr "Ако желиш да оствариш горе наведена права или било која друга законска права која имаш над својим подацима према важећим прописима, јави нам се на <0>contact@bitp.art</0>."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "If your account doesn't have an email address, we can't reset your password. Please email us at"
+msgstr "Ако твој налог нема имејл адресу, не можемо да ресетујемо твоју лозинку. Пиши нам на"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Important notice on end-to-end encryption and message data"
+msgstr "Важно обавештење о енкрипцији с краја на крај и подацима порука"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "In building Bitpart, we have taken safety measures"
+msgstr "Приликом изградње Bitpart-а предузели смо безбедносне мере"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "In order for Bitpart to work, the bot connects to your Signal account as a linked device. The Bitpart server acts as an “end” in Signal’s end-to-end encryption. In the moment that the encrypted message is received by the server, the content of the message is briefly stored to allow for the transmission of information. Once the information has been transmitted, the messages are deleted almost instantly, and are not ever saved in the database. Bitpart’s developers cannot access or read any of your messages, but you should be aware that they briefly pass through Bitpart's servers in order for automation or broadcasting functionality."
+msgstr "Да би Bitpart радио, бот се повезује са твојим Signal налогом као повезани уређај. Bitpart сервер делује као „крај“ у Signal енкрипцији с краја на крај. У тренутку када сервер прими шифровану поруку, садржај поруке се накратко чува да би се омогућио пренос информација. Када се информације пренесу, поруке се бришу готово тренутно и никада се не чувају у бази података. Програмери Bitpart-а не могу да приступе нити да читају твоје поруке, али треба да знаш да оне накратко пролазе кроз Bitpart сервере ради функција аутоматизације или емитовања."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "In the moment that the encrypted message is received by the server, the content is briefly stored to allow for the transmission of information. The messages are deleted almost instantly and are not ever saved in the database. We (Throneless Tech, the team that runs Bitpart) cannot access or read any of your messages, but you should be aware that they do briefly pass through Bitpart's servers in order for automation or broadcasting functionality."
+msgstr "У тренутку када сервер прими шифровану поруку, садржај се накратко чува да би се омогућио пренос информација. Поруке се бришу готово тренутно и никада се не чувају у бази података. Ми (Throneless Tech, тим који води Bitpart) не можемо да приступимо нити да читамо твоје поруке, али треба да знаш да оне накратко пролазе кроз Bitpart сервере ради функција аутоматизације или емитовања."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Information a Bot Creator needs to provide to make a bot"
+msgstr "Информације које Креатор бота треба да достави да би направио бота"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "intentionally researching the needs of our community and designing bots with formats that directly respond to the needs of our community."
+msgstr "намерно истраживање потреба наше заједнице и осмишљавање ботова у форматима који директно одговарају на потребе наше заједнице."
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Is Bitpart encrypted?"
+msgstr "Да ли је Bitpart шифрован?"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Is Bitpart open source?"
+msgstr "Да ли је Bitpart отвореног кода?"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Is Bitpart safe to use?"
+msgstr "Да ли је Bitpart безбедан за коришћење?"
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "It enables you to send secure, automated messages to a particular community over Signal by creating your own bot. The bot can be used for five different purposes, depending on your needs, all while protecting the privacy of both the senders and recipients of messages."
+msgstr "Омогућава ти да шаљеш безбедне, аутоматске поруке одређеној заједници преко Signal-а тако што направиш свог бота. Бот може да се користи за пет различитих намена, у зависности од твојих потреба, уз заштиту приватности и пошиљалаца и прималаца порука."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "it is how you can delete conversations and block users."
+msgstr "то је начин на који можеш да бришеш разговоре и блокираш кориснике."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "it is the only complete way to see who is engaging with your bot (such as who has opted in to receive your broadcasts, for example)."
+msgstr "то је једини потпун начин да видиш ко комуницира са твојим ботом (на пример, ко је пристао да прима твоје поруке са канала за емитовање)."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "it is the only way to manage your Signal account's settings, such as profile and disappearing messages."
+msgstr "то је једини начин да управљаш подешавањима свог Signal налога, као што су профил и нестајуће поруке."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Just as you would if someone is spamming a Signal account, take actions within the Signal account that is connected to your bot. For instance, you may want to block the account that is spamming your bot, or block and report it."
+msgstr "Као што би урадио да неко шаље нежељене поруке Signal налогу, предузми мере у Signal налогу повезаном са твојим ботом. На пример, можеш да блокираш налог који шаље нежељене поруке твом боту или да га блокираш и пријавиш."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Just like any publicly available privacy-orientated messaging tool, there is the risk that Bitpart be used by those with malicious intent. However, we have taken a number of measures to prevent this, such as:"
+msgstr "Као и код сваког јавно доступног алата за поруке усмереног на приватност, постоји ризик да Bitpart користе они са злонамерним намерама. Ипак, предузели смо низ мера да то спречимо, као што су:"
+
+#: app/_components/languageSwitcher.jsx
+#, fuzzy
+msgid "Language"
+msgstr "Језик"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Legitimate interests - It is necessary for us to read and store your message so that we can respond in the way that you would expect."
+msgstr "Легитимни интереси – Неопходно нам је да прочитамо и сачувамо твоју поруку да бисмо могли да одговоримо на начин који очекујеш."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "limiting how many accounts can be created from the same network in a short period of time."
+msgstr "ограничавање броја налога који могу да се направе са исте мреже у кратком временском периоду."
+
+#: app/_components/header.js
+#: app/_components/header.js
+#, fuzzy
+msgid "Login"
+msgstr "Пријава"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "measures to prevent malicious use"
+msgstr "мере за спречавање злоупотребе"
+
+#: app/_components/header.js
+#, fuzzy
+msgid "Menu"
+msgstr "Мени"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Message content"
+msgstr "Садржај порука"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Messages (collected and processed, but not stored)."
+msgstr "Поруке (прикупљене и обрађене, али не и сачуване)."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Messages from end-to-end encrypted conversations in Signal (collected and processed, then deleted and not stored further)."
+msgstr "Поруке из Signal разговора са енкрипцијом с краја на крај (прикупљене и обрађене, затим обрисане и даље се не чувају)."
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Metadata associated with conversations, such as when conversations are initiated and closed."
+msgstr "Метаподаци повезани са разговорима, као што је време када су разговори започети и затворени."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Metadata e.g. associated with conversations, such as when conversations are initiated and closed"
+msgstr "Метаподаци, нпр. повезани са разговорима, као што је време када су разговори започети и затворени"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Minimal data is collected on people engaging with chatbots created using Bitpart."
+msgstr "О људима који комуницирају са чет-ботовима направљеним помоћу Bitpart-а прикупља се минимум података."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "monitoring for unusual activity on the Bitpart dashboard."
+msgstr "праћење необичне активности на Bitpart контролној табли."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Mostly 1-way communication (delivery of codes), although Bot Users receiving the eSIMs are able to interact"
+msgstr "Углавном једносмерна комуникација (достава кодова), иако Корисници бота који примају eSIM картице могу да комуницирају"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Mostly 1-way communication (delivery of codes), although your Bot Users receiving the codes are able to interact"
+msgstr "Углавном једносмерна комуникација (достава кодова), иако твоји Корисници бота који примају кодове могу да комуницирају"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "My bot is getting spammed. What can I do?"
+msgstr "Мој бот прима нежељене поруке. Шта могу да урадим?"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Name; Data rights policy"
+msgstr "Име; Политика права на податке"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Navigate to your Dashboard/My bots page. There you will see a list of the bots you have created. Click the \"Edit\" button on the bot your wish to edit. You will see the information you previously entered when creating the bot. Change the information you would like to edit, then confirm by pressing \"Edit.\""
+msgstr "Иди на страницу Контролна табла/Моји ботови. Тамо ћеш видети листу ботова које си направио. Кликни на дугме „Уреди“ на боту који желиш да измениш. Видећеш информације које си раније унео приликом прављења бота. Измени информације које желиш, а затим потврди притиском на „Уреди“."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "No. A Bitpart bot operates via the messenging platform, Signal, and does not require users to download any additional software."
+msgstr "Не. Bitpart бот ради преко платформе за поруке Signal и не захтева од корисника да преузму додатни софтвер."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "No. For now, Bitpart operates only through Signal."
+msgstr "Не. За сада Bitpart ради само преко Signal-а."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "No. However the Bot Creator should specify a contact (i.e. a Signal username or email) should people need support."
+msgstr "Не. Међутим, Креатор бота треба да наведе контакт (нпр. Signal корисничко име или имејл) за случај да људима затреба подршка."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Note that whichever Signal account you used to send the passcode to the bot is now identified by the Bitpart system as an Admin. This means that:"
+msgstr "Имај на уму да Bitpart систем сада препознаје као Админа онај Signal налог са ког си послао приступни код боту. То значи да:"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Offers a way for people in your network to share information with the Bot Creator / Admin. They can also specify if they want to be contacted for follow up or not."
+msgstr "Нуди начин да људи у твојој мрежи деле информације са Креатором бота / Админом. Могу и да наведу да ли желе да буду контактирани ради даљег праћења."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Offers approximately up to 4 or 5 issues and automated replies."
+msgstr "Нуди отприлике до 4 или 5 тема са аутоматским одговорима."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "on how to Delete messages or chats."
+msgstr "о томе како да обришеш поруке или ћаскања."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "on how to edit my bot to edit the name of your bot."
+msgstr "о томе како да измениш бота да би променио назив свог бота."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Once a bot is connected to a Signal account, any messages received by that account will trigger the bot. Therefore, if you use your personal number or account, anyone messaging you will receive messages from the bot."
+msgstr "Када се бот повеже са Signal налогом, свака порука коју тај налог прими покренуће бота. Зато, ако користиш свој лични број или налог, свако ко ти пише добиће поруке од бота."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Once Bitpart is connected, the bot replies to all messages received by the Signal account you’ve added. This is why we don't recommend using your personal Signal account."
+msgstr "Када се Bitpart повеже, бот одговара на све поруке које прими Signal налог који си додао. Зато не препоручујемо коришћење личног Signal налога."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "One of the reasons why Bitpart is built on Signal is because it is a messaging platform that focuses on privacy. Many activists, human rights defenders and journalists already use Signal for this reason."
+msgstr "Један од разлога зашто је Bitpart изграђен на Signal-у је то што је то платформа за поруке усмерена на приватност. Многи активисти, браниоци људских права и новинари већ користе Signal из тог разлога."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "open source code available on Github"
+msgstr "отворени код доступан на Github-у"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Operation of the service"
+msgstr "Рад услуге"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Option 1 is straightforward and relatively easy to set up. Because some countries require sim SIM cards to be registered with an identity document, it depends on your context and threat model if this is suitable for you."
+msgstr "Опција 1 је једноставна и релативно лака за подешавање. Пошто неке земље захтевају да SIM картице буду регистроване уз лични документ, од твог контекста и модела претњи зависи да ли је ово погодно за тебе."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Option 1: SIM card and mobile phone."
+msgstr "Опција 1: SIM картица и мобилни телефон."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Option 2 requires more technical know-how. If you do not have the technical capacity to set up a new Signal account using the CLI but Option 1, using a physical SIM card, would place you at great risk, please get in touch with our team at"
+msgstr "Опција 2 захтева више техничког знања. Ако немаш техничке капацитете да подесиш нови Signal налог помоћу CLI-ја, а Опција 1, са физичком SIM картицом, би те изложила великом ризику, јави се нашем тиму на"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Option 2: Commandline interface (CLI) and a phone number."
+msgstr "Опција 2: Интерфејс командне линије (CLI) и број телефона."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Optional: FAQs"
+msgstr "Опционо: Честа питања"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "OPTIONAL: Safety tips, FAQs"
+msgstr "ОПЦИОНО: Безбедносни савети, Честа питања"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "People are sent VPN codes (up to a maximum number set by the Bot Creator)."
+msgstr "Људима се шаљу VPN кодови (до максималног броја који одреди Креатор бота)."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "People opt in to receive messages. Broadcast messages are sent from the Bot Creator or Admin's phone."
+msgstr "Људи сами пристају да примају поруке. Поруке на канал за емитовање шаљу се са телефона Креатора бота или Админа."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Personal data shared when contacting Bitpart for technical support through email."
+msgstr "Лични подаци које поделиш када контактираш Bitpart за техничку подршку имејлом."
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Personal Data That Bitpart Collects and Processes"
+msgstr "Лични подаци које Bitpart прикупља и обрађује"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Please email us <0>contact@bitp.art</0> to report any misuse of Bitpart."
+msgstr "Пиши нам на <0>contact@bitp.art</0> да пријавиш било какву злоупотребу Bitpart-а."
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Please email us at"
+msgstr "Пиши нам на"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Please note that you need a separate Signal account to run Bitpart, and this will likely have costs (such as the cost of a phone number and device)."
+msgstr "Имај на уму да ти је за покретање Bitpart-а потребан засебан Signal налог, што ће вероватно имати трошкове (као што су трошкови броја телефона и уређаја)."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Please refer to Signal’s full <0>Privacy Policy</0> to understand how Signal handles the information you provide when using its applications and services."
+msgstr "Погледај целу Signal <0>Политику приватности</0> да разумеш како Signal поступа са информацијама које пружаш када користиш његове апликације и услуге."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Please see more about multiple Admins here."
+msgstr "Више о томе како бот може да има више Админа погледај овде."
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Privacy Policy"
+msgstr "Политика приватности"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Public name for the bot; info about the channel; a contact if people need extra support."
+msgstr "Јавно име бота; информације о каналу; контакт ако људима треба додатна подршка."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Public name, About, Maximum number of downloads; Response time; CSV file with VPN codes"
+msgstr "Јавно име, О нама, Максималан број преузимања; Време одговора; CSV датотека са VPN кодовима"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Public name; About; Data rights; Activation instructions; CSV file with eSIM codes."
+msgstr "Јавно име; О нама; Права на податке; Упутства за активацију; CSV датотека са eSIM кодовима."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Purpose"
+msgstr "Сврха"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "rather than using the passcode, as this will allow you to see which devices are linked through the Signal account."
+msgstr "уместо коришћења приступног кода, јер ћеш тако моћи да видиш који су уређаји повезани преко Signal налога."
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "Ready to go?"
+msgstr "Спреман за почетак?"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Receive tips and reports from Signal accounts in the form of a tipline"
+msgstr "примаш дојаве и пријаве са Signal налога у облику линије за дојаве"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Recipients cannot see the identities of other recipients nor of those sending out broadcast messages."
+msgstr "Примаоци не могу да виде идентитет других прималаца нити оних који шаљу поруке на канал за емитовање."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Remember that the profile name and profile picture on the Signal account that you use for you bot will be visible to everyone who interacts with it. Within the Signal app itself,"
+msgstr "Запамти да ће име и слика профила на Signal налогу који користиш за бота бити видљиви свима који комуницирају са њим. У самој Signal апликацији,"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Respecting the Terms of Messaging Platforms"
+msgstr "Поштовање услова платформи за поруке"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Running a broadcast channel"
+msgstr "Вођење канала за емитовање"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Security"
+msgstr "Безбедност"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "See below for more information on passcodes."
+msgstr "Погледај испод за више информација о приступним кодовима."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Send a message over Signal to the Bot, with just the password."
+msgstr "Пошаљи боту поруку преко Signal-а која садржи само лозинку."
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "Send alerts and other information to many recipients at once"
+msgstr "Шаљи упозорења и друге информације многим примаоцима одједном"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Send messages to many Signal accounts at once, in the form of a broadcast channel"
+msgstr "шаљеш поруке многим Signal налозима одједном, у облику канала за емитовање"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Service Availability"
+msgstr "Доступност услуге"
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "Set up a channel to receive questions and respond to them"
+msgstr "Подеси канал за примање питања и одговарање на њих"
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "Set up a channel to receive tips from anonymous senders"
+msgstr "Подеси канал за примање дојава од анонимних пошиљалаца"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Set up automated responses to individual Signal accounts, in the form of a helpdesk"
+msgstr "подесиш аутоматске одговоре појединачним Signal налозима, у облику хелпдеска"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "setting limitations in each bot type's design of what can be changed within them."
+msgstr "постављање ограничења у дизајну сваког типа бота у вези са тим шта може да се мења."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Signal account"
+msgstr "Signal налог"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Signal has instructions here"
+msgstr "Signal има упутства овде"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Signing up as an Bot Creator"
+msgstr "Регистрација као Креатор бота"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Soon you will be able to change passcodes for greater security."
+msgstr "Ускоро ћеш моћи да мењаш приступне кодове ради веће безбедности."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "support.signal.org/hc/en-us/articles/360007320551-Linked-Devices"
+msgstr "support.signal.org/hc/en-us/articles/360007320551-Linked-Devices"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "support.signal.org/hc/en-us/articles/360007321111-Unlinking-devices"
+msgstr "support.signal.org/hc/en-us/articles/360007321111-Unlinking-devices"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Terms of Use"
+msgstr "Услови коришћења"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Terms of Use & Privacy Policy"
+msgstr "Услови коришћења и Политика приватности"
+
+#: app/_components/header.js
+#, fuzzy
+msgid "Terms of Use and Privacy"
+msgstr "Услови коришћења и приватност"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "The <0>Privacy Policy</0> outlines how we collect, use, and safeguard your personal information when you interact with our organization and services."
+msgstr "<0>Политика приватности</0> описује како прикупљамо, користимо и штитимо твоје личне податке када комуницираш са нашом организацијом и услугама."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "The <0>Terms of Use</0> sets out what we offer and what we expect from you if you would like to use Bitpart."
+msgstr "<0>Услови коришћења</0> наводе шта нудимо и шта очекујемо од тебе ако желиш да користиш Bitpart."
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "The basics"
+msgstr "Основе"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "The code for Bitpart is also"
+msgstr "Код за Bitpart је такође"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "The code for Bitpart is open source and"
+msgstr "Код за Bitpart је отвореног кода и"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "The following table explains in more detail the types of data we collect and the legal basis, under current data protection legislation, on which this data is processed."
+msgstr "Следећа табела детаљније објашњава врсте података које прикупљамо и правни основ, према важећим прописима о заштити података, на основу ког се ти подаци обрађују."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "the instructions above"
+msgstr "горња упутства"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "The only way to do this currently would be to use functionalities within Signal, such as blocking an account you do not want to receive messages from you."
+msgstr "Тренутно је једини начин да се ово уради коришћење функција у Signal-у, као што је блокирање налога за који не желиш да прима поруке од тебе."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "The Signal profile information that is processed by Bitpart and bot creators is what the person chooses to make visible in their Signal account. Bitpart does not store Signal profile information and instead works by assigning random identification numbers to each Bot User."
+msgstr "Подаци Signal профила које обрађују Bitpart и креатори ботова су оно што особа одлучи да учини видљивим на свом Signal налогу. Bitpart не чува податке Signal профила, већ сваком Кориснику бота додељује насумичне идентификационе бројеве."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "The team behind Bitpart,"
+msgstr "Тим који стоји иза Bitpart-а,"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "The UK Information Commissioner’s Office (ICO) website provides guidance on these rights: <0>https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights</0> "
+msgstr "Веб-сајт Канцеларије повереника за информације Уједињеног Краљевства (ICO) пружа смернице о овим правима: <0>https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights</0> "
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Then go to the Signal profile on the device which your bot was linked to. Navigate to \"Settings\", then \"linked devices\" and click on the bot and \"unlink device\". See detailed instructions on how to do this from Signal:"
+msgstr "Затим отвори Signal профил на уређају са којим је твој бот био повезан. Иди на „Подешавања“, затим „Повезани уређаји“, кликни на бота и „Прекини везу са уређајем“. Погледај детаљна Signal упутства о томе како се то ради:"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "There are no limits to how many times a passcode can be used. Depending on your risk model, you may want multiple people to use the passcode (for instance, if you have a broadcast bot that you are using for an action and you anticipate that organizers may be detained)."
+msgstr "Не постоји ограничење колико пута приступни код може да се користи. У зависности од твог модела ризика, можда ћеш желети да више људи користи приступни код (на пример, ако имаш бота за емитовање који користиш за акцију и очекујеш да би организатори могли бити приведени)."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "There are two ways to set up a new Signal account to use for your bot:"
+msgstr "Постоје два начина да подесиш нови Signal налог за свог бота:"
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "These formats include:"
+msgstr "Ови формати обухватају:"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "This error can occur if the Signal account you are using is already connected to a bot. You can only use a Signal account for one bot at a time. Go to your dashboard to view your existing bots. Alternatively you can check the Signal account you are trying to use by messaging it."
+msgstr "Ова грешка може да се појави ако је Signal налог који користиш већ повезан са ботом. Signal налог можеш да користиш само за једног бота у исто време. Иди на контролну таблу да видиш постојеће ботове. Можеш и да провериш Signal налог који покушаваш да користиш тако што ћеш му послати поруку."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "This is necessary for Bitpart to function (i.e. relay the messages) but is not stored"
+msgstr "Ово је неопходно да би Bitpart радио (тј. преносио поруке), али се не чува"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "This means that during a protest or other action, the device with the Signal account that the bot is connected to can be left in a safe place - you do not need to take it with you."
+msgstr "То значи да током протеста или друге акције уређај са Signal налогом са којим је бот повезан може да остане на безбедном месту – не мораш да га носиш са собом."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Throneless Tech"
+msgstr "Throneless Tech"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Throneless Tech is a technology worker-cooperative based in Washington, DC. We provide the Bitpart messaging tool. We can be reached at <0>contact@bitp.art</0>."
+msgstr "Throneless Tech је технолошка радничка задруга са седиштем у Вашингтону. Ми пружамо Bitpart алат за поруке. Можеш нас контактирати на <0>contact@bitp.art</0>."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Tipline"
+msgstr "Линија за дојаве"
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "Tipline "
+msgstr "Линија за дојаве "
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Tipline:"
+msgstr "Линија за дојаве:"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "To completely delete all records of the conversation, a recipient and a Bot Creator will both need to delete messages within their Signal accounts. If you're not sure how to do this,"
+msgstr "Да би у потпуности обрисали све записе о разговору, и прималац и Креатор бота морају да обришу поруке на својим Signal налозима. Ако ниси сигуран како то да урадиш,"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "to register your new phone number and create a new Signal account."
+msgstr "да региструјеш свој нови број телефона и направиш нови Signal налог."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "To relay messages to and from Signal"
+msgstr "За преношење порука ка Signal-у и са њега"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "to see if we're able to help."
+msgstr "да видимо да ли можемо да помогнемо."
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Troubleshooting"
+msgstr "Решавање проблема"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Type of bot"
+msgstr "Тип бота"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "undergoing a Security Audit from a trusted third-party organization."
+msgstr "пролазак кроз безбедносну ревизију поуздане спољне организације."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "undergoing a Threat Modeling & Risk Assessment from a trusted third-party organization."
+msgstr "пролазак кроз моделовање претњи и процену ризика од стране поуздане спољне организације."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Unfortunately, at this time you cannot reset or change a passcode, though this feature will be available soon. Remember, the passcode gives someone access to send out messages (broadcast bot) or receive messages (tipline, helpdesk, VPN & eSIM bots) from people using your bot. <0>Please keep your passcode safe and private</0>."
+msgstr "Нажалост, тренутно не можеш да ресетујеш или промениш приступни код, али ова функција ће ускоро бити доступна. Запамти, приступни код некоме даје могућност да шаље поруке (бот за емитовање) или прима поруке (ботови линије за дојаве, хелпдеска, VPN-а и eSIM-а) од људи који користе твог бота. <0>Чувај свој приступни код на безбедном и не дели га</0>."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Unfortunately, at this time you cannot tell who has the passcode, beyond who you know you as a Bot Creator have distributed it to. We recommend erring on the side of caution and understanding the risks for your specific situation before sharing the passcode. Consider linking devices"
+msgstr "Нажалост, тренутно не можеш да знаш ко има приступни код, осим оних којима си га ти као Креатор бота поделио. Препоручујемо да будеш опрезан и да разумеш ризике своје конкретне ситуације пре него што поделиш приступни код. Размисли о повезивању уређаја"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Username, password, email address (optional)."
+msgstr "Корисничко име, лозинка, имејл адреса (опционо)."
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Using Bitpart"
+msgstr "Коришћење Bitpart-а"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Using the Signal account and device to which your bot is connected may be important for a number of reasons:"
+msgstr "Коришћење Signal налога и уређаја са којим је твој бот повезан може бити важно из више разлога:"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "VPN distribution"
+msgstr "Дистрибуција VPN-а"
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "VPN distribution "
+msgstr "Дистрибуција VPN-а "
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We are using the abovementioned third parties purely for the purposes of providing the service. Such third parties process data on our behalf and only under our instructions, and we have in place data processing agreements that fulfil our legal obligations in relation to the use of third party data processors."
+msgstr "Горе наведена трећа лица користимо искључиво у сврху пружања услуге. Та трећа лица обрађују податке у наше име и само по нашим упутствима, а са њима имамо уговоре о обради података који испуњавају наше законске обавезе у вези са коришћењем спољних обрађивача података."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We created these formats to prevent misuse of Bitpart. You do not have permission to use Bitpart for another use, and if you do so we can remove your account. Please email us <0>contact@bitp.art</0> if there is another format you would like to see."
+msgstr "Ове формате смо направили да бисмо спречили злоупотребу Bitpart-а. Немаш дозволу да Bitpart користиш у друге сврхе, а ако то урадиш, можемо да уклонимо твој налог. Пиши нам на <0>contact@bitp.art</0> ако постоји неки други формат који би желео да видиш."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We expect you to use Bitpart in ways that create a positive environment for the people using the chatbots you create on Bitpart. Please use Bitpart in a way that is kind and empathetic."
+msgstr "Очекујемо да Bitpart користиш на начине који стварају позитивно окружење за људе који користе чет-ботове које правиш на Bitpart-у. Користи Bitpart на љубазан и емпатичан начин."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We have designed Bitpart so that we do not access and read message content. Access to the server is tightly controlled (only four team members have access)."
+msgstr "Bitpart смо осмислили тако да не приступамо садржају порука нити га читамо. Приступ серверу је строго контролисан (приступ имају само четири члана тима)."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "we have taken safety measures"
+msgstr "предузели смо безбедносне мере"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "We have tried our best to balance potential abuse without compromising user privacy."
+msgstr "Трудили смо се најбоље што можемо да спречимо могуће злоупотребе без угрожавања приватности корисника."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We may modify this Privacy Policy from time to time and will publish the most current version on our platform. If a modification meaningfully reduces your rights, we'll notify people whose personal data we hold and is affected."
+msgstr "Ову Политику приватности можемо повремено да мењамо и најновију верзију ћемо објавити на нашој платформи. Ако нека измена значајно умањи твоја права, обавестићемо људе чије личне податке чувамо и на које се измена односи."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We may share personal data with additional third parties when we are legally required to do so."
+msgstr "Личне податке можемо да делимо са додатним трећим лицима када смо на то законски обавезни."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We practice privacy by design and collect as little data as possible. The information we do collect is used to provide Bitpart’s services and functionality, such as account data so that you save and come back to the chatbot you create; message data so that messages are relayed by Bitpart; and any data you share when contacting us for support."
+msgstr "Примењујемо приватност по дизајну и прикупљамо што је мање могуће података. Информације које прикупљамо користе се за пружање Bitpart услуга и функција, као што су подаци о налогу да би могао да сачуваш чет-бота којег правиш и да му се вратиш; подаци о порукама да би их Bitpart преносио; и сви подаци које поделиш када нас контактираш ради подршке."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "We recommend getting a new phone number by purchasing a physical SIM card or eSIM which can receive SMS messages. The Signal app only works with one phone number at a time, so you will need a mobile device to run the Signal app on."
+msgstr "Препоручујемо да набавиш нови број телефона куповином физичке SIM картице или eSIM-а који може да прима SMS поруке. Апликација Signal ради само са једним бројем телефона у исто време, па ће ти бити потребан мобилни уређај на ком ћеш покретати апликацију Signal."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We recommend that Bot Creators and Bot Users take measures to minimise risks and protect their privacy within Signal, such as <0>setting disappearing message timers</0> on conversations; and considering using a pseudonym as your Signal name (see how to <1>edit your Profile settings</1> )."
+msgstr "Препоручујемо да Креатори ботова и Корисници бота предузму мере за смањење ризика и заштиту своје приватности у Signal-у, као што је <0>подешавање тајмера за нестајуће поруке</0> у разговорима и коришћење псеудонима као Signal имена (погледај како да <1>измениш подешавања профила</1> )."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We recommend that Bot Creators provide Bot Users with information on any additional processing of their personal data, carried out outside of and independently from the Bitpart tool."
+msgstr "Препоручујемо да Креатори ботова Корисницима бота пруже информације о свакој додатној обради њихових личних података која се спроводи ван Bitpart алата и независно од њега."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We seek to only ever ask for the minimum amount of data needed for any associated purpose, and we delete that data promptly once it is no longer required."
+msgstr "Трудимо се да увек тражимо само минималну количину података потребну за одређену сврху и те податке брзо бришемо када више нису потребни."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We seek to protect your right to delete your personal information from our platform."
+msgstr "Трудимо се да заштитимо твоје право да обришеш своје личне податке са наше платформе."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "We understand that using Bitpart requires trust - especially this hosted platform."
+msgstr "Разумемо да коришћење Bitpart-а захтева поверење – посебно ове хостоване платформе."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We use a combination of physical, technical, and administrative safeguards to protect the information we collect. We carefully choose our services and tools at Bitpart. It’s important that they follow good security practices, like HTTPS, two-factor authentication and the ability to set a strong password. We've reviewed the privacy policies and security practices of everything we use, such as the hosting services."
+msgstr "Користимо комбинацију физичких, техничких и административних мера заштите да бисмо заштитили информације које прикупљамо. У Bitpart-у пажљиво бирамо услуге и алате. Важно је да прате добре безбедносне праксе, као што су HTTPS, двофакторска аутентификација и могућност постављања јаке лозинке. Прегледали смо политике приватности и безбедносне праксе свега што користимо, као што су услуге хостовања."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We use a third party hosting service for the data repository for Bitpart, to process and store the data needed to run Bitpart (such as message data, randomly generated numbers used to identify unique Bot Users interacting with a bot, metadata from conversations, etc)."
+msgstr "За складиште података Bitpart-а користимо услугу хостовања треће стране, за обраду и чување података потребних за рад Bitpart-а (као што су подаци о порукама, насумично генерисани бројеви који се користе за идентификацију појединачних Корисника бота који комуницирају са ботом, метаподаци из разговора итд.)."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We use another third party hosting service for our email server, to process and store data that is needed to support users of Bitpart make enquiries or seek help over email."
+msgstr "За наш имејл сервер користимо другу услугу хостовања треће стране, за обраду и чување података потребних да бисмо корисницима Bitpart-а пружили подршку када нам шаљу упите или траже помоћ имејлом."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We use robust and state of the art security measures to ensure that data on the Bitpart website and server cannot be hacked, but there is always a chance. Please bear this in mind when using Bitpart."
+msgstr "Користимо снажне и најсавременије безбедносне мере да подаци на Bitpart веб-сајту и серверу не би могли да буду хаковани, али увек постоји нека могућност. Имај то на уму када користиш Bitpart."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We used a variety of different resources and inspirations to draft the above Terms and Privacy Policy. We would like to acknowledge and thank <0>Gender Rights in Tech</0>, <1>Terms-we-Serve-With</1>, <2>Tunnel Bear</2>, <3>Contributor Covenant</3>, <4>IAPP</4>, <5>White Fuse</5>, and <6>Projects By If</6> for their examples. We would also like to thank <7>Superbloom</7> for their support in drafting the Privacy Policy."
+msgstr "При изради горњих Услова и Политике приватности користили смо разне изворе и инспирације. Желимо да се захвалимо <0>Gender Rights in Tech</0>, <1>Terms-we-Serve-With</1>, <2>Tunnel Bear</2>, <3>Contributor Covenant</3>, <4>IAPP</4>, <5>White Fuse</5> и <6>Projects By If</6> на њиховим примерима. Такође се захваљујемо <7>Superbloom</7> на подршци у изради Политике приватности."
+
+#: app/[locale]/about/page.js
+#, fuzzy
+msgid "We were inspired to develop Bitpart by the need we saw for it within communities we are a part of and work with. Dormant, similar projects such as Ionosphere and Signalboost also brought us inspiration."
+msgstr "На развој Bitpart-а инспирисала нас је потреба коју смо видели у заједницама чији смо део и са којима радимо. Инспирацију су нам дали и слични неактивни пројекти, као што су Ionosphere и Signalboost."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We will do our best to keep Bitpart working smoothly. In some instances there may be delays or outages for reasons beyond our control (like emergencies, network problems, third party services, etc.) If the issue lies with Bitpart, we will inform you and get things working again as soon as possible."
+msgstr "Учинићемо све да Bitpart ради без проблема. У неким случајевима може доћи до кашњења или прекида из разлога ван наше контроле (као што су хитни случајеви, проблеми са мрежом, услуге трећих страна итд.). Ако је проблем на страни Bitpart-а, обавестићемо те и што пре све поново покренути."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "We’re taking all precautions, but there are some inherent risks. Depending on your privacy needs, context, and technological capacity, you may want to consider setting up your own instance of Bitpart using"
+msgstr "Предузимамо све мере опреза, али постоје одређени неизбежни ризици. У зависности од твојих потреба за приватношћу, контекста и технолошких капацитета, можда ћеш желети да подесиш сопствену инстанцу Bitpart-а помоћу"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Website (dashboard) functionality"
+msgstr "Функционалност веб-сајта (контролне табле)"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Website login/out collected through cookies"
+msgstr "Пријава/одјава на веб-сајту прикупљена путем колачића"
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "welcome to bitpart."
+msgstr "добро дошао/дошла у bitpart."
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "What can I use a Bitpart bot for?"
+msgstr "За шта могу да користим Bitpart бота?"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "What does it cost to use Bitpart?"
+msgstr "Колико кошта коришћење Bitpart-а?"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "What is Bitpart?"
+msgstr "Шта је Bitpart?"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "What languages are available for Bitpart?"
+msgstr "Који језици су доступни за Bitpart?"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "What languages does Bitpart come in?"
+msgstr "На којим језицима је доступан Bitpart?"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "When setting up a bot using your Bitpart dashboard, you will be requested to add a Signal account as a linked device. You'll therefore be able to see all bot conversations on the device you used to set up your bot, and any other linked devices."
+msgstr "Када подешаваш бота преко своје Bitpart контролне табле, бићеш замољен да додаш Signal налог као повезани уређај. Зато ћеш моћи да видиш све разговоре бота на уређају који си користио за подешавање бота и на свим другим повезаним уређајима."
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "When We Share Your Data"
+msgstr "Када делимо твоје податке"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "When you use Bitpart, we collect the following information:"
+msgstr "Када користиш Bitpart, прикупљамо следеће информације:"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Where does Bitpart store my data?"
+msgstr "Где Bitpart чува моје податке?"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "While Bitpart can delete records that a conversation took place between a Bot User and a Bitpart chatbot, it is not able to control what data a Bot Creator’s device collects and processes (such as all conversations and message content), where and how a Bot Creator stores data, or to delete data from a Bot Creator’s device."
+msgstr "Иако Bitpart може да обрише записе о томе да се разговор између Корисника бота и Bitpart чет-бота одиграо, не може да контролише које податке уређај Креатора бота прикупља и обрађује (као што су сви разговори и садржај порука), где и како Креатор бота чува податке, нити може да брише податке са уређаја Креатора бота."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "While we use these precautions to safeguard your information, we cannot guarantee the security of the networks, systems, servers, devices, and databases we operate or that are operated on our behalf."
+msgstr "Иако користимо ове мере опреза да заштитимо твоје информације, не можемо да гарантујемо безбедност мрежа, система, сервера, уређаја и база података којима управљамо или којима се управља у наше име."
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Who are we?"
+msgstr "Ко смо ми?"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Why do I get an error message when I try to connect my bot to the Signal account?"
+msgstr "Зашто добијам поруку о грешци када покушам да повежем свог бота са Signal налогом?"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Why Do We Collect Your Data?"
+msgstr "Зашто прикупљамо твоје податке?"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Why shouldn’t I use my personal number/personal Signal account for the bot?"
+msgstr "Зашто не би требало да користим свој лични број/лични Signal налог за бота?"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "With this method, you can use a virtual (VoIP) number, so long as it receives SMS or calls. Setting up the CLI does require some technical capacity and familiarity with the terminal. The commandline interface and documentation are"
+msgstr "Овом методом можеш да користиш виртуелни (VoIP) број, све док може да прима SMS поруке или позиве. Подешавање CLI-ја захтева одређене техничке капацитете и познавање терминала. Интерфејс командне линије и документација су"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Within each conversation with a Bitpart bot, a Bot User is able to opt whether to agree to Bitpart’s data policy or delete their data by sending “Delete” to the bot. Selecting to delete their data will end the conversation and the bot will delete the Bot User’s data from Bitpart’s server."
+msgstr "У сваком разговору са Bitpart ботом, Корисник бота може да изабере да ли прихвата Bitpart политику података или ће обрисати своје податке слањем „Обриши“ боту. Ако изабере брисање података, разговор ће се завршити, а бот ће обрисати податке Корисника бота са Bitpart сервера."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Yes, a person using your helpdesk can opt to speak directly with an Admin, should they have a question that is beyond the scope of the helpdesk’s automated responses. The Bot Creator can set up Admins to whom messages are forwarded for these requests."
+msgstr "Да, особа која користи твој хелпдеск може да изабере да разговара директно са Админом, ако има питање које превазилази аутоматске одговоре хелпдеска. Креатор бота може да постави Админе којима се прослеђују поруке за ове захтеве."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Yes, if a Bot User needs additional help, they can opt to speak to a human (the Bot Creator or an Admin). The Bot Creator can set up Admins to whom messages are forwarded for these requests."
+msgstr "Да, ако Кориснику бота треба додатна помоћ, може да изабере да разговара са особом (Креатором бота или Админом). Креатор бота може да постави Админе којима се прослеђују поруке за ове захтеве."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Yes, if a Bot User needs additional\\ help, they can opt to speak to a human (the Bot Creator or an Admin). The Bot Creator can set up Admins to whom messages are forwarded for these requests."
+msgstr "Да, ако Кориснику бота треба додатна\\ помоћ, може да изабере да разговара са особом (Креатором бота или Админом). Креатор бота може да постави Админе којима се прослеђују поруке за ове захтеве."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Yes, if your account has an email address. Use the <0>Forgot your password?</0> link on the login page and we'll email you a link to choose a new password. Once you've confirmed an email address, reset links are only sent to that confirmed address. You can add or change your email address from your Settings page while logged in."
+msgstr "Да, ако твој налог има имејл адресу. Користи линк <0>Заборавио си лозинку?</0> на страници за пријаву и послаћемо ти имејлом линк за избор нове лозинке. Када потврдиш имејл адресу, линкови за ресетовање шаљу се само на ту потврђену адресу. Имејл адресу можеш да додаш или промениш на страници Подешавања док си пријављен."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Yes. At the end of the “Create your bot” process, the last step (\"Use your Bot\") gives you a passcode. A Bot Creator can share the passcode with those members of their team that would be administering the bot, referred to here as \"Admins.\""
+msgstr "Да. На крају процеса „Направи свог бота“, последњи корак („Користи свог бота“) даје ти приступни код. Креатор бота може да подели приступни код са оним члановима тима који ће администрирати бота, који се овде називају „Админи“."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Yes. Tips can be forwarded to members of your team (Admins). An Admin or Bot Creator can also follow up with the person who sent the tip, if they opted in to be contacted. "
+msgstr "Да. Дојаве могу да се прослеђују члановима твог тима (Админима). Админ или Креатор бота може и да се накнадно јави особи која је послала дојаву, ако је пристала да буде контактирана. "
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Yes. You will be asked to link a Signal account when creating a Bitpart bot. The Signal account with which you create your bot will be the same number you use to interact with your Bot Users on your Signal app."
+msgstr "Да. Приликом прављења Bitpart бота бићеш замољен да повежеш Signal налог. Signal налог са којим правиш бота биће исти број који користиш за комуникацију са Корисницима бота у својој Signal апликацији."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Yes. Your Bitpart bot will continue to work even if the device that the Signal account your bot is connected to is turned off. We recommend turning on your device at least once every 30 days to make sure that the Signal account running your bot is working. For better responsiveness and management, you may also wish to frequently check the Signal account your bot is connected to."
+msgstr "Да. Твој Bitpart бот ће наставити да ради чак и ако је уређај са Signal налогом са којим је бот повезан искључен. Препоручујемо да укључиш уређај најмање једном у 30 дана да би се уверио да Signal налог на коме ради твој бот функционише. Ради бољег одзива и управљања, можеш и често да провераваш Signal налог са којим је бот повезан."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "You are able to see all bot conversations on the primary device (where you set up the Signal account you use for your bot) and any other linked devices. The conversations are not visible on the Bitpart site. There is no list of users (as Bitpart does not collect or store this information). The best way to see who has interacted with your bot is by checking the Signal account your bot uses on the primary device (i.e. a phone) or any other linked devices."
+msgstr "Све разговоре бота можеш да видиш на примарном уређају (где си подесио Signal налог који користиш за бота) и на свим другим повезаним уређајима. Разговори нису видљиви на Bitpart сајту. Не постоји листа корисника (јер Bitpart не прикупља нити чува ове информације). Најбољи начин да видиш ко је комуницирао са твојим ботом је да провериш Signal налог који бот користи на примарном уређају (нпр. телефону) или на другим повезаним уређајима."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "You can delete a bot, and set up a new bot which uses the same number and Signal username. Please be mindful of who you might have already shared the number and Signal username with previously. Please note that when you delete a bot, it deletes all past conversations on the Bitpart server but not on the Signal account and device, unless you do this manually."
+msgstr "Можеш да обришеш бота и подесиш новог који користи исти број и Signal корисничко име. Води рачуна о томе са ким си већ раније поделио број и Signal корисничко име. Имај на уму да брисање бота брише све претходне разговоре на Bitpart серверу, али не и на Signal налогу и уређају, осим ако то не урадиш ручно."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "you can edit your profile"
+msgstr "можеш да измениш свој профил"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "You cannot see who is subscribed to your broadcast channel in the form of a 'list,' and Bitpart does not collect or store this data. You are able to see all conversations on the primary device (where you set up the Signal account you use for your bot) and any other linked devices."
+msgstr "Не можеш да видиш ко је претплаћен на твој канал за емитовање у облику „листе“, а Bitpart не прикупља нити чува ове податке. Све разговоре можеш да видиш на примарном уређају (где си подесио Signal налог који користиш за бота) и на свим другим повезаним уређајима."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "You cannot upload a list of contacts to the broadcast bot. Instead, you will have to share the Signal username or phone number to which your bot is connected, and individuals must actively opt in to your broadcast channel. Bitpart is designed this way to better protect your privacy, and that of your channel subscribers."
+msgstr "Не можеш да отпремиш листу контаката у бота за емитовање. Уместо тога, мораћеш да поделиш Signal корисничко име или број телефона са којим је твој бот повезан, а појединци морају сами да се активно пријаве на твој канал за емитовање. Bitpart је осмишљен на овај начин да би боље заштитио твоју приватност и приватност претплатника твог канала."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "You have a range of rights over your data, which include the following:"
+msgstr "Имаш низ права над својим подацима, која укључују следећа:"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "You have the right of access to your information."
+msgstr "Имаш право на приступ својим информацијама."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "You have the right to ask for rectification and/or deletion of your information."
+msgstr "Имаш право да тражиш исправку и/или брисање својих информација."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "You have the right to have the processing of your personal data restricted."
+msgstr "Имаш право да се обрада твојих личних података ограничи."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "You have the right to object to the processing of your personal data."
+msgstr "Имаш право на приговор на обраду својих личних података."
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "You need to create an account in order to use Bitpart. We ask you for username and password, with the option to add an email. You can delete chatbots you have created in the dashboard of your account, and delete your account at any time by emailing us (<0>contact@bitp.art</0>)."
+msgstr "Да би користио Bitpart, мораш да направиш налог. Тражимо корисничко име и лозинку, уз могућност додавања имејла. Чет-ботове које си направио можеш да обришеш на контролној табли свог налога, а налог можеш да обришеш у било ком тренутку тако што ћеш нам послати имејл (<0>contact@bitp.art</0>)."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "You should receive a confirmation from the bot."
+msgstr "Требало би да добијеш потврду од бота."
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "your dashboard"
+msgstr "твоја контролна табла"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Your Data Rights"
+msgstr "Твоја права на податке"

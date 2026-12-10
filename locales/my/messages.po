@@ -1,0 +1,2014 @@
+# Machine translation for testing only — replace before production.
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2026-12-09 23:10+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+"Language: my\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Plural-Forms: \n"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid ", for those who wish to examine it."
+msgstr ", စစ်ဆေးကြည့်ရှုလိုသူများအတွက်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid ", is a technology worker-cooperative specialized in building technology and providing digital security trainings for social justice oriented community organizations, activist groups, and non-profits."
+msgstr ", သည် လူမှုတရားမျှတမှုကို ဦးတည်သော ရပ်ရွာအဖွဲ့အစည်းများ၊ တက်ကြွလှုပ်ရှားသူအဖွဲ့များနှင့် အကျိုးအမြတ်မယူသော အဖွဲ့အစည်းများအတွက် နည်းပညာတည်ဆောက်ခြင်းနှင့် ဒစ်ဂျစ်တယ်လုံခြုံရေး သင်တန်းများ ပေးခြင်းတွင် အထူးပြုသော နည်းပညာလုပ်သား သမဝါယမအဖွဲ့ ဖြစ်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid ", which would allow you to host data on your own servers."
+msgstr ", ၎င်းသည် သင့်ကိုယ်ပိုင်ဆာဗာများတွင် ဒေတာများကို လက်ခံထားရှိနိုင်စေပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid ". Bot Creators can host data on their own servers."
+msgstr ". ဘော့ဖန်တီးသူများသည် ၎င်းတို့၏ ကိုယ်ပိုင်ဆာဗာများတွင် ဒေတာများကို လက်ခံထားရှိနိုင်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid ". Once the bot is set up, all interactions take place over Signal."
+msgstr ". ဘော့ကို သတ်မှတ်ပြီးသည်နှင့် ဆက်သွယ်မှုအားလုံးသည် Signal ပေါ်တွင် ဖြစ်ပေါ်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid ". We will respond within 48 hours on weekdays and aim to respond faster."
+msgstr ". ရုံးဖွင့်ရက်များတွင် 48 နာရီအတွင်း ပြန်လည်ဖြေကြားပါမည်၊ ပိုမိုမြန်ဆန်စွာ ဖြေကြားရန် ကြိုးစားပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "\"My Bots.\""
+msgstr "\"ကျွန်ုပ်၏ဘော့များ\"။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "(Please see how to use passcodes.)"
+msgstr "(လျှို့ဝှက်ကုဒ်များ အသုံးပြုနည်းကို ကြည့်ပါ။)"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "(see below)"
+msgstr "(အောက်တွင် ကြည့်ပါ)"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "<0>Admin:</0> An individual who has been given a bot passcode by a Bot Creator to manage the bot. An Admin is able to send out broadcast messages (broadcast bot) using their own Signal Account, or receive tips reported to a tipline or human support requests sent to a helpdesk, VPN or eSIM distribution, which are forwarded by the bot to the Admin’s Signal account."
+msgstr "<0>စီမံသူ-</0> ဘော့ကို စီမံခန့်ခွဲရန် ဘော့ဖန်တီးသူ တစ်ဦးထံမှ ဘော့လျှို့ဝှက်ကုဒ် ရရှိထားသူ။ စီမံသူ တစ်ဦးသည် ၎င်း၏ကိုယ်ပိုင် Signal အကောင့်ကို အသုံးပြု၍ ထုတ်လွှင့်မက်ဆေ့ချ်များ ပို့နိုင်ပြီး (ထုတ်လွှင့်ဘော့)၊ သို့မဟုတ် သတင်းပေးလိုင်းသို့ ပေးပို့သော သတင်းများ သို့မဟုတ် အကူအညီဌာန၊ VPN သို့မဟုတ် eSIM ဖြန့်ဝေရေးသို့ ပို့သော လူ၏အကူအညီ တောင်းဆိုမှုများကို လက်ခံနိုင်ပါသည်။ ၎င်းတို့ကို ဘော့က စီမံသူ၏ Signal အကောင့်သို့ ထပ်ဆင့်ပို့ပေးပါသည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "<0>Administrators:</0> Additional users who are able to send messages"
+msgstr "<0>စီမံသူများ-</0> မက်ဆေ့ချ်များ ပို့နိုင်သော နောက်ထပ်အသုံးပြုသူများ"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "<0>Bot Creators:</0> An individual, group or organization who have set up an account and create chatbots using Bitpart."
+msgstr "<0>ဘော့ဖန်တီးသူများ-</0> အကောင့်တစ်ခု ဖွင့်ထားပြီး Bitpart ကို အသုံးပြု၍ ချက်ဘော့များ ဖန်တီးသော လူတစ်ဦး၊ အဖွဲ့ သို့မဟုတ် အဖွဲ့အစည်း။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "<0>Bot Creators:</0> An individual, group or organization who set up a Bitpart account and create chatbots using Bitpart."
+msgstr "<0>ဘော့ဖန်တီးသူများ-</0> Bitpart အကောင့်တစ်ခု ဖွင့်ပြီး Bitpart ကို အသုံးပြု၍ ချက်ဘော့များ ဖန်တီးသော လူတစ်ဦး၊ အဖွဲ့ သို့မဟုတ် အဖွဲ့အစည်း။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "<0>Bot Users:</0> The people who engage with a bot created by a Bitpart bot creator (for instance, they join a broadcast line, seek help from a helpdesk, report a tip to a tipline, seek to download eSIMs or VPNs distributed by a particular service). Bot Users may not be aware of Bitpart (though it should be clear to them that they are interacting with a bot)."
+msgstr "<0>ဘော့အသုံးပြုသူများ-</0> Bitpart ဘော့ဖန်တီးသူ တစ်ဦး ဖန်တီးထားသော ဘော့နှင့် ဆက်သွယ်သူများ (ဥပမာ ထုတ်လွှင့်လိုင်းတွင် ပါဝင်ခြင်း၊ အကူအညီဌာနမှ အကူအညီရှာခြင်း၊ သတင်းပေးလိုင်းသို့ သတင်းပေးခြင်း၊ သီးခြားဝန်ဆောင်မှုတစ်ခုက ဖြန့်ဝေသော eSIM သို့မဟုတ် VPN များကို ဒေါင်းလုဒ်ရယူရန် ကြိုးစားခြင်း)။ ဘော့အသုံးပြုသူများသည် Bitpart အကြောင်း မသိနိုင်ပါ (သို့သော် ၎င်းတို့ ဘော့တစ်ခုနှင့် ဆက်သွယ်နေကြောင်း ရှင်းလင်းစွာ သိသင့်ပါသည်)။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "<0>Bot Users:</0> The people who engage with a bot created by a Bitpart Bot Creator (for instance, they join a broadcast line, seek help from a helpdesk, report a tip to a tipline, seek to download eSIMs or VPNs distributed by a particular service). They should be told in their initial interaction with the bot that they are engaging with an automated system, but they are likely not aware of Bitpart."
+msgstr "<0>ဘော့အသုံးပြုသူများ-</0> Bitpart ဘော့ဖန်တီးသူ တစ်ဦး ဖန်တီးထားသော ဘော့နှင့် ဆက်သွယ်သူများ (ဥပမာ ထုတ်လွှင့်လိုင်းတွင် ပါဝင်ခြင်း၊ အကူအညီဌာနမှ အကူအညီရှာခြင်း၊ သတင်းပေးလိုင်းသို့ သတင်းပေးခြင်း၊ သီးခြားဝန်ဆောင်မှုတစ်ခုက ဖြန့်ဝေသော eSIM သို့မဟုတ် VPN များကို ဒေါင်းလုဒ်ရယူရန် ကြိုးစားခြင်း)။ ၎င်းတို့သည် အလိုအလျောက်စနစ်တစ်ခုနှင့် ဆက်သွယ်နေကြောင်းကို ဘော့နှင့် ပထမဆုံး ဆက်သွယ်ချိန်တွင် အသိပေးခံရသင့်သော်လည်း Bitpart အကြောင်းကိုမူ မသိနိုင်ဖွယ်ရှိပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "<0>Bot Users:</0> The people who engage with a bot created by a Bitpart Bot Creator or run by an Admin (for instance, they join a broadcast channel, seek help from a helpdesk, report a tip to a tipline, or seek to download the eSIMs or VPNs a Bot Creator is distributing). Your Bot Users may not be aware that you are using Bitpart as a tool to provide them these services, though they may be able to recognize that they are interacting with a bot."
+msgstr "<0>ဘော့အသုံးပြုသူများ-</0> Bitpart ဘော့ဖန်တီးသူ တစ်ဦး ဖန်တီးထားသော သို့မဟုတ် စီမံသူ တစ်ဦး လည်ပတ်သော ဘော့နှင့် ဆက်သွယ်သူများ (ဥပမာ ထုတ်လွှင့်ချန်နယ်တွင် ပါဝင်ခြင်း၊ အကူအညီဌာနမှ အကူအညီရှာခြင်း၊ သတင်းပေးလိုင်းသို့ သတင်းပေးခြင်း သို့မဟုတ် ဘော့ဖန်တီးသူ တစ်ဦး ဖြန့်ဝေနေသော eSIM သို့မဟုတ် VPN များကို ဒေါင်းလုဒ်ရယူရန် ကြိုးစားခြင်း)။ ဤဝန်ဆောင်မှုများ ပေးရန် Bitpart ကို ကိရိယာအဖြစ် သင်အသုံးပြုနေကြောင်း သင့် ဘော့အသုံးပြုသူများ မသိနိုင်သော်လည်း ၎င်းတို့ ဘော့တစ်ခုနှင့် ဆက်သွယ်နေကြောင်း သိရှိနိုင်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "<0>Bot:</0> A bot is the communications service you create when using the Bitpart messaging tool. The bot can incorporate automated messages, and is tailored to five different purposes currently available on the Bitpart platform: broadcast channel, tipline, helpdesk, eSIM distribution, and VPN distribution."
+msgstr "<0>ဘော့-</0> ဘော့ဆိုသည်မှာ Bitpart မက်ဆေ့ချ်ကိရိယာကို အသုံးပြုသည့်အခါ သင်ဖန်တီးသော ဆက်သွယ်ရေးဝန်ဆောင်မှု ဖြစ်ပါသည်။ ဘော့တွင် အလိုအလျောက် မက်ဆေ့ချ်များ ထည့်သွင်းနိုင်ပြီး Bitpart ပလက်ဖောင်းတွင် လက်ရှိရရှိနိုင်သော ရည်ရွယ်ချက် ငါးမျိုးအတွက် ပြင်ဆင်ထားပါသည်- ထုတ်လွှင့်ချန်နယ်၊ သတင်းပေးလိုင်း၊ အကူအညီဌာန၊ eSIM ဖြန့်ဝေရေးနှင့် VPN ဖြန့်ဝေရေး။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "<0>Broadcast channel:</0> A Bitpart bot that enables a Bot Creator or an Admin to send broadcast messages to many Signal accounts at once. The Bot Creator and Admin can do so anonymously from their own Signal accounts, with only the bot's Signal account (which relays the broadcast messages) visible to recipients."
+msgstr "<0>ထုတ်လွှင့်ချန်နယ်-</0> ဘော့ဖန်တီးသူ သို့မဟုတ် စီမံသူ တစ်ဦးအား Signal အကောင့်များစွာထံ ထုတ်လွှင့်မက်ဆေ့ချ်များကို တစ်ပြိုင်နက် ပို့နိုင်စေသော Bitpart ဘော့။ ဘော့ဖန်တီးသူ နှင့် စီမံသူ သည် ၎င်းတို့၏ ကိုယ်ပိုင် Signal အကောင့်များမှ အမည်မဖော်ဘဲ ပို့နိုင်ပြီး လက်ခံသူများအား ဘော့၏ Signal အကောင့် (ထုတ်လွှင့်မက်ဆေ့ချ်များကို ပို့ဆောင်ပေးသည့်အကောင့်) ကိုသာ မြင်ရပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "<0>eSIM Distribution:</0> A Bitpart bot that distributes eSIMs to Bot Users. A Bot Creator or an Admin can also send personalized messages directly to the member when the support they need is beyond the scope of the automated responses available."
+msgstr "<0>eSIM ဖြန့်ဝေရေး-</0> ဘော့အသုံးပြုသူများထံ eSIM များကို ဖြန့်ဝေပေးသော Bitpart ဘော့။ အဖွဲ့ဝင်လိုအပ်သော အကူအညီသည် ရရှိနိုင်သော အလိုအလျောက်တုံ့ပြန်မှုများ၏ နယ်ပယ်ထက် ကျော်လွန်သည့်အခါ ဘော့ဖန်တီးသူ သို့မဟုတ် စီမံသူ တစ်ဦးက ထိုအဖွဲ့ဝင်ထံ ကိုယ်ပိုင်မက်ဆေ့ချ်များ တိုက်ရိုက်ပို့နိုင်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "<0>For Broadcast channel bots:</0> The passcode you receive at the end of the Bot creation process must be used by whoever will be sending the broadcast messages in order for the bot to work."
+msgstr "<0>ထုတ်လွှင့်ချန်နယ်ဘော့များအတွက်-</0> ဘော့ဖန်တီးမှုလုပ်ငန်းစဉ်၏ အဆုံးတွင် သင်ရရှိသော လျှို့ဝှက်ကုဒ်ကို ဘော့အလုပ်လုပ်စေရန် ထုတ်လွှင့်မက်ဆေ့ချ်များ ပို့မည့်သူက အသုံးပြုရပါမည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "<0>For Tipline, helpdesk, VPN, and eSIM bots:</0> The passcode is optional to use. It allows for messages from Bot Users to be forwarded to another number (such as tips received via a tipline bot; or requests for extra support via the helpdesk, VPN, or eSIM bots). Forwarding may be particularly useful if you have multiple team members or if your bot has many people using it."
+msgstr "<0>သတင်းပေးလိုင်း၊ အကူအညီဌာန၊ VPN နှင့် eSIM ဘော့များအတွက်-</0> လျှို့ဝှက်ကုဒ်ကို အသုံးပြုရန် မဖြစ်မနေ မဟုတ်ပါ။ ၎င်းသည် ဘော့အသုံးပြုသူများထံမှ မက်ဆေ့ချ်များကို အခြားနံပါတ်တစ်ခုသို့ ထပ်ဆင့်ပို့နိုင်စေပါသည် (သတင်းပေးလိုင်းဘော့မှတစ်ဆင့် ရရှိသော သတင်းများ သို့မဟုတ် အကူအညီဌာန၊ VPN သို့မဟုတ် eSIM ဘော့များမှတစ်ဆင့် နောက်ထပ်အကူအညီ တောင်းဆိုမှုများကဲ့သို့)။ သင့်တွင် အဖွဲ့ဝင်များစွာ ရှိပါက သို့မဟုတ် သင့်ဘော့ကို လူများစွာ အသုံးပြုပါက ထပ်ဆင့်ပို့ခြင်းသည် အထူးအသုံးဝင်နိုင်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "<0>Helpdesk:</0> A Bitpart bot that interacts via Signal with a Bot User seeking support, through a series of automated responses that the Bot Creator curates. A Bot Creator or an Admin can also send personalized messages directly to the member when the support they need is beyond the scope of the automated responses available."
+msgstr "<0>အကူအညီဌာန-</0> ဘော့ဖန်တီးသူ က စီစဉ်ထားသော အလိုအလျောက်တုံ့ပြန်မှုများ အစဉ်လိုက်ဖြင့် အကူအညီရှာနေသော ဘော့အသုံးပြုသူ တစ်ဦးနှင့် Signal မှတစ်ဆင့် ဆက်သွယ်သော Bitpart ဘော့။ အဖွဲ့ဝင်လိုအပ်သော အကူအညီသည် ရရှိနိုင်သော အလိုအလျောက်တုံ့ပြန်မှုများ၏ နယ်ပယ်ထက် ကျော်လွန်သည့်အခါ ဘော့ဖန်တီးသူ သို့မဟုတ် စီမံသူ တစ်ဦးက ထိုအဖွဲ့ဝင်ထံ ကိုယ်ပိုင်မက်ဆေ့ချ်များ တိုက်ရိုက်ပို့နိုင်ပါသည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "<0>Important note:</0> As Bitpart relays messages between Bot Creators and Bot Users, data will be present in the Signal applications and any connected devices that they are using to engage with or run a Bitpart bot. Bitpart can delete from its servers that a conversation took place between a Bot User and a Bitpart chatbot. However, Bitpart is not able to control what data a Bot Creator’s device collects and processes, where and how a Bot Creator stores data, or to delete data from a Bot Creator’s device."
+msgstr "<0>အရေးကြီးသော မှတ်ချက်-</0> Bitpart သည် ဘော့ဖန်တီးသူများနှင့် ဘော့အသုံးပြုသူများအကြား မက်ဆေ့ချ်များကို ပို့ဆောင်ပေးသောကြောင့် Bitpart ဘော့နှင့် ဆက်သွယ်ရန် သို့မဟုတ် လည်ပတ်ရန် ၎င်းတို့အသုံးပြုသော Signal အက်ပ်များနှင့် ချိတ်ဆက်ထားသော စက်များတွင် ဒေတာများ ရှိနေပါမည်။ ဘော့အသုံးပြုသူ တစ်ဦးနှင့် Bitpart ချက်ဘော့အကြား စကားဝိုင်းတစ်ခု ဖြစ်ပေါ်ခဲ့ကြောင်းကို Bitpart က ၎င်း၏ဆာဗာများမှ ဖျက်နိုင်ပါသည်။ သို့သော် ဘော့ဖန်တီးသူ၏ စက်က မည်သည့်ဒေတာကို စုဆောင်းစီမံသည်၊ ဘော့ဖန်တီးသူ က ဒေတာကို မည်သည့်နေရာတွင် မည်သို့ သိမ်းဆည်းသည်ကို Bitpart က ထိန်းချုပ်နိုင်ခြင်း မရှိသလို ဘော့ဖန်တီးသူ၏ စက်မှ ဒေတာကိုလည်း ဖျက်နိုင်ခြင်း မရှိပါ။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "<0>The Bitpart server acts as an “end” in Signal’s end-to-end encryption.</0> Messages are encrypted between your bot and anyone who messages it (as all Signal messages are). In order for Bitpart to work, the bot connects to your Signal account as a linked device."
+msgstr "<0>Bitpart ဆာဗာသည် Signal ၏ end-to-end encryption တွင် “end” တစ်ခုအဖြစ် လုပ်ဆောင်ပါသည်။</0> မက်ဆေ့ချ်များကို သင့်ဘော့နှင့် ၎င်းထံ မက်ဆေ့ချ်ပို့သူတိုင်းအကြား ကုဒ်ဝှက်ထားပါသည် (Signal မက်ဆေ့ချ်အားလုံးကဲ့သို့)။ Bitpart အလုပ်လုပ်စေရန် ဘော့သည် သင့် Signal အကောင့်နှင့် ချိတ်ဆက်ထားသောစက် (linked device) အဖြစ် ချိတ်ဆက်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "<0>Tipline:</0> A Bitpart bot that allows anyone with a Signal account to report a tip. The tip is received in the form of a Signal message sent to the Signal account that was used to create the bot, with the option for tips to be forwarded to Bot Creators and Admins."
+msgstr "<0>သတင်းပေးလိုင်း-</0> Signal အကောင့်ရှိသူ မည်သူမဆို သတင်းပေးနိုင်စေသော Bitpart ဘော့။ သတင်းကို ဘော့ဖန်တီးရန် အသုံးပြုခဲ့သော Signal အကောင့်သို့ ပို့သည့် Signal မက်ဆေ့ချ်ပုံစံဖြင့် လက်ခံရရှိပြီး သတင်းများကို ဘော့ဖန်တီးသူများနှင့် စီမံသူများထံ ထပ်ဆင့်ပို့ရန် ရွေးချယ်နိုင်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "<0>VPN Distribtuion:</0> Bitpart bot that distributes VPN codes to Bot Users. A Bot Creator or an Admin can also send personalized messages directly to the member when the support they need is beyond the scope of the automated responses available."
+msgstr "<0>VPN ဖြန့်ဝေရေး-</0> ဘော့အသုံးပြုသူများထံ VPN ကုဒ်များကို ဖြန့်ဝေပေးသော Bitpart ဘော့။ အဖွဲ့ဝင်လိုအပ်သော အကူအညီသည် ရရှိနိုင်သော အလိုအလျောက်တုံ့ပြန်မှုများ၏ နယ်ပယ်ထက် ကျော်လွန်သည့်အခါ ဘော့ဖန်တီးသူ သို့မဟုတ် စီမံသူ တစ်ဦးက ထိုအဖွဲ့ဝင်ထံ ကိုယ်ပိုင်မက်ဆေ့ချ်များ တိုက်ရိုက်ပို့နိုင်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "<0>We appreciate your support</0> to help us run Bitpart."
+msgstr "Bitpart ကို လည်ပတ်နိုင်ရန် ကူညီပေးသော <0>သင့်ပံ့ပိုးမှုကို ကျွန်ုပ်တို့ တန်ဖိုးထားပါသည်</0>။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "1- way communication only"
+msgstr "တစ်လမ်းသွား ဆက်သွယ်မှုသာ"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "2-way communication, automated responses to frequently asked questions"
+msgstr "နှစ်လမ်းသွား ဆက်သွယ်မှု၊ မေးလေ့ရှိသော မေးခွန်းများအတွက် အလိုအလျောက် တုံ့ပြန်မှုများ"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "2-way communication, but its role is mostly to receive information from your Bot Users Users"
+msgstr "နှစ်လမ်းသွား ဆက်သွယ်မှု၊ သို့သော် ၎င်း၏အဓိကအခန်းကဏ္ဍမှာ သင့် ဘော့အသုံးပြုသူများထံမှ အချက်အလက်များ လက်ခံရယူခြင်း ဖြစ်ပါသည်"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "A Bot Creator can set up forwarding so that the tips received by a tipline bot are forwarded to Admins' Signal accounts. A Bot Creator shares a passcode to the team member they want to make an Admin, who in turn sends the passcode over Signal to the tipline bot Signal account. The tipline bot then recognizes that team member as an Admin. All Admins receive incoming tips directly to their own Signal account. If a tip sender opts in to be contacted, their contact information will be forwarded too."
+msgstr "သတင်းပေးလိုင်းဘော့က ရရှိသော သတင်းများကို စီမံသူများ၏ Signal အကောင့်များသို့ ထပ်ဆင့်ပို့ရန် ဘော့ဖန်တီးသူ တစ်ဦးက သတ်မှတ်နိုင်ပါသည်။ ဘော့ဖန်တီးသူ သည် စီမံသူ အဖြစ် သတ်မှတ်လိုသော အဖွဲ့ဝင်ထံ လျှို့ဝှက်ကုဒ်ကို မျှဝေပြီး ထိုအဖွဲ့ဝင်က လျှို့ဝှက်ကုဒ်ကို သတင်းပေးလိုင်းဘော့၏ Signal အကောင့်ထံ Signal မှတစ်ဆင့် ပို့ပါသည်။ ထို့နောက် သတင်းပေးလိုင်းဘော့က ထိုအဖွဲ့ဝင်ကို စီမံသူ အဖြစ် အသိအမှတ်ပြုပါသည်။ စီမံသူ အားလုံးသည် ဝင်လာသော သတင်းများကို ၎င်းတို့၏ ကိုယ်ပိုင် Signal အကောင့်သို့ တိုက်ရိုက် လက်ခံရရှိပါသည်။ သတင်းပေးသူက ဆက်သွယ်ခံရန် သဘောတူပါက ၎င်း၏ ဆက်သွယ်ရန်အချက်အလက်ကိုလည်း ထပ်ဆင့်ပို့ပါမည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "A person receiving messages from a Bitpart bot can delete conversations from Bitpart by entering \"Delete\" at any time and following the instructions (typically, they will simply be asked to confirm and enter \"Delete\" again). This deletes the record of there being a conversation from Bitpart's servers, but does not delete any data from either the bot's Signal account or the recipient's Signal account."
+msgstr "Bitpart ဘော့ထံမှ မက်ဆေ့ချ်များ လက်ခံရရှိသူတစ်ဦးသည် \"ဖျက်\" ဟု အချိန်မရွေး ရိုက်ထည့်ပြီး လမ်းညွှန်ချက်များကို လိုက်နာခြင်းဖြင့် Bitpart မှ စကားဝိုင်းများကို ဖျက်နိုင်ပါသည် (ပုံမှန်အားဖြင့် အတည်ပြုရန်နှင့် \"ဖျက်\" ဟု ထပ်မံရိုက်ထည့်ရန်သာ တောင်းဆိုပါမည်)။ ၎င်းသည် စကားဝိုင်းတစ်ခု ရှိခဲ့ကြောင်း မှတ်တမ်းကို Bitpart ၏ ဆာဗာများမှ ဖျက်ပေးသော်လည်း ဘော့၏ Signal အကောင့် သို့မဟုတ် လက်ခံသူ၏ Signal အကောင့်မှ မည်သည့်ဒေတာကိုမျှ မဖျက်ပါ။"
+
+#: app/[locale]/about/page.js
+#, fuzzy
+msgid "About us"
+msgstr "ကျွန်ုပ်တို့အကြောင်း"
+
+#: app/_components/header.js
+#, fuzzy
+msgid "About Us"
+msgstr "ကျွန်ုပ်တို့အကြောင်း"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Acceptable Behavior"
+msgstr "လက်ခံနိုင်သော အပြုအမူ"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Account"
+msgstr "အကောင့်"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Account information, including username, and an (optional) email address."
+msgstr "အသုံးပြုသူအမည်နှင့် (မဖြစ်မနေမဟုတ်သော) အီးမေးလ်လိပ်စာ အပါအဝင် အကောင့်အချက်အလက်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Accounts on the Bitpart platform are intended for individuals. There is currently no way to connect accounts and share bots across a team (though this is something we are considering for the future)."
+msgstr "Bitpart ပလက်ဖောင်းရှိ အကောင့်များသည် လူတစ်ဦးချင်းအတွက် ရည်ရွယ်ပါသည်။ လက်ရှိတွင် အကောင့်များကို ချိတ်ဆက်ပြီး အဖွဲ့တစ်ခုလုံးတွင် ဘော့များကို မျှဝေရန် နည်းလမ်း မရှိသေးပါ (သို့သော် ၎င်းကို အနာဂတ်အတွက် ကျွန်ုပ်တို့ စဉ်းစားနေပါသည်)။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Acknowledgements"
+msgstr "ကျေးဇူးတင်လွှာ"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "After connecting the Signal account to your bot when creating your bot, you will use passcodes to send out broadcast messages from your own Signal account (in the case of a broadcast bot) or receive tips and support requests that Bitpart will forward to your own Signal account."
+msgstr "သင့်ဘော့ကို ဖန်တီးစဉ် Signal အကောင့်ကို သင့်ဘော့နှင့် ချိတ်ဆက်ပြီးနောက် သင့်ကိုယ်ပိုင် Signal အကောင့်မှ ထုတ်လွှင့်မက်ဆေ့ချ်များ ပို့ရန် (ထုတ်လွှင့်ဘော့ဖြစ်ပါက) သို့မဟုတ် Bitpart က သင့်ကိုယ်ပိုင် Signal အကောင့်သို့ ထပ်ဆင့်ပို့မည့် သတင်းများနှင့် အကူအညီတောင်းဆိုမှုများကို လက်ခံရန် လျှို့ဝှက်ကုဒ်များကို အသုံးပြုပါမည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Alternatively, if you want multiple people on a team to view bot messages but don't necessarily want messages forwarded, you may want to consider linking a desktop or iPad version of Signal instead of using the passcode. This would involve using the linked device to see the messages that are being sent and received by the bot. You will then be able to see which devices are linked to the primary device in the Signal account settings, giving greater overview. Guidance on how to link a device can be found in Signal's support pages:"
+msgstr "တစ်နည်းအားဖြင့် အဖွဲ့ထဲရှိ လူအများ ဘော့မက်ဆေ့ချ်များကို ကြည့်ရှုစေလိုသော်လည်း မက်ဆေ့ချ်များကို ထပ်ဆင့်ပို့ရန် မလိုလားပါက လျှို့ဝှက်ကုဒ်ကို အသုံးပြုမည့်အစား Signal ၏ desktop သို့မဟုတ် iPad ဗားရှင်းကို ချိတ်ဆက်ရန် စဉ်းစားနိုင်ပါသည်။ ၎င်းတွင် ဘော့က ပို့ခြင်းနှင့် လက်ခံခြင်းပြုနေသော မက်ဆေ့ချ်များကို ကြည့်ရန် ချိတ်ဆက်ထားသောစက်ကို အသုံးပြုခြင်း ပါဝင်ပါသည်။ ထို့နောက် Signal အကောင့်ဆက်တင်များတွင် မူလစက်နှင့် မည်သည့်စက်များ ချိတ်ဆက်ထားသည်ကို မြင်နိုင်မည်ဖြစ်ပြီး ခြုံငုံသုံးသပ်မှု ပိုမိုရရှိပါမည်။ စက်ကို ချိတ်ဆက်နည်း လမ်းညွှန်ကို Signal ၏ အကူအညီစာမျက်နှာများတွင် တွေ့နိုင်ပါသည်-"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Alternatives to passcode: linking devices"
+msgstr "လျှို့ဝှက်ကုဒ်အစား အခြားနည်းလမ်း- စက်များ ချိတ်ဆက်ခြင်း"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "An individual who has an account on"
+msgstr "အကောင့်ရှိသော လူတစ်ဦး-"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "An optional phone number associated with a bot (i.e. the number a Bot User will message)."
+msgstr "ဘော့တစ်ခုနှင့် ဆက်စပ်သော မဖြစ်မနေမဟုတ်သည့် ဖုန်းနံပါတ် (ဆိုလိုသည်မှာ ဘော့အသုံးပြုသူ တစ်ဦး မက်ဆေ့ချ်ပို့မည့် နံပါတ်)။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "and"
+msgstr "နှင့်"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "and can create, edit, and delete bots."
+msgstr "ဘော့များကို ဖန်တီး၊ ပြင်ဆင်နှင့် ဖျက်နိုင်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "and identifying your bot."
+msgstr "သင့်ဘော့ကို ခွဲခြားသတ်မှတ်ခြင်း။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "As a tool designed to be used with Signal, Bitpart works to follow Signal’s privacy policies and standards while developing our own policies to better safeguard your data."
+msgstr "Signal နှင့်အတူ အသုံးပြုရန် ဒီဇိုင်းထုတ်ထားသော ကိရိယာတစ်ခုအနေဖြင့် Bitpart သည် Signal ၏ ကိုယ်ရေးအချက်အလက်ဆိုင်ရာ မူဝါဒများနှင့် စံနှုန်းများကို လိုက်နာရန် ကြိုးစားပြီး သင့်ဒေတာကို ပိုမိုကာကွယ်ရန် ကျွန်ုပ်တို့၏ ကိုယ်ပိုင်မူဝါဒများကို ရေးဆွဲနေပါသည်။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "available on Github"
+msgstr "Github တွင် ရရှိနိုင်သည်"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Based on your jurisdiction, you may also have the right to lodge a complaint with your local supervisory authority, if you feel your rights have been infringed. You can find a list of the current EU/EEA supervisory authorities here: <0>https://www.edpb.europa.eu/about-edpb/about-edpb/members_en</0> and the UK authority here: <1>https://ico.org.uk</1>."
+msgstr "သင့်တရားစီရင်ပိုင်ခွင့်နယ်မြေပေါ် မူတည်၍ သင့်အခွင့်အရေးများ ချိုးဖောက်ခံရသည်ဟု ခံစားရပါက ဒေသဆိုင်ရာ ကြီးကြပ်ရေးအာဏာပိုင်ထံ တိုင်ကြားပိုင်ခွင့်လည်း ရှိနိုင်ပါသည်။ လက်ရှိ EU/EEA ကြီးကြပ်ရေးအာဏာပိုင်များစာရင်းကို ဤနေရာတွင် ရှာတွေ့နိုင်ပါသည်- <0>https://www.edpb.europa.eu/about-edpb/about-edpb/members_en</0> နှင့် UK အာဏာပိုင်ကို ဤနေရာတွင်- <1>https://ico.org.uk</1>။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Basis"
+msgstr "အခြေခံ"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "bitp.art"
+msgstr "bitp.art"
+
+#: app/_components/header.js
+#, fuzzy
+msgid "Bitpart"
+msgstr "Bitpart"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Bitpart allows people to create bots over Signal. One of the benefits of Signal is end-to-end encryption, so that message content is secured and only visible to the sender and receiver. Bitpart works by relaying messages. It acts as an “end” point. When a message is sent by a person on Signal using a Bitpart chatbot, it is received by Bitpart, before relaying the message on. Message contents are therefore ‘opened’ by the Bitpart server. This is momentary, as once the message is relayed on, the message content is not stored."
+msgstr "Bitpart သည် လူများကို Signal ပေါ်တွင် ဘော့များ ဖန်တီးနိုင်စေပါသည်။ Signal ၏ အကျိုးကျေးဇူးများထဲမှ တစ်ခုမှာ end-to-end encryption ဖြစ်ပြီး မက်ဆေ့ချ်အကြောင်းအရာကို လုံခြုံစေကာ ပို့သူနှင့် လက်ခံသူသာ မြင်နိုင်ပါသည်။ Bitpart သည် မက်ဆေ့ချ်များကို ပို့ဆောင်ပေးခြင်းဖြင့် အလုပ်လုပ်ပါသည်။ ၎င်းသည် “end” အမှတ်တစ်ခုအဖြစ် လုပ်ဆောင်ပါသည်။ Signal ပေါ်ရှိ လူတစ်ဦးက Bitpart ချက်ဘော့ကို အသုံးပြု၍ မက်ဆေ့ချ်ပို့သည့်အခါ ၎င်းကို ဆက်လက်မပို့ဆောင်မီ Bitpart က လက်ခံရရှိပါသည်။ ထို့ကြောင့် မက်ဆေ့ချ်အကြောင်းအရာများကို Bitpart ဆာဗာက ‘ဖွင့်’ ပါသည်။ ၎င်းသည် ခဏတာသာ ဖြစ်ပြီး မက်ဆေ့ချ်ကို ဆက်လက်ပို့ဆောင်ပြီးသည်နှင့် မက်ဆေ့ချ်အကြောင်းအရာကို မသိမ်းဆည်းပါ။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Bitpart and Signal"
+msgstr "Bitpart နှင့် Signal"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Bitpart believes in upholding and protecting your data rights."
+msgstr "Bitpart သည် သင့်ဒေတာအခွင့်အရေးများကို ထိန်းသိမ်းကာကွယ်ရန် ယုံကြည်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Bitpart can be used by individuals and organizations to set up a broadcast channel, a helpdesk or a tipline, or to distribute VPNs or eSIMs to members of their network."
+msgstr "Bitpart ကို လူတစ်ဦးချင်းနှင့် အဖွဲ့အစည်းများက ထုတ်လွှင့်ချန်နယ်၊ အကူအညီဌာန သို့မဟုတ် သတင်းပေးလိုင်း တည်ထောင်ရန်၊ သို့မဟုတ် ၎င်းတို့၏ကွန်ရက်ဝင်များထံ VPN သို့မဟုတ် eSIM များ ဖြန့်ဝေရန် အသုံးပြုနိုင်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Bitpart currently offers 5 different bots: broadcast channel, helpdesk, tipline, VPN distribution, and eSIM distribution. These are tailored to specific uses, and offer the following features:"
+msgstr "Bitpart သည် လက်ရှိတွင် ဘော့ 5 မျိုး ပေးဆောင်ပါသည်- ထုတ်လွှင့်ချန်နယ်၊ အကူအညီဌာန၊ သတင်းပေးလိုင်း၊ VPN ဖြန့်ဝေရေးနှင့် eSIM ဖြန့်ဝေရေး။ ၎င်းတို့ကို သီးခြားအသုံးပြုမှုများအတွက် ပြင်ဆင်ထားပြီး အောက်ပါလုပ်ဆောင်ချက်များ ပေးဆောင်ပါသည်-"
+
+#: app/[locale]/about/page.js
+#, fuzzy
+msgid "Bitpart has been made possible through a grant and support from the Open Technology Fund (OTF), which in turn receives funding from the US government. You can read more about OTF's funding <0>here</0>. Many privacy-focused technologies have received funding from OTF, such as <1>Signal</1>, <2>Tails</2>, and <3>Tor.</3>"
+msgstr "Bitpart ကို Open Technology Fund (OTF) ၏ ထောက်ပံ့ငွေနှင့် ပံ့ပိုးမှုဖြင့် ဖြစ်မြောက်စေခဲ့ပြီး OTF သည် US အစိုးရထံမှ ရန်ပုံငွေ ရရှိပါသည်။ OTF ၏ ရန်ပုံငွေအကြောင်း <0>ဤနေရာ</0>တွင် ပိုမိုဖတ်ရှုနိုင်ပါသည်။ <1>Signal</1>၊ <2>Tails</2> နှင့် <3>Tor</3> ကဲ့သို့ ကိုယ်ရေးအချက်အလက်လုံခြုံမှုကို ဦးစားပေးသော နည်းပညာများစွာသည် OTF ထံမှ ရန်ပုံငွေ ရရှိခဲ့ပါသည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Bitpart has been security audited. Please email us <0>contact@bitp.art</0> if you would like more information."
+msgstr "Bitpart ကို လုံခြုံရေးစစ်ဆေးမှု ပြုလုပ်ပြီးဖြစ်ပါသည်။ နောက်ထပ်အချက်အလက်များ လိုလားပါက <0>contact@bitp.art</0> သို့ အီးမေးလ်ပို့ပါ။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Bitpart is a messaging tool designed for human rights organizations, activists, journalists and human rights defenders working in repressive political environments at risk of surveillance. It enables you to send and receive secure, automated messages to a particular community over Signal by creating your own bot. These can be used for broadcast messaging, helpdesks, tiplines, and distributing eSIMs or VPNs."
+msgstr "Bitpart သည် စောင့်ကြည့်ခံရနိုင်သော အန္တရာယ်ရှိပြီး ဖိနှိပ်မှုရှိသော နိုင်ငံရေးပတ်ဝန်းကျင်များတွင် လုပ်ကိုင်နေသည့် လူ့အခွင့်အရေးအဖွဲ့အစည်းများ၊ တက်ကြွလှုပ်ရှားသူများ၊ သတင်းထောက်များနှင့် လူ့အခွင့်အရေးကာကွယ်သူများအတွက် ဒီဇိုင်းထုတ်ထားသော မက်ဆေ့ချ်ကိရိယာ ဖြစ်ပါသည်။ ၎င်းသည် သင့်ကိုယ်ပိုင်ဘော့ကို ဖန်တီးခြင်းဖြင့် Signal ပေါ်တွင် သီးခြားအသိုင်းအဝိုင်းတစ်ခုထံ လုံခြုံသော အလိုအလျောက်မက်ဆေ့ချ်များ ပို့ခြင်းနှင့် လက်ခံခြင်း ပြုနိုင်စေပါသည်။ ၎င်းတို့ကို ထုတ်လွှင့်မက်ဆေ့ချ်၊ အကူအညီဌာန၊ သတင်းပေးလိုင်းနှင့် eSIM သို့မဟုတ် VPN ဖြန့်ဝေရေးအတွက် အသုံးပြုနိုင်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/layout.js
+#: app/[locale]/page.js
+#, fuzzy
+msgid "Bitpart is a one-to-many messaging tool that plugs into Signal. It was designed with rights defenders, activists and journalists operating in risky or repressive environments, and is intended for anyone needing to communicate with a large network safely over Signal."
+msgstr "Bitpart သည် Signal နှင့် ချိတ်ဆက်အသုံးပြုသော တစ်ဦးမှ လူအများထံ မက်ဆေ့ချ်ပို့သည့် ကိရိယာတစ်ခု ဖြစ်ပါသည်။ ၎င်းကို အန္တရာယ်များသော သို့မဟုတ် ဖိနှိပ်မှုရှိသော ပတ်ဝန်းကျင်များတွင် လုပ်ကိုင်နေသည့် အခွင့်အရေးကာကွယ်သူများ၊ တက်ကြွလှုပ်ရှားသူများနှင့် သတင်းထောက်များနှင့်အတူ ဒီဇိုင်းထုတ်ခဲ့ပြီး Signal မှတစ်ဆင့် ကွန်ရက်ကြီးတစ်ခုနှင့် လုံခြုံစွာ ဆက်သွယ်ရန် လိုအပ်သူ မည်သူမဆိုအတွက် ရည်ရွယ်ပါသည်။"
+
+#: app/[locale]/about/page.js
+#, fuzzy
+msgid "Bitpart is a project developed by <0>Throneless Tech</0>, a technology worker-cooperative specialized in building technology and providing digital security trainings for social justice oriented community organizations, activist groups, and non-profits."
+msgstr "Bitpart သည် လူမှုတရားမျှတမှုကို ဦးတည်သော ရပ်ရွာအဖွဲ့အစည်းများ၊ တက်ကြွလှုပ်ရှားသူအဖွဲ့များနှင့် အကျိုးအမြတ်မယူသော အဖွဲ့အစည်းများအတွက် နည်းပညာတည်ဆောက်ခြင်းနှင့် ဒစ်ဂျစ်တယ်လုံခြုံရေး သင်တန်းများ ပေးခြင်းတွင် အထူးပြုသော နည်းပညာလုပ်သား သမဝါယမအဖွဲ့ <0>Throneless Tech</0> က ဖော်ဆောင်သော ပရောဂျက်တစ်ခု ဖြစ်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Bitpart is a tool for building and running bots on Signal messenger. Bitpart has five purposes. It offers the ability to:"
+msgstr "Bitpart သည် Signal messenger ပေါ်တွင် ဘော့များ တည်ဆောက်ရန်နှင့် လည်ပတ်ရန် ကိရိယာတစ်ခု ဖြစ်ပါသည်။ Bitpart တွင် ရည်ရွယ်ချက် ငါးခု ရှိပါသည်။ ၎င်းသည် အောက်ပါတို့ကို ပြုလုပ်နိုင်စေပါသည်-"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Bitpart is a tool to help support organizers, journalists, and human rights defenders. Bitpart should only be used for the 5 formats it has been created for: broadcasting messages for organizing purposes; tiplines; helpdesks; distributing eSIMs; distributing VPNs."
+msgstr "Bitpart သည် စည်းရုံးသူများ၊ သတင်းထောက်များနှင့် လူ့အခွင့်အရေးကာကွယ်သူများကို ပံ့ပိုးကူညီရန် ကိရိယာတစ်ခု ဖြစ်ပါသည်။ Bitpart ကို ၎င်းအတွက် ဖန်တီးထားသော ပုံစံ 5 မျိုးအတွက်သာ အသုံးပြုသင့်ပါသည်- စည်းရုံးရေးရည်ရွယ်ချက်ဖြင့် မက်ဆေ့ချ်ထုတ်လွှင့်ခြင်း၊ သတင်းပေးလိုင်းများ၊ အကူအညီဌာနများ၊ eSIM ဖြန့်ဝေခြင်း၊ VPN ဖြန့်ဝေခြင်း။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Bitpart is a tool which relays messages that are sent using Signal. Please bear in mind that when you are using Bitpart, you are also using Signal. Please adhere to <0>Signal’s Terms of Service</0>. This includes being at least 13 years old (may be older in some countries); registering for a Signal account using a phone number; and being responsible for data and mobile carrier fees and taxes associated with the devices on which you use Signal."
+msgstr "Bitpart သည် Signal ဖြင့် ပို့သော မက်ဆေ့ချ်များကို ပို့ဆောင်ပေးသော ကိရိယာ ဖြစ်ပါသည်။ Bitpart ကို အသုံးပြုသည့်အခါ Signal ကိုလည်း အသုံးပြုနေကြောင်း သတိရပါ။ <0>Signal ၏ ဝန်ဆောင်မှုစည်းမျဉ်းများ</0> ကို လိုက်နာပါ။ ၎င်းတွင် အနည်းဆုံး အသက် 13 နှစ် ပြည့်ရခြင်း (အချို့နိုင်ငံများတွင် ပိုကြီးနိုင်သည်)၊ ဖုန်းနံပါတ်ဖြင့် Signal အကောင့် စာရင်းသွင်းခြင်းနှင့် Signal ကို အသုံးပြုသည့် စက်များနှင့် ဆက်စပ်သော ဒေတာ၊ မိုဘိုင်းဝန်ဆောင်မှုခများနှင့် အခွန်များအတွက် တာဝန်ယူခြင်းတို့ ပါဝင်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Bitpart is an open source project and we welcome contributions. You can find"
+msgstr "Bitpart သည် open source ပရောဂျက်တစ်ခု ဖြစ်ပြီး ပါဝင်ကူညီမှုများကို ကြိုဆိုပါသည်။ သင်ရှာတွေ့နိုင်သည်"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Bitpart is designed to never store any message content. Bitpart works over Signal, which is end-to-end encrypted. <0>In order for Bitpart to work, the Bitpart server acts as an “end” in Signal’s end-to-end encryption.</0> The server receives a message via Signal, and relays it from someone using your Bitpart chatbot to the creator of the Bitpart chatbot, or vice versa. In the moment that it is received by the server and relayed on, the encrypted message content is momentarily stored to allow for the transmission of information. It is subsequently deleted and not stored further."
+msgstr "Bitpart သည် မည်သည့် မက်ဆေ့ချ်အကြောင်းအရာကိုမျှ ဘယ်တော့မှ မသိမ်းဆည်းရန် ဒီဇိုင်းထုတ်ထားပါသည်။ Bitpart သည် end-to-end ကုဒ်ဝှက်ထားသော Signal ပေါ်တွင် အလုပ်လုပ်ပါသည်။ <0>Bitpart အလုပ်လုပ်စေရန် Bitpart ဆာဗာသည် Signal ၏ end-to-end encryption တွင် “end” တစ်ခုအဖြစ် လုပ်ဆောင်ပါသည်။</0> ဆာဗာသည် Signal မှတစ်ဆင့် မက်ဆေ့ချ်ကို လက်ခံရရှိပြီး သင့် Bitpart ချက်ဘော့ကို အသုံးပြုသူထံမှ Bitpart ချက်ဘော့ ဖန်တီးသူထံသို့ သို့မဟုတ် ပြောင်းပြန် ပို့ဆောင်ပေးပါသည်။ ဆာဗာက လက်ခံရရှိပြီး ဆက်လက်ပို့ဆောင်သည့် ခဏတွင် အချက်အလက်ပေးပို့နိုင်ရန် ကုဒ်ဝှက်ထားသော မက်ဆေ့ချ်အကြောင်းအရာကို ခဏတာ သိမ်းဆည်းပါသည်။ ထို့နောက် ၎င်းကို ဖျက်ပြီး ဆက်လက် မသိမ်းဆည်းပါ။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Bitpart is free to use."
+msgstr "Bitpart ကို အခမဲ့ အသုံးပြုနိုင်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Bitpart is hosted on a secure platform to which only Bitpart’s three-person development team has administrative access. The platform is continuously updated with the latest security measures. Any security-related components of the configuration (including API keys and encryption keys) are stored in encrypted fashion. As Bitpart’s development team, we employ a security observability and enforcement framework on the platform that continually monitors it for security threats or unusual behavior. Bitpart was also independently audited by a third-party security consultant for any potential vulnerabilities before release."
+msgstr "Bitpart ကို Bitpart ၏ သုံးဦးပါ ဖော်ဆောင်ရေးအဖွဲ့သာ စီမံခန့်ခွဲခွင့်ရှိသော လုံခြုံသည့် ပလက်ဖောင်းတစ်ခုတွင် လက်ခံထားပါသည်။ ပလက်ဖောင်းကို နောက်ဆုံးပေါ် လုံခြုံရေးအစီအမံများဖြင့် အဆက်မပြတ် အပ်ဒိတ်လုပ်ပါသည်။ ဖွဲ့စည်းပုံ၏ လုံခြုံရေးဆိုင်ရာ အစိတ်အပိုင်းမှန်သမျှ (API key များနှင့် ကုဒ်ဝှက်ကီးများ အပါအဝင်) ကို ကုဒ်ဝှက်ထားသောပုံစံဖြင့် သိမ်းဆည်းပါသည်။ Bitpart ၏ ဖော်ဆောင်ရေးအဖွဲ့အနေဖြင့် ပလက်ဖောင်းကို လုံခြုံရေးခြိမ်းခြောက်မှုများ သို့မဟုတ် ပုံမှန်မဟုတ်သော အပြုအမူများအတွက် အဆက်မပြတ် စောင့်ကြည့်သည့် လုံခြုံရေးစောင့်ကြည့်ခြင်းနှင့် ပြဋ္ဌာန်းကျင့်သုံးခြင်း မူဘောင်ကို အသုံးပြုပါသည်။ Bitpart ကို မထုတ်ပြန်မီ ဖြစ်နိုင်ချေရှိသော အားနည်းချက်များအတွက် ပြင်ပ လုံခြုံရေးအတိုင်ပင်ခံတစ်ဦးက လွတ်လပ်စွာ စစ်ဆေးခဲ့ပါသည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Bitpart is offered free of charge. We do not seek to profit from Bitpart, and want it to be as accessible as possible to activists, journalists and human rights defenders. So far, Bitpart has been funded through grants. In order to cover maintenance costs we may need to charge for Bitpart in future, and if so, we would aim to still have a free option and be accessible to activists, journalists and human rights defenders in repressive contexts."
+msgstr "Bitpart ကို အခမဲ့ ပေးဆောင်ပါသည်။ ကျွန်ုပ်တို့သည် Bitpart မှ အမြတ်အစွန်း ရှာဖွေခြင်း မရှိဘဲ တက်ကြွလှုပ်ရှားသူများ၊ သတင်းထောက်များနှင့် လူ့အခွင့်အရေးကာကွယ်သူများ အတတ်နိုင်ဆုံး လွယ်ကူစွာ အသုံးပြုနိုင်စေလိုပါသည်။ ယခုအထိ Bitpart ကို ထောက်ပံ့ငွေများဖြင့် ရန်ပုံငွေ ရရှိခဲ့ပါသည်။ ထိန်းသိမ်းစရိတ်များကို ကာမိစေရန် အနာဂတ်တွင် Bitpart အတွက် အခကြေးငွေ ကောက်ခံရန် လိုအပ်နိုင်ပြီး ထိုသို့ဖြစ်ပါက အခမဲ့ရွေးချယ်မှုတစ်ခု ဆက်လက်ထားရှိရန်နှင့် ဖိနှိပ်မှုရှိသော အခြေအနေများရှိ တက်ကြွလှုပ်ရှားသူများ၊ သတင်းထောက်များနှင့် လူ့အခွင့်အရေးကာကွယ်သူများ အသုံးပြုနိုင်စေရန် ရည်ရွယ်ပါမည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Bitpart is run by a worker cooperative and has not had any personnel changes. If a new team member joins, we explain best practices for keeping their devices secure and maintaining the security of their online accounts."
+msgstr "Bitpart ကို လုပ်သားသမဝါယမအဖွဲ့တစ်ခုက လည်ပတ်ပြီး ဝန်ထမ်းပြောင်းလဲမှု မရှိခဲ့ပါ။ အဖွဲ့ဝင်အသစ် ပါဝင်လာပါက ၎င်းတို့၏ စက်များကို လုံခြုံအောင်ထားရန်နှင့် အွန်လိုင်းအကောင့်များ၏ လုံခြုံရေးကို ထိန်းသိမ်းရန် အကောင်းဆုံး အလေ့အကျင့်များကို ရှင်းပြပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Bitpart offers the ability for Admins to help manage bots, using passcodes. Admins do not need access to your Bot Creator account on this platform. Bitpart generates a unique passcode for each bot at the end of the “Create your bot\" process. Bot Creators can share this passcode with members of their team. Messaging the bot one time with the passcode means that the sender is recognized by Bitpart as an Admin. An Admin will be able to send messages to the channel (broadcast bot) or receive select messages that Bitpart forwards, such as tips (tipline bot) or requests for human support (helpdesk, VPN, eSIM)."
+msgstr "Bitpart သည် စီမံသူများအား လျှို့ဝှက်ကုဒ်များကို အသုံးပြု၍ ဘော့များကို စီမံခန့်ခွဲရာတွင် ကူညီနိုင်စေပါသည်။ စီမံသူများသည် ဤပလက်ဖောင်းရှိ သင့် ဘော့ဖန်တီးသူ အကောင့်သို့ ဝင်ရောက်ခွင့် မလိုအပ်ပါ။ Bitpart သည် “သင့်ဘော့ကို ဖန်တီးပါ\" လုပ်ငန်းစဉ်၏ အဆုံးတွင် ဘော့တစ်ခုစီအတွက် သီးသန့်လျှို့ဝှက်ကုဒ်တစ်ခု ထုတ်ပေးပါသည်။ ဘော့ဖန်တီးသူများသည် ဤလျှို့ဝှက်ကုဒ်ကို ၎င်းတို့အဖွဲ့ဝင်များနှင့် မျှဝေနိုင်ပါသည်။ လျှို့ဝှက်ကုဒ်ဖြင့် ဘော့ထံ တစ်ကြိမ် မက်ဆေ့ချ်ပို့ခြင်းဖြင့် ပို့သူကို Bitpart က စီမံသူ အဖြစ် အသိအမှတ်ပြုပါသည်။ စီမံသူ တစ်ဦးသည် ချန်နယ်သို့ မက်ဆေ့ချ်များ ပို့နိုင်ပါမည် (ထုတ်လွှင့်ဘော့)၊ သို့မဟုတ် သတင်းများ (သတင်းပေးလိုင်းဘော့) သို့မဟုတ် လူ၏အကူအညီ တောင်းဆိုမှုများ (အကူအညီဌာန၊ VPN၊ eSIM) ကဲ့သို့ Bitpart က ထပ်ဆင့်ပို့သော ရွေးချယ်ထားသည့် မက်ဆေ့ချ်များကို လက်ခံနိုင်ပါမည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Bitpart on Github"
+msgstr "Github ပေါ်ရှိ Bitpart"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Bitpart’s repository is open source, and like all open source projects, we cannot guarantee that it won’t be used by bad actors."
+msgstr "Bitpart ၏ repository သည် open source ဖြစ်ပြီး open source ပရောဂျက်အားလုံးကဲ့သို့ပင် မကောင်းသောရည်ရွယ်ချက်ရှိသူများက အသုံးမပြုမည်ဟု အာမမခံနိုင်ပါ။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Bot Creator:"
+msgstr "ဘော့ဖန်တီးသူ:"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Bot Creators on Bitpart can delete the bots they create at any time by navigating to the dashboard and deleting their chatbots. In order to delete an account after it has been made, Bot Creators can contact us via <0>contact@bitp.art</0> . We aim to delete your account and any associated data from our services and servers within two working days."
+msgstr "Bitpart ရှိ ဘော့ဖန်တီးသူများသည် dashboard သို့ သွားပြီး ၎င်းတို့၏ ချက်ဘော့များကို ဖျက်ခြင်းဖြင့် ၎င်းတို့ဖန်တီးသော ဘော့များကို အချိန်မရွေး ဖျက်နိုင်ပါသည်။ အကောင့်ဖွင့်ပြီးနောက် ၎င်းကို ဖျက်ရန် ဘော့ဖန်တီးသူများသည် <0>contact@bitp.art</0> မှတစ်ဆင့် ကျွန်ုပ်တို့ကို ဆက်သွယ်နိုင်ပါသည် ။ သင့်အကောင့်နှင့် ဆက်စပ်ဒေတာမှန်သမျှကို ကျွန်ုပ်တို့၏ ဝန်ဆောင်မှုများနှင့် ဆာဗာများမှ ရုံးဖွင့်ရက် နှစ်ရက်အတွင်း ဖျက်ရန် ရည်ရွယ်ပါသည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Bot Creators:"
+msgstr "ဘော့ဖန်တီးသူများ:"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Bot Users are sent an eSIM code after verifying that their device is eSIM compatible and that they are in an area covered by the eSIM."
+msgstr "ဘော့အသုံးပြုသူများသည် ၎င်းတို့၏ စက်သည် eSIM နှင့် ကိုက်ညီကြောင်းနှင့် eSIM ဝန်ဆောင်မှုပေးသော နေရာတွင် ရှိကြောင်း အတည်ပြုပြီးနောက် eSIM ကုဒ်တစ်ခု ပို့ပေးခံရပါသည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Bot Users:"
+msgstr "ဘော့အသုံးပြုသူများ:"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Both servers are in European jurisdictions and we will only pass data to third parties outside of these jurisdictions where appropriate safeguards are in place as defined by applicable data protection laws."
+msgstr "ဆာဗာနှစ်ခုလုံးသည် ဥရောပ တရားစီရင်ပိုင်ခွင့်နယ်မြေများတွင် ရှိပြီး သက်ဆိုင်ရာ ဒေတာကာကွယ်ရေးဥပဒေများက သတ်မှတ်ထားသည့် သင့်လျော်သော အကာအကွယ်များ ရှိသည့်အခါမှသာ ဤနယ်မြေများပြင်ပရှိ တတိယအဖွဲ့များထံ ဒေတာကို လွှဲပြောင်းပါမည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Broadcast channel"
+msgstr "ထုတ်လွှင့်ချန်နယ်"
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "Broadcast channel "
+msgstr "ထုတ်လွှင့်ချန်နယ် "
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Broadcast channel:"
+msgstr "ထုတ်လွှင့်ချန်နယ်:"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "By using Bitpart you promise not to send spam, infringing, obscene, threatening, libelous, or otherwise illegal material through Bitpart's services. For instance this includes: sexualized language or images and sexual attention or advances of any kind; trolling, insulting or derogatory comments; harassment; publishing others' private information, such as a physical or email address, without their explicit permission."
+msgstr "Bitpart ကို အသုံးပြုခြင်းဖြင့် Bitpart ၏ ဝန်ဆောင်မှုများမှတစ်ဆင့် spam၊ အခွင့်အရေးချိုးဖောက်သော၊ ညစ်ညမ်းသော၊ ခြိမ်းခြောက်သော၊ အသရေဖျက်သော သို့မဟုတ် အခြားတရားမဝင်သော အကြောင်းအရာများကို မပို့ရန် ကတိပြုပါသည်။ ဥပမာ ၎င်းတွင် လိင်ဆိုင်ရာ စကားလုံးများ သို့မဟုတ် ပုံများနှင့် မည်သည့်ပုံစံမဆို လိင်ဆိုင်ရာ အာရုံစိုက်မှု သို့မဟုတ် ချဉ်းကပ်မှု၊ trolling၊ စော်ကားသော သို့မဟုတ် နှိမ့်ချသော မှတ်ချက်များ၊ နှောင့်ယှက်ခြင်း၊ အခြားသူများ၏ နေရပ်လိပ်စာ သို့မဟုတ် အီးမေးလ်လိပ်စာကဲ့သို့ ကိုယ်ရေးအချက်အလက်များကို ၎င်းတို့၏ ရှင်းလင်းသော ခွင့်ပြုချက်မရှိဘဲ ထုတ်ဖော်ခြင်းတို့ ပါဝင်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Can a Bitpart bot be managed by multiple Admins?"
+msgstr "Bitpart ဘော့တစ်ခုကို စီမံသူများစွာက စီမံခန့်ခွဲနိုင်ပါသလား။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Can a Bitpart bot be managed by multiple members of my team?"
+msgstr "Bitpart ဘော့တစ်ခုကို ကျွန်ုပ်အဖွဲ့ဝင်များစွာက စီမံခန့်ခွဲနိုင်ပါသလား။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "can be found on Github"
+msgstr "Github တွင် ရှာတွေ့နိုင်ပါသည်"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Can Bitpart be used by malicious actors?"
+msgstr "Bitpart ကို မကောင်းသောရည်ရွယ်ချက်ရှိသူများက အသုံးပြုနိုင်ပါသလား။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Can Bitpart see my messages?"
+msgstr "Bitpart က ကျွန်ုပ်၏မက်ဆေ့ချ်များကို မြင်နိုင်ပါသလား။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Can I build a new bot on a Signal account I had previously used for a bot?"
+msgstr "ယခင်က ဘော့တစ်ခုအတွက် အသုံးပြုခဲ့ဖူးသော Signal အကောင့်ပေါ်တွင် ဘော့အသစ် တည်ဆောက်နိုင်ပါသလား။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Can I make a Bitpart bot for other messaging platforms besides Signal?"
+msgstr "Signal မှလွဲ၍ အခြားမက်ဆေ့ချ်ပလက်ဖောင်းများအတွက် Bitpart ဘော့ ပြုလုပ်နိုင်ပါသလား။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Can I reset my password?"
+msgstr "ကျွန်ုပ်၏စကားဝှက်ကို ပြန်လည်သတ်မှတ်နိုင်ပါသလား။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Can I turn my bot off & on?"
+msgstr "ကျွန်ုပ်၏ဘော့ကို ပိတ်ခြင်းနှင့် ဖွင့်ခြင်း ပြုလုပ်နိုင်ပါသလား။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Can I use my own device to run a Bitpart bot that has been set up on a different device?"
+msgstr "အခြားစက်တစ်ခုတွင် သတ်မှတ်ထားသော Bitpart ဘော့ကို လည်ပတ်ရန် ကျွန်ုပ်၏ကိုယ်ပိုင်စက်ကို အသုံးပြုနိုင်ပါသလား။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Can I use my own device to run a Bitpart bot?"
+msgstr "Bitpart ဘော့ကို လည်ပတ်ရန် ကျွန်ုပ်၏ကိုယ်ပိုင်စက်ကို အသုံးပြုနိုင်ပါသလား။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Can we collaborate on building Bitpart?"
+msgstr "Bitpart တည်ဆောက်ရာတွင် ပူးပေါင်းဆောင်ရွက်နိုင်ပါသလား။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Changes to This Policy"
+msgstr "ဤမူဝါဒ ပြောင်းလဲမှုများ"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Check the number of linked devices to the Signal account you want to use for the bot, to ensure you haven't reached the maximum."
+msgstr "ဘော့အတွက် အသုံးပြုလိုသော Signal အကောင့်နှင့် ချိတ်ဆက်ထားသော စက်အရေအတွက်ကို စစ်ဆေးပြီး အများဆုံးအရေအတွက်သို့ မရောက်သေးကြောင်း သေချာပါစေ။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Collaboration"
+msgstr "ပူးပေါင်းဆောင်ရွက်မှု"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Connect Bitpart to the Signal account that will be associated with a bot"
+msgstr "ဘော့တစ်ခုနှင့် ဆက်စပ်မည့် Signal အကောင့်နှင့် Bitpart ကို ချိတ်ဆက်ပါ"
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "contact [at] bitp.art"
+msgstr "contact [at] bitp.art"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Contact us at <0>contact@bitp.art</0> if you have any questions. We welcome your feedback."
+msgstr "မေးခွန်းများရှိပါက <0>contact@bitp.art</0> တွင် ကျွန်ုပ်တို့ကို ဆက်သွယ်ပါ။ သင့်အကြံပြုချက်များကို ကြိုဆိုပါသည်။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "contact@bitp.art"
+msgstr "contact@bitp.art"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Contacting us for technical support"
+msgstr "နည်းပညာအကူအညီအတွက် ကျွန်ုပ်တို့ကို ဆက်သွယ်ခြင်း"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Contract - This is necessary for us to connect the bot you are creating to a Signal account, in order for your bot to function."
+msgstr "စာချုပ် - သင့်ဘော့ အလုပ်လုပ်စေရန် သင်ဖန်တီးနေသော ဘော့ကို Signal အကောင့်တစ်ခုနှင့် ချိတ်ဆက်ရန် ၎င်းသည် လိုအပ်ပါသည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Contract - This is necessary for us to identify you correctly so that you can return to the bots that you have created."
+msgstr "စာချုပ် - သင်ဖန်တီးထားသော ဘော့များသို့ ပြန်လာနိုင်ရန် သင့်ကို မှန်ကန်စွာ ခွဲခြားသိရှိရန် ၎င်းသည် လိုအပ်ပါသည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Contract - We store a small amount of information through cookies. This is necessary for us to deliver login and logout functionality, to ensure a Bot Creator is able to access the correct data."
+msgstr "စာချုပ် - cookie များမှတစ်ဆင့် အချက်အလက် အနည်းငယ်ကို သိမ်းဆည်းပါသည်။ ဘော့ဖန်တီးသူ တစ်ဦး မှန်ကန်သောဒေတာကို ဝင်ရောက်ကြည့်ရှုနိုင်စေရန် ဝင်ရောက်ခြင်းနှင့် ထွက်ခြင်း လုပ်ဆောင်ချက်ကို ပေးဆောင်ရန် ၎င်းသည် လိုအပ်ပါသည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Contract - We store a small amount of metadata in our database, such as timestamps, in order for Bitpart to function correctly."
+msgstr "စာချုပ် - Bitpart မှန်ကန်စွာ အလုပ်လုပ်စေရန် အချိန်မှတ်တမ်းများကဲ့သို့ မက်တာဒေတာ အနည်းငယ်ကို ကျွန်ုပ်တို့၏ ဒေတာဘေ့စ်တွင် သိမ်းဆည်းပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Currently Bitpart is only in English. Adding more languages is a priority."
+msgstr "လက်ရှိတွင် Bitpart ကို အင်္ဂလိပ်ဘာသာဖြင့်သာ ရရှိနိုင်ပါသည်။ ဘာသာစကားများ ထပ်မံထည့်သွင်းရန် ဦးစားပေးလုပ်ဆောင်နေပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Currently you cannot turn your bot off and on. This feature has been requested in testing and is on our list to develop for future releases of Bitpart."
+msgstr "လက်ရှိတွင် သင့်ဘော့ကို ပိတ်ခြင်းနှင့် ဖွင့်ခြင်း ပြုလုပ်၍ မရပါ။ ဤလုပ်ဆောင်ချက်ကို စမ်းသပ်မှုအတွင်း တောင်းဆိုခဲ့ကြပြီး Bitpart ၏ နောက်ထွက်ရှိမည့် ဗားရှင်းများအတွက် ဖော်ဆောင်ရန် စာရင်းတွင် ပါဝင်ပါသည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Data (key elements)"
+msgstr "ဒေတာ (အဓိက အချက်များ)"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Data for Bitpart is hosted on a secure server in a European country and is therefore in a jurisdiction under the General Data Protection Regulation (GDPR). For more information on what data is stored and where, please see our"
+msgstr "Bitpart ၏ ဒေတာကို ဥရောပနိုင်ငံတစ်ခုရှိ လုံခြုံသော ဆာဗာတစ်ခုတွင် လက်ခံထားသောကြောင့် အထွေထွေ ဒေတာကာကွယ်ရေး စည်းမျဉ်း (GDPR) အောက်ရှိ တရားစီရင်ပိုင်ခွင့်နယ်မြေတွင် ရှိပါသည်။ မည်သည့်ဒေတာကို မည်သည့်နေရာတွင် သိမ်းဆည်းသည်ဆိုသည့် နောက်ထပ်အချက်အလက်များအတွက် ကျွန်ုပ်တို့၏"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Data Processing"
+msgstr "ဒေတာ စီမံဆောင်ရွက်ခြင်း"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Data Security"
+msgstr "ဒေတာ လုံခြုံရေး"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Data that is stored on the server is encrypted at rest in the database using AES256 encryption from the SQLCipher Project."
+msgstr "ဆာဗာတွင် သိမ်းဆည်းထားသော ဒေတာကို SQLCipher Project ၏ AES256 ကုဒ်ဝှက်ခြင်းဖြင့် ဒေတာဘေ့စ်အတွင်း ကုဒ်ဝှက်ထားပါသည်။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Definitions"
+msgstr "အဓိပ္ပာယ်ဖွင့်ဆိုချက်များ"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Delete Your Data"
+msgstr "သင့်ဒေတာကို ဖျက်ခြင်း"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Deleting / Closing a bot"
+msgstr "ဘော့တစ်ခုကို ဖျက်ခြင်း / ပိတ်ခြင်း"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Deleting the conversation history deletes the passcode and Bitpart's recognition of this Signal account as an Admin."
+msgstr "စကားဝိုင်းမှတ်တမ်းကို ဖျက်ခြင်းဖြင့် လျှို့ဝှက်ကုဒ်နှင့် ဤ Signal အကောင့်ကို စီမံသူ အဖြစ် Bitpart က အသိအမှတ်ပြုထားမှုကို ဖျက်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "designing the bots in such a way that they cannot initiate conversations."
+msgstr "ဘော့များက စကားဝိုင်းများကို စတင်၍မရစေရန် ဒီဇိုင်းထုတ်ခြင်း။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Direction of messages"
+msgstr "မက်ဆေ့ချ်များ၏ ဦးတည်ရာ"
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "Distribute eSIMs to members of your community"
+msgstr "သင့်အသိုင်းအဝိုင်းဝင်များထံ eSIM များ ဖြန့်ဝေပါ"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Distribute eSIMs to Signal accounts"
+msgstr "Signal အကောင့်များထံ eSIM များ ဖြန့်ဝေပါ"
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "Distribute VPN codes to members of your community"
+msgstr "သင့်အသိုင်းအဝိုင်းဝင်များထံ VPN ကုဒ်များ ဖြန့်ဝေပါ"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Distribute VPN codes to Signal accounts"
+msgstr "Signal အကောင့်များထံ VPN ကုဒ်များ ဖြန့်ဝေပါ"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Do I need a Signal account to create and manage a Bitpart bot?"
+msgstr "Bitpart ဘော့တစ်ခု ဖန်တီးရန်နှင့် စီမံခန့်ခွဲရန် Signal အကောင့် လိုအပ်ပါသလား။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Do I need to download software or an app to use Bitpart?"
+msgstr "Bitpart ကို အသုံးပြုရန် ဆော့ဖ်ဝဲ သို့မဟုတ် အက်ပ်တစ်ခု ဒေါင်းလုဒ်လုပ်ရန် လိုအပ်ပါသလား။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Do I need to upload a list of contacts to create my broadcast channel?"
+msgstr "ကျွန်ုပ်၏ ထုတ်လွှင့်ချန်နယ်ကို ဖန်တီးရန် အဆက်အသွယ်စာရင်းကို အပ်လုဒ်လုပ်ရန် လိုအပ်ပါသလား။"
+
+#: app/_components/header.js
+#: app/_components/header.js
+#, fuzzy
+msgid "Donate"
+msgstr "လှူဒါန်းရန်"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Each bot is set up by creating an account on"
+msgstr "ဘော့တစ်ခုစီကို အကောင့်ဖွင့်ခြင်းဖြင့် သတ်မှတ်ပါသည်-"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Each chatbot flow includes information about how a Bot User can delete their data from Bitpart (often by using a keyword like \"Delete my data\"). Once a Bot User has completed the data deletion flow in the chatbot, their data will be automatically deleted from our services and servers. You may also contact us via <0>contact@bitp.art</0> at any time to delete your data."
+msgstr "ချက်ဘော့ flow တစ်ခုစီတွင် ဘော့အသုံးပြုသူ တစ်ဦးက Bitpart မှ ၎င်း၏ဒေတာကို မည်သို့ဖျက်နိုင်သည်ဆိုသည့် အချက်အလက် ပါဝင်ပါသည် (များသောအားဖြင့် \"ဖျက်\" ကဲ့သို့ သော့ချက်စကားလုံးကို အသုံးပြုခြင်းဖြင့်)။ ဘော့အသုံးပြုသူ တစ်ဦးက ချက်ဘော့တွင် ဒေတာဖျက်ခြင်း flow ကို ပြီးဆုံးသည်နှင့် ၎င်း၏ဒေတာကို ကျွန်ုပ်တို့၏ ဝန်ဆောင်မှုများနှင့် ဆာဗာများမှ အလိုအလျောက် ဖျက်ပါမည်။ သင့်ဒေတာကို ဖျက်ရန် <0>contact@bitp.art</0> မှတစ်ဆင့် ကျွန်ုပ်တို့ကို အချိန်မရွေး ဆက်သွယ်နိုင်ပါသည်။"
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "Email us if you have questions:"
+msgstr "မေးခွန်းများရှိပါက ကျွန်ုပ်တို့ထံ အီးမေးလ်ပို့ပါ-"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Email, message, any personal data you choose to share like name, etc."
+msgstr "အီးမေးလ်၊ မက်ဆေ့ချ်၊ အမည်ကဲ့သို့ သင်မျှဝေရန် ရွေးချယ်သော ကိုယ်ရေးအချက်အလက်မှန်သမျှ စသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "ensuring recipients of bot messages consent to interact with a bot, and can withdraw that consent at any time by deleting the conversation (i.e. sending \"Delete\"), or by blocking the Signal account that the bot uses."
+msgstr "ဘော့မက်ဆေ့ချ်များ လက်ခံသူများသည် ဘော့တစ်ခုနှင့် ဆက်သွယ်ရန် သဘောတူကြောင်းနှင့် စကားဝိုင်းကို ဖျက်ခြင်း (ဆိုလိုသည်မှာ \"ဖျက်\" ဟု ပို့ခြင်း) သို့မဟုတ် ဘော့အသုံးပြုသော Signal အကောင့်ကို ပိတ်ဆို့ခြင်းဖြင့် ထိုသဘောတူညီချက်ကို အချိန်မရွေး ရုပ်သိမ်းနိုင်ကြောင်း သေချာစေခြင်း။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "eSIM distribution"
+msgstr "eSIM ဖြန့်ဝေရေး"
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "eSim distribution "
+msgstr "eSIM ဖြန့်ဝေရေး "
+
+#: app/_components/header.js
+#, fuzzy
+msgid "FAQ"
+msgstr "FAQ"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Find the passcode by navigating to"
+msgstr "လျှို့ဝှက်ကုဒ်ကို ရှာရန် ဤနေရာသို့ သွားပါ-"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "First, navigate to"
+msgstr "ပထမဦးစွာ ဤနေရာသို့ သွားပါ-"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Follow"
+msgstr "လိုက်နာပါ"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Follow instructions to Delete the conversation with the bot."
+msgstr "ဘော့နှင့် စကားဝိုင်းကို ဖျက်ရန် လမ်းညွှန်ချက်များကို လိုက်နာပါ။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Follow Signal's instructions"
+msgstr "Signal ၏ လမ်းညွှန်ချက်များကို လိုက်နာပါ"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "for a broadcast bot, any messages that the Signal account (connected by passcode) sends to the bot will be forwarded on to everyone who has signed up to the broadcast bot."
+msgstr "ထုတ်လွှင့်ဘော့အတွက် (လျှို့ဝှက်ကုဒ်ဖြင့် ချိတ်ဆက်ထားသော) Signal အကောင့်က ဘော့ထံ ပို့သော မက်ဆေ့ချ်မှန်သမျှကို ထုတ်လွှင့်ဘော့တွင် စာရင်းသွင်းထားသူအားလုံးထံ ထပ်ဆင့်ပို့ပါမည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "for a helpdesk, VPN, or eSIM bot, any requests to connect to human support or for help beyond the frequently asked questions will be forwarded to the Signal account."
+msgstr "အကူအညီဌာန၊ VPN သို့မဟုတ် eSIM ဘော့အတွက် လူ၏အကူအညီနှင့် ချိတ်ဆက်ရန် သို့မဟုတ် မေးလေ့ရှိသော မေးခွန်းများထက် ကျော်လွန်သော အကူအညီအတွက် တောင်းဆိုမှုမှန်သမျှကို Signal အကောင့်သို့ ထပ်ဆင့်ပို့ပါမည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "For a message to be broadcast out, Bot Creators (and anyone they wish to designate as an Admin) must send a \"passcode\" to their bot's Signal account just once. The bot will then recognize those 'Admin' Signal accounts as broadcasters, and forward their message to everyone who has signed up to the broadcast channel. This means that messages are sent without revealing the Signal account of the Admins or Bot Creator sending the broadcasts. It also means that the device and Signal account used to run the Bitpart bot can be left in a safe place (during a protest, for instance), while Admins use their own devices to broadcast messages."
+msgstr "မက်ဆေ့ချ်တစ်ခုကို ထုတ်လွှင့်ရန် ဘော့ဖန်တီးသူများ (နှင့် ၎င်းတို့ စီမံသူ အဖြစ် သတ်မှတ်လိုသူမည်သူမဆို) သည် ၎င်းတို့ဘော့၏ Signal အကောင့်ထံ \"လျှို့ဝှက်ကုဒ်\" ကို တစ်ကြိမ်သာ ပို့ရပါမည်။ ထို့နောက် ဘော့က ထို 'စီမံသူ' Signal အကောင့်များကို ထုတ်လွှင့်သူများအဖြစ် အသိအမှတ်ပြုပြီး ၎င်းတို့၏ မက်ဆေ့ချ်ကို ထုတ်လွှင့်ချန်နယ်တွင် စာရင်းသွင်းထားသူအားလုံးထံ ထပ်ဆင့်ပို့ပါမည်။ ဆိုလိုသည်မှာ ထုတ်လွှင့်မက်ဆေ့ချ်များ ပို့သော စီမံသူများ သို့မဟုတ် ဘော့ဖန်တီးသူ၏ Signal အကောင့်ကို မဖော်ပြဘဲ မက်ဆေ့ချ်များကို ပို့ပါသည်။ ထို့အပြင် စီမံသူများက ၎င်းတို့၏ ကိုယ်ပိုင်စက်များဖြင့် မက်ဆေ့ချ်များ ထုတ်လွှင့်နေစဉ် Bitpart ဘော့ကို လည်ပတ်ရန် အသုံးပြုသော စက်နှင့် Signal အကောင့်ကို လုံခြုံသောနေရာတွင် ထားခဲ့နိုင်ပါသည် (ဥပမာ ဆန္ဒပြပွဲအတွင်း)။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "for a tipline bot, any tips that are received will be forwarded to the Signal account (connected by passcode)."
+msgstr "သတင်းပေးလိုင်းဘော့အတွက် လက်ခံရရှိသော သတင်းမှန်သမျှကို (လျှို့ဝှက်ကုဒ်ဖြင့် ချိတ်ဆက်ထားသော) Signal အကောင့်သို့ ထပ်ဆင့်ပို့ပါမည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "For all bot types, Bot Users have to message the bot first. A bot cannot initiate a conversation."
+msgstr "ဘော့အမျိုးအစားအားလုံးအတွက် ဘော့အသုံးပြုသူများက ဘော့ထံ ဦးစွာ မက်ဆေ့ချ်ပို့ရပါမည်။ ဘော့တစ်ခုသည် စကားဝိုင်းကို စတင်၍မရပါ။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "For these bots, a Bot Creator can set up message forwarding to receive alerts when someone using the bot needs additional support. Sending a passcode via Signal to the bot allows for Bitpartit to recognize those Signal aAccounts as Admins. Bitpart will then immediately forward any requests for human support to Admins. This 'flags' support requests which might otherwise get lost in the conversations, especially if there are many people engaging with your bot or if the bot's Signal account is not closely monitored."
+msgstr "ဤဘော့များအတွက် ဘော့ကို အသုံးပြုသူတစ်ဦး နောက်ထပ်အကူအညီ လိုအပ်သည့်အခါ သတိပေးချက်များ လက်ခံရရှိရန် ဘော့ဖန်တီးသူ တစ်ဦးက မက်ဆေ့ချ် ထပ်ဆင့်ပို့ခြင်းကို သတ်မှတ်နိုင်ပါသည်။ Signal မှတစ်ဆင့် ဘော့ထံ လျှို့ဝှက်ကုဒ် ပို့ခြင်းဖြင့် Bitpart က ထို Signal အကောင့်များကို စီမံသူများအဖြစ် အသိအမှတ်ပြုနိုင်ပါသည်။ ထို့နောက် Bitpart က လူ၏အကူအညီ တောင်းဆိုမှုမှန်သမျှကို စီမံသူများထံ ချက်ချင်း ထပ်ဆင့်ပို့ပါမည်။ ၎င်းသည် အထူးသဖြင့် သင့်ဘော့နှင့် လူများစွာ ဆက်သွယ်နေပါက သို့မဟုတ် ဘော့၏ Signal အကောင့်ကို အနီးကပ် စောင့်ကြည့်မထားပါက စကားဝိုင်းများထဲတွင် ပျောက်ဆုံးသွားနိုင်သော အကူအညီတောင်းဆိုမှုများကို 'အမှတ်အသားပြု' ပေးပါသည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Formats"
+msgstr "ပုံစံများ"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Frequently Asked Questions"
+msgstr "မေးလေ့ရှိသော မေးခွန်းများ"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "From a Signal account that previously sent a passcode to the bot, send a message to the bot saying \"Help\"."
+msgstr "ယခင်က ဘော့ထံ လျှို့ဝှက်ကုဒ် ပို့ခဲ့ဖူးသော Signal အကောင့်မှ \"အကူအညီ\" ဟု ရေးထားသော မက်ဆေ့ချ်ကို ဘော့ထံ ပို့ပါ။"
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "Get started"
+msgstr "စတင်ရန်"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Helpdesk"
+msgstr "အကူအညီဌာန"
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "Helpdesk "
+msgstr "အကူအညီဌာန "
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Helpdesk name; Referral/ emergency contact; About; Response time; Data retention policy; Data rights policy; Frequently asked questions and responses"
+msgstr "အကူအညီဌာန အမည်၊ လွှဲပြောင်းရန်/အရေးပေါ် ဆက်သွယ်ရန်၊ အကြောင်း၊ တုံ့ပြန်ချိန်၊ ဒေတာသိမ်းဆည်းထားမှု မူဝါဒ၊ ဒေတာအခွင့်အရေး မူဝါဒ၊ မေးလေ့ရှိသော မေးခွန်းများနှင့် အဖြေများ"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Helpdesk, VPN, eSIM:"
+msgstr "အကူအညီဌာန၊ VPN၊ eSIM:"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How can I change the bot name?"
+msgstr "ဘော့အမည်ကို မည်သို့ ပြောင်းနိုင်သနည်း။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How can I change the passcode?"
+msgstr "လျှို့ဝှက်ကုဒ်ကို မည်သို့ ပြောင်းနိုင်သနည်း။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How can I delete conversations?"
+msgstr "စကားဝိုင်းများကို မည်သို့ ဖျက်နိုင်သနည်း။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How can I delete my bot?"
+msgstr "ကျွန်ုပ်၏ဘော့ကို မည်သို့ ဖျက်နိုင်သနည်း။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How can I edit the text in my bot?"
+msgstr "ကျွန်ုပ်၏ဘော့ရှိ စာသားကို မည်သို့ ပြင်ဆင်နိုင်သနည်း။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How can I remove someone who has signed up to receive messages from my broadcast channel?"
+msgstr "ကျွန်ုပ်၏ ထုတ်လွှင့်ချန်နယ်မှ မက်ဆေ့ချ်များ လက်ခံရန် စာရင်းသွင်းထားသူတစ်ဦးကို မည်သို့ ဖယ်ရှားနိုင်သနည်း။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How can I see who is using my bot? How can I see who subscribed to my broadcast channel?"
+msgstr "ကျွန်ုပ်၏ဘော့ကို မည်သူ အသုံးပြုနေသည်ကို မည်သို့ ကြည့်နိုင်သနည်း။ ကျွန်ုပ်၏ ထုတ်လွှင့်ချန်နယ်ကို မည်သူ စာရင်းသွင်းထားသည်ကို မည်သို့ ကြည့်နိုင်သနည်း။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How can I set up forwarding? How do I use the passcode?"
+msgstr "ထပ်ဆင့်ပို့ခြင်းကို မည်သို့ သတ်မှတ်နိုင်သနည်း။ လျှို့ဝှက်ကုဒ်ကို မည်သို့ အသုံးပြုရမည်နည်း။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How can I tell who has the passcode?"
+msgstr "လျှို့ဝှက်ကုဒ်ကို မည်သူ့ထံ ရှိသည်ကို မည်သို့ သိနိုင်သနည်း။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How do I know I can trust Bitpart?"
+msgstr "Bitpart ကို ယုံကြည်နိုင်ကြောင်း မည်သို့ သိနိုင်သနည်း။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How do I set up a new Signal account?"
+msgstr "Signal အကောင့်အသစ်ကို မည်သို့ သတ်မှတ်ရမည်နည်း။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How does Bitpart connect to Signal?"
+msgstr "Bitpart သည် Signal နှင့် မည်သို့ ချိတ်ဆက်သနည်း။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How does Bitpart work?"
+msgstr "Bitpart သည် မည်သို့ အလုပ်လုပ်သနည်း။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How it works"
+msgstr "အလုပ်လုပ်ပုံ"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "How Long We Keep Your Data"
+msgstr "သင့်ဒေတာကို ကျွန်ုပ်တို့ မည်မျှကြာ သိမ်းဆည်းထားသနည်း"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How many accounts can use the passcode?"
+msgstr "လျှို့ဝှက်ကုဒ်ကို အကောင့်မည်မျှ အသုံးပြုနိုင်သနည်း။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "How to remove forwarding / passcode:"
+msgstr "ထပ်ဆင့်ပို့ခြင်း / လျှို့ဝှက်ကုဒ်ကို ဖယ်ရှားနည်း-"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "How We Secure Your Data"
+msgstr "သင့်ဒေတာကို ကျွန်ုပ်တို့ မည်သို့ လုံခြုံအောင် ထားသနည်း"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Human in the loop?"
+msgstr "လူ၏ပါဝင်မှု ရှိပါသလား။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "I have another issue or question, how can I contact you?"
+msgstr "အခြားကိစ္စ သို့မဟုတ် မေးခွန်း ရှိပါသည်၊ သင့်ကို မည်သို့ ဆက်သွယ်နိုင်သနည်း။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "I’ve reviewed Bitpart’s code and have an idea / a report / a question. How can I contact you?"
+msgstr "Bitpart ၏ ကုဒ်ကို သုံးသပ်ပြီး အကြံ / အစီရင်ခံစာ / မေးခွန်း ရှိပါသည်။ သင့်ကို မည်သို့ ဆက်သွယ်နိုင်သနည်း။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "If for any reason we were to \"sunset\" Bitpart, we would let you know with as much advance notice as possible, and seek to share alternative options."
+msgstr "မည်သည့်အကြောင်းကြောင့်မဆို Bitpart ကို \"ရပ်ဆိုင်း\" ရမည်ဆိုပါက တတ်နိုင်သမျှ ကြိုတင်၍ အသိပေးမည်ဖြစ်ပြီး အခြားရွေးချယ်စရာများကို မျှဝေရန် ကြိုးစားပါမည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "If there was a data breach, we would inform you within 48 hours of discovery."
+msgstr "ဒေတာပေါက်ကြားမှု ဖြစ်ပေါ်ခဲ့ပါက တွေ့ရှိပြီး 48 နာရီအတွင်း သင့်ထံ အသိပေးပါမည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "If there's a language in which you would like to build your bot, please email us, as we will prioritize languages based on need. ("
+msgstr "သင့်ဘော့ကို တည်ဆောက်လိုသော ဘာသာစကားတစ်ခု ရှိပါက ကျွန်ုပ်တို့ထံ အီးမေးလ်ပို့ပါ၊ လိုအပ်ချက်အပေါ် အခြေခံ၍ ဘာသာစကားများကို ဦးစားပေးပါမည်။ ("
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "If you are concerned about any suspicious activity, please contact Bitpart’s support team at"
+msgstr "သံသယဖြစ်ဖွယ် လုပ်ဆောင်မှုတစ်ခုခုအတွက် စိုးရိမ်ပါက Bitpart ၏ အကူအညီအဖွဲ့ကို ဆက်သွယ်ပါ-"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "If you are not sure which bot type to use, we recommend thinking about if you mostly want to be sharing information out (broadcast channel), receiving information (tipline), or answering questions (helpdesk)."
+msgstr "မည်သည့်ဘော့အမျိုးအစားကို အသုံးပြုရမည် မသေချာပါက အချက်အလက်များကို အဓိကအားဖြင့် ဖြန့်ဝေလိုသလား (ထုတ်လွှင့်ချန်နယ်)၊ အချက်အလက်များ လက်ခံလိုသလား (သတင်းပေးလိုင်း) သို့မဟုတ် မေးခွန်းများကို ဖြေလိုသလား (အကူအညီဌာန) ဆိုသည်ကို စဉ်းစားရန် အကြံပြုပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "If you have any concerns of suspicious activity, please notify us:"
+msgstr "သံသယဖြစ်ဖွယ် လုပ်ဆောင်မှုနှင့် ပတ်သက်၍ စိုးရိမ်မှုရှိပါက ကျွန်ုပ်တို့ထံ အသိပေးပါ-"
+
+#: app/[locale]/about/page.js
+#, fuzzy
+msgid "If you have any feedback, or want to know more, please contact us: <0>contact@bitp.art</0>"
+msgstr "အကြံပြုချက်ရှိပါက သို့မဟုတ် ပိုမိုသိရှိလိုပါက ကျွန်ုပ်တို့ကို ဆက်သွယ်ပါ- <0>contact@bitp.art</0>"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "if you need help."
+msgstr "အကူအညီ လိုအပ်ပါက။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "If you violate acceptable behaviour we can remove your account."
+msgstr "လက်ခံနိုင်သော အပြုအမူကို ချိုးဖောက်ပါက သင့်အကောင့်ကို ဖယ်ရှားနိုင်ပါသည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "If you would like to access the rights listed above, or any other legal rights you have over your data under current legislation, please get in touch with us at <0>contact@bitp.art</0>."
+msgstr "အထက်ဖော်ပြပါ အခွင့်အရေးများ သို့မဟုတ် လက်ရှိဥပဒေအရ သင့်ဒေတာအပေါ် သင့်တွင်ရှိသော အခြားဥပဒေဆိုင်ရာ အခွင့်အရေးများကို အသုံးပြုလိုပါက <0>contact@bitp.art</0> တွင် ကျွန်ုပ်တို့ကို ဆက်သွယ်ပါ။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "If your account doesn't have an email address, we can't reset your password. Please email us at"
+msgstr "သင့်အကောင့်တွင် အီးမေးလ်လိပ်စာ မရှိပါက သင့်စကားဝှက်ကို ပြန်လည်သတ်မှတ်၍ မရပါ။ ကျွန်ုပ်တို့ထံ အီးမေးလ်ပို့ပါ-"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Important notice on end-to-end encryption and message data"
+msgstr "end-to-end encryption နှင့် မက်ဆေ့ချ်ဒေတာဆိုင်ရာ အရေးကြီးသတိပေးချက်"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "In building Bitpart, we have taken safety measures"
+msgstr "Bitpart ကို တည်ဆောက်ရာတွင် လုံခြုံရေးအစီအမံများ ဆောင်ရွက်ခဲ့ပါသည်"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "In order for Bitpart to work, the bot connects to your Signal account as a linked device. The Bitpart server acts as an “end” in Signal’s end-to-end encryption. In the moment that the encrypted message is received by the server, the content of the message is briefly stored to allow for the transmission of information. Once the information has been transmitted, the messages are deleted almost instantly, and are not ever saved in the database. Bitpart’s developers cannot access or read any of your messages, but you should be aware that they briefly pass through Bitpart's servers in order for automation or broadcasting functionality."
+msgstr "Bitpart အလုပ်လုပ်စေရန် ဘော့သည် သင့် Signal အကောင့်နှင့် ချိတ်ဆက်ထားသောစက် (linked device) အဖြစ် ချိတ်ဆက်ပါသည်။ Bitpart ဆာဗာသည် Signal ၏ end-to-end encryption တွင် “end” တစ်ခုအဖြစ် လုပ်ဆောင်ပါသည်။ ကုဒ်ဝှက်ထားသော မက်ဆေ့ချ်ကို ဆာဗာက လက်ခံရရှိသည့် ခဏတွင် အချက်အလက်ပေးပို့နိုင်ရန် မက်ဆေ့ချ်အကြောင်းအရာကို ခဏတာ သိမ်းဆည်းပါသည်။ အချက်အလက်ကို ပေးပို့ပြီးသည်နှင့် မက်ဆေ့ချ်များကို ချက်ချင်းနီးပါး ဖျက်ပြီး ဒေတာဘေ့စ်တွင် ဘယ်တော့မှ မသိမ်းဆည်းပါ။ Bitpart ၏ ဖော်ဆောင်သူများသည် သင့်မက်ဆေ့ချ်များကို ဝင်ရောက်ကြည့်ရှုခြင်း သို့မဟုတ် ဖတ်ရှုခြင်း မပြုနိုင်သော်လည်း အလိုအလျောက်လုပ်ဆောင်ချက် သို့မဟုတ် ထုတ်လွှင့်ခြင်းလုပ်ဆောင်ချက်အတွက် ၎င်းတို့သည် Bitpart ၏ ဆာဗာများကို ခဏတာ ဖြတ်သန်းသွားကြောင်း သင်သိထားသင့်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "In the moment that the encrypted message is received by the server, the content is briefly stored to allow for the transmission of information. The messages are deleted almost instantly and are not ever saved in the database. We (Throneless Tech, the team that runs Bitpart) cannot access or read any of your messages, but you should be aware that they do briefly pass through Bitpart's servers in order for automation or broadcasting functionality."
+msgstr "ကုဒ်ဝှက်ထားသော မက်ဆေ့ချ်ကို ဆာဗာက လက်ခံရရှိသည့် ခဏတွင် အချက်အလက်ပေးပို့နိုင်ရန် အကြောင်းအရာကို ခဏတာ သိမ်းဆည်းပါသည်။ မက်ဆေ့ချ်များကို ချက်ချင်းနီးပါး ဖျက်ပြီး ဒေတာဘေ့စ်တွင် ဘယ်တော့မှ မသိမ်းဆည်းပါ။ ကျွန်ုပ်တို့ (Bitpart ကို လည်ပတ်သော အဖွဲ့ Throneless Tech) သည် သင့်မက်ဆေ့ချ်များကို ဝင်ရောက်ကြည့်ရှုခြင်း သို့မဟုတ် ဖတ်ရှုခြင်း မပြုနိုင်သော်လည်း အလိုအလျောက်လုပ်ဆောင်ချက် သို့မဟုတ် ထုတ်လွှင့်ခြင်းလုပ်ဆောင်ချက်အတွက် ၎င်းတို့သည် Bitpart ၏ ဆာဗာများကို ခဏတာ ဖြတ်သန်းသွားကြောင်း သင်သိထားသင့်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Information a Bot Creator needs to provide to make a bot"
+msgstr "ဘော့တစ်ခု ပြုလုပ်ရန် ဘော့ဖန်တီးသူ တစ်ဦး ပေးရမည့် အချက်အလက်"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "intentionally researching the needs of our community and designing bots with formats that directly respond to the needs of our community."
+msgstr "ကျွန်ုပ်တို့အသိုင်းအဝိုင်း၏ လိုအပ်ချက်များကို ရည်ရွယ်ချက်ရှိရှိ သုတေသနပြုပြီး ကျွန်ုပ်တို့အသိုင်းအဝိုင်း၏ လိုအပ်ချက်များကို တိုက်ရိုက်တုံ့ပြန်သော ပုံစံများဖြင့် ဘော့များကို ဒီဇိုင်းထုတ်ခြင်း။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Is Bitpart encrypted?"
+msgstr "Bitpart ကို ကုဒ်ဝှက်ထားပါသလား။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Is Bitpart open source?"
+msgstr "Bitpart သည် open source ဖြစ်ပါသလား။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Is Bitpart safe to use?"
+msgstr "Bitpart ကို အသုံးပြုရန် လုံခြုံပါသလား။"
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "It enables you to send secure, automated messages to a particular community over Signal by creating your own bot. The bot can be used for five different purposes, depending on your needs, all while protecting the privacy of both the senders and recipients of messages."
+msgstr "၎င်းသည် သင့်ကိုယ်ပိုင်ဘော့ကို ဖန်တီးခြင်းဖြင့် Signal ပေါ်တွင် သီးခြားအသိုင်းအဝိုင်းတစ်ခုထံ လုံခြုံသော အလိုအလျောက်မက်ဆေ့ချ်များ ပို့နိုင်စေပါသည်။ မက်ဆေ့ချ်ပို့သူနှင့် လက်ခံသူ နှစ်ဦးစလုံး၏ ကိုယ်ရေးအချက်အလက်ကို ကာကွယ်ရင်း သင့်လိုအပ်ချက်ပေါ် မူတည်၍ ဘော့ကို ရည်ရွယ်ချက် ငါးမျိုးအတွက် အသုံးပြုနိုင်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "it is how you can delete conversations and block users."
+msgstr "၎င်းသည် စကားဝိုင်းများကို ဖျက်ပြီး အသုံးပြုသူများကို ပိတ်ဆို့နိုင်သည့် နည်းလမ်း ဖြစ်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "it is the only complete way to see who is engaging with your bot (such as who has opted in to receive your broadcasts, for example)."
+msgstr "၎င်းသည် သင့်ဘော့နှင့် မည်သူ ဆက်သွယ်နေသည်ကို (ဥပမာ သင့်ထုတ်လွှင့်မက်ဆေ့ချ်များ လက်ခံရန် မည်သူ စာရင်းသွင်းထားသည်ကို) အပြည့်အစုံ ကြည့်နိုင်သည့် တစ်ခုတည်းသော နည်းလမ်း ဖြစ်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "it is the only way to manage your Signal account's settings, such as profile and disappearing messages."
+msgstr "၎င်းသည် ပရိုဖိုင်နှင့် ပျောက်သွားသော မက်ဆေ့ချ်များကဲ့သို့ သင့် Signal အကောင့်ဆက်တင်များကို စီမံနိုင်သည့် တစ်ခုတည်းသော နည်းလမ်း ဖြစ်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Just as you would if someone is spamming a Signal account, take actions within the Signal account that is connected to your bot. For instance, you may want to block the account that is spamming your bot, or block and report it."
+msgstr "Signal အကောင့်တစ်ခုကို တစ်စုံတစ်ဦးက spam ပို့နေသည့်အခါ ပြုလုပ်သကဲ့သို့ပင် သင့်ဘော့နှင့် ချိတ်ဆက်ထားသော Signal အကောင့်အတွင်း အရေးယူဆောင်ရွက်ပါ။ ဥပမာ သင့်ဘော့ထံ spam ပို့နေသော အကောင့်ကို ပိတ်ဆို့ခြင်း သို့မဟုတ် ပိတ်ဆို့ပြီး တိုင်ကြားခြင်း ပြုလုပ်နိုင်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Just like any publicly available privacy-orientated messaging tool, there is the risk that Bitpart be used by those with malicious intent. However, we have taken a number of measures to prevent this, such as:"
+msgstr "အများပြည်သူ အသုံးပြုနိုင်သော ကိုယ်ရေးအချက်အလက်လုံခြုံမှုကို ဦးစားပေးသည့် မက်ဆေ့ချ်ကိရိယာတိုင်းကဲ့သို့ပင် Bitpart ကို မကောင်းသောရည်ရွယ်ချက်ရှိသူများက အသုံးပြုနိုင်သည့် အန္တရာယ် ရှိပါသည်။ သို့သော် ၎င်းကို ကာကွယ်ရန် အစီအမံများစွာ ဆောင်ရွက်ထားပါသည်၊ ဥပမာ-"
+
+#: app/_components/languageSwitcher.jsx
+#, fuzzy
+msgid "Language"
+msgstr "ဘာသာစကား"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Legitimate interests - It is necessary for us to read and store your message so that we can respond in the way that you would expect."
+msgstr "တရားဝင်အကျိုးစီးပွား - သင်မျှော်လင့်သည့်ပုံစံဖြင့် တုံ့ပြန်နိုင်ရန် သင့်မက်ဆေ့ချ်ကို ဖတ်ရှုပြီး သိမ်းဆည်းရန် လိုအပ်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "limiting how many accounts can be created from the same network in a short period of time."
+msgstr "အချိန်တိုအတွင်း ကွန်ရက်တစ်ခုတည်းမှ ဖန်တီးနိုင်သော အကောင့်အရေအတွက်ကို ကန့်သတ်ခြင်း။"
+
+#: app/_components/header.js
+#: app/_components/header.js
+#, fuzzy
+msgid "Login"
+msgstr "ဝင်ရောက်ရန်"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "measures to prevent malicious use"
+msgstr "မကောင်းသော အသုံးပြုမှုကို ကာကွယ်ရန် အစီအမံများ"
+
+#: app/_components/header.js
+#, fuzzy
+msgid "Menu"
+msgstr "မီနူး"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Message content"
+msgstr "မက်ဆေ့ချ် အကြောင်းအရာ"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Messages (collected and processed, but not stored)."
+msgstr "မက်ဆေ့ချ်များ (စုဆောင်းစီမံသော်လည်း မသိမ်းဆည်းပါ)။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Messages from end-to-end encrypted conversations in Signal (collected and processed, then deleted and not stored further)."
+msgstr "Signal ရှိ end-to-end ကုဒ်ဝှက်ထားသော စကားဝိုင်းများမှ မက်ဆေ့ချ်များ (စုဆောင်းစီမံပြီးနောက် ဖျက်ကာ ဆက်လက် မသိမ်းဆည်းပါ)။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Metadata associated with conversations, such as when conversations are initiated and closed."
+msgstr "စကားဝိုင်းများ စတင်ချိန်နှင့် ပိတ်ချိန်ကဲ့သို့ စကားဝိုင်းများနှင့် ဆက်စပ်သော မက်တာဒေတာ။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Metadata e.g. associated with conversations, such as when conversations are initiated and closed"
+msgstr "မက်တာဒေတာ ဥပမာ စကားဝိုင်းများ စတင်ချိန်နှင့် ပိတ်ချိန်ကဲ့သို့ စကားဝိုင်းများနှင့် ဆက်စပ်သော"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Minimal data is collected on people engaging with chatbots created using Bitpart."
+msgstr "Bitpart ဖြင့် ဖန်တီးထားသော ချက်ဘော့များနှင့် ဆက်သွယ်သူများအကြောင်း အနည်းဆုံးဒေတာကိုသာ စုဆောင်းပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "monitoring for unusual activity on the Bitpart dashboard."
+msgstr "Bitpart dashboard ပေါ်ရှိ ပုံမှန်မဟုတ်သော လုပ်ဆောင်မှုများကို စောင့်ကြည့်ခြင်း။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Mostly 1-way communication (delivery of codes), although Bot Users receiving the eSIMs are able to interact"
+msgstr "အဓိကအားဖြင့် တစ်လမ်းသွား ဆက်သွယ်မှု (ကုဒ်များ ပေးပို့ခြင်း)၊ သို့သော် eSIM များ လက်ခံရရှိသော ဘော့အသုံးပြုသူများသည် ဆက်သွယ်နိုင်ပါသည်"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Mostly 1-way communication (delivery of codes), although your Bot Users receiving the codes are able to interact"
+msgstr "အဓိကအားဖြင့် တစ်လမ်းသွား ဆက်သွယ်မှု (ကုဒ်များ ပေးပို့ခြင်း)၊ သို့သော် ကုဒ်များ လက်ခံရရှိသော သင့် ဘော့အသုံးပြုသူများသည် ဆက်သွယ်နိုင်ပါသည်"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "My bot is getting spammed. What can I do?"
+msgstr "ကျွန်ုပ်၏ဘော့ထံ spam ပို့ခံနေရပါသည်။ ဘာလုပ်နိုင်ပါသလဲ။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Name; Data rights policy"
+msgstr "အမည်၊ ဒေတာအခွင့်အရေး မူဝါဒ"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Navigate to your Dashboard/My bots page. There you will see a list of the bots you have created. Click the \"Edit\" button on the bot your wish to edit. You will see the information you previously entered when creating the bot. Change the information you would like to edit, then confirm by pressing \"Edit.\""
+msgstr "သင့် Dashboard/ကျွန်ုပ်၏ဘော့များ စာမျက်နှာသို့ သွားပါ။ ထိုနေရာတွင် သင်ဖန်တီးထားသော ဘော့များစာရင်းကို မြင်ရပါမည်။ ပြင်ဆင်လိုသော ဘော့ပေါ်ရှိ \"ပြင်ဆင်ရန်\" ခလုတ်ကို နှိပ်ပါ။ ဘော့ဖန်တီးစဉ် ယခင်က ထည့်သွင်းခဲ့သော အချက်အလက်များကို မြင်ရပါမည်။ ပြင်ဆင်လိုသော အချက်အလက်ကို ပြောင်းပြီး \"ပြင်ဆင်ရန်\" ကို နှိပ်၍ အတည်ပြုပါ။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "No. A Bitpart bot operates via the messenging platform, Signal, and does not require users to download any additional software."
+msgstr "မလိုအပ်ပါ။ Bitpart ဘော့သည် မက်ဆေ့ချ်ပလက်ဖောင်း Signal မှတစ်ဆင့် လုပ်ဆောင်ပြီး အသုံးပြုသူများအား နောက်ထပ်ဆော့ဖ်ဝဲ ဒေါင်းလုဒ်လုပ်ရန် မလိုအပ်ပါ။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "No. For now, Bitpart operates only through Signal."
+msgstr "မရပါ။ လောလောဆယ် Bitpart သည် Signal မှတစ်ဆင့်သာ လုပ်ဆောင်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "No. However the Bot Creator should specify a contact (i.e. a Signal username or email) should people need support."
+msgstr "မလိုအပ်ပါ။ သို့သော် လူများ အကူအညီ လိုအပ်ပါက ဆက်သွယ်ရန် (ဆိုလိုသည်မှာ Signal အသုံးပြုသူအမည် သို့မဟုတ် အီးမေးလ်) ကို ဘော့ဖန်တီးသူ က သတ်မှတ်ပေးသင့်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Note that whichever Signal account you used to send the passcode to the bot is now identified by the Bitpart system as an Admin. This means that:"
+msgstr "ဘော့ထံ လျှို့ဝှက်ကုဒ် ပို့ရန် သင်အသုံးပြုခဲ့သော Signal အကောင့်မည်သည်ကိုမဆို Bitpart စနစ်က ယခု စီမံသူ အဖြစ် သတ်မှတ်ထားကြောင်း သတိပြုပါ။ ဆိုလိုသည်မှာ-"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Offers a way for people in your network to share information with the Bot Creator / Admin. They can also specify if they want to be contacted for follow up or not."
+msgstr "သင့်ကွန်ရက်ရှိ လူများအား ဘော့ဖန်တီးသူ / စီမံသူ နှင့် အချက်အလက်မျှဝေနိုင်သည့် နည်းလမ်းကို ပေးပါသည်။ ၎င်းတို့သည် နောက်ဆက်တွဲအတွက် ဆက်သွယ်ခံလိုခြင်း ရှိမရှိကိုလည်း သတ်မှတ်နိုင်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Offers approximately up to 4 or 5 issues and automated replies."
+msgstr "ခန့်မှန်းခြေ ကိစ္စ 4 ခု သို့မဟုတ် 5 ခုအထိနှင့် အလိုအလျောက် ပြန်စာများ ပေးပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "on how to Delete messages or chats."
+msgstr "မက်ဆေ့ချ်များ သို့မဟုတ် ချက်တင်များကို ဖျက်နည်းအကြောင်း။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "on how to edit my bot to edit the name of your bot."
+msgstr "သင့်ဘော့အမည်ကို ပြင်ဆင်ရန် ကျွန်ုပ်၏ဘော့ကို ပြင်ဆင်နည်းအကြောင်း။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Once a bot is connected to a Signal account, any messages received by that account will trigger the bot. Therefore, if you use your personal number or account, anyone messaging you will receive messages from the bot."
+msgstr "ဘော့တစ်ခုကို Signal အကောင့်တစ်ခုနှင့် ချိတ်ဆက်ပြီးသည်နှင့် ထိုအကောင့်က လက်ခံရရှိသော မက်ဆေ့ချ်မှန်သမျှက ဘော့ကို စတင်လုပ်ဆောင်စေပါမည်။ ထို့ကြောင့် သင့်ကိုယ်ပိုင်နံပါတ် သို့မဟုတ် အကောင့်ကို အသုံးပြုပါက သင့်ထံ မက်ဆေ့ချ်ပို့သူတိုင်း ဘော့ထံမှ မက်ဆေ့ချ်များ လက်ခံရရှိပါမည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Once Bitpart is connected, the bot replies to all messages received by the Signal account you’ve added. This is why we don't recommend using your personal Signal account."
+msgstr "Bitpart ကို ချိတ်ဆက်ပြီးသည်နှင့် သင်ထည့်ထားသော Signal အကောင့်က လက်ခံရရှိသော မက်ဆေ့ချ်အားလုံးကို ဘော့က ပြန်စာပို့ပါသည်။ ထို့ကြောင့် သင့်ကိုယ်ပိုင် Signal အကောင့်ကို အသုံးပြုရန် ကျွန်ုပ်တို့ အကြံမပြုပါ။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "One of the reasons why Bitpart is built on Signal is because it is a messaging platform that focuses on privacy. Many activists, human rights defenders and journalists already use Signal for this reason."
+msgstr "Bitpart ကို Signal ပေါ်တွင် တည်ဆောက်ရသည့် အကြောင်းရင်းတစ်ခုမှာ ၎င်းသည် ကိုယ်ရေးအချက်အလက်လုံခြုံမှုကို အလေးထားသော မက်ဆေ့ချ်ပလက်ဖောင်း ဖြစ်သောကြောင့် ဖြစ်ပါသည်။ တက်ကြွလှုပ်ရှားသူများ၊ လူ့အခွင့်အရေးကာကွယ်သူများနှင့် သတင်းထောက်များစွာသည် ဤအကြောင်းကြောင့် Signal ကို အသုံးပြုနေကြပြီး ဖြစ်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "open source code available on Github"
+msgstr "Github တွင် ရရှိနိုင်သော open source ကုဒ်"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Operation of the service"
+msgstr "ဝန်ဆောင်မှု လည်ပတ်ခြင်း"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Option 1 is straightforward and relatively easy to set up. Because some countries require sim SIM cards to be registered with an identity document, it depends on your context and threat model if this is suitable for you."
+msgstr "ရွေးချယ်မှု 1 သည် ရိုးရှင်းပြီး သတ်မှတ်ရန် အတော်လွယ်ကူပါသည်။ အချို့နိုင်ငံများတွင် SIM ကတ်များကို မှတ်ပုံတင်စာရွက်စာတမ်းဖြင့် စာရင်းသွင်းရန် လိုအပ်သောကြောင့် ၎င်းသည် သင့်အတွက် သင့်လျော်ခြင်း ရှိမရှိမှာ သင့်အခြေအနေနှင့် ခြိမ်းခြောက်မှုပုံစံပေါ် မူတည်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Option 1: SIM card and mobile phone."
+msgstr "ရွေးချယ်မှု 1: SIM ကတ်နှင့် မိုဘိုင်းဖုန်း။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Option 2 requires more technical know-how. If you do not have the technical capacity to set up a new Signal account using the CLI but Option 1, using a physical SIM card, would place you at great risk, please get in touch with our team at"
+msgstr "ရွေးချယ်မှု 2 သည် နည်းပညာဆိုင်ရာ အသိပညာ ပိုလိုအပ်ပါသည်။ CLI ကို အသုံးပြု၍ Signal အကောင့်အသစ် သတ်မှတ်ရန် နည်းပညာစွမ်းရည် မရှိသော်လည်း ရုပ်ပိုင်း SIM ကတ်ကို အသုံးပြုသည့် ရွေးချယ်မှု 1 က သင့်ကို ကြီးမားသော အန္တရာယ်ဖြစ်စေမည်ဆိုပါက ကျွန်ုပ်တို့အဖွဲ့ကို ဆက်သွယ်ပါ-"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Option 2: Commandline interface (CLI) and a phone number."
+msgstr "ရွေးချယ်မှု 2: Commandline interface (CLI) နှင့် ဖုန်းနံပါတ်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Optional: FAQs"
+msgstr "ရွေးချယ်နိုင်သည်- FAQ များ"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "OPTIONAL: Safety tips, FAQs"
+msgstr "ရွေးချယ်နိုင်သည်- လုံခြုံရေး အကြံပြုချက်များ၊ FAQ များ"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "People are sent VPN codes (up to a maximum number set by the Bot Creator)."
+msgstr "လူများထံ VPN ကုဒ်များ ပို့ပေးပါသည် (ဘော့ဖန်တီးသူ သတ်မှတ်ထားသော အများဆုံးအရေအတွက်အထိ)။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "People opt in to receive messages. Broadcast messages are sent from the Bot Creator or Admin's phone."
+msgstr "လူများက မက်ဆေ့ချ်များ လက်ခံရန် ကိုယ်တိုင် စာရင်းသွင်းပါသည်။ ထုတ်လွှင့်မက်ဆေ့ချ်များကို ဘော့ဖန်တီးသူ သို့မဟုတ် စီမံသူ၏ ဖုန်းမှ ပို့ပါသည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Personal data shared when contacting Bitpart for technical support through email."
+msgstr "အီးမေးလ်မှတစ်ဆင့် နည်းပညာအကူအညီအတွက် Bitpart ကို ဆက်သွယ်သည့်အခါ မျှဝေသော ကိုယ်ရေးအချက်အလက်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Personal Data That Bitpart Collects and Processes"
+msgstr "Bitpart စုဆောင်းစီမံသော ကိုယ်ရေးအချက်အလက်"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Please email us <0>contact@bitp.art</0> to report any misuse of Bitpart."
+msgstr "Bitpart ကို အလွဲသုံးစားပြုမှုမှန်သမျှကို တိုင်ကြားရန် <0>contact@bitp.art</0> သို့ အီးမေးလ်ပို့ပါ။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Please email us at"
+msgstr "ကျွန်ုပ်တို့ထံ အီးမေးလ်ပို့ပါ-"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Please note that you need a separate Signal account to run Bitpart, and this will likely have costs (such as the cost of a phone number and device)."
+msgstr "Bitpart ကို လည်ပတ်ရန် သီးခြား Signal အကောင့်တစ်ခု လိုအပ်ပြီး ၎င်းတွင် ကုန်ကျစရိတ်များ (ဖုန်းနံပါတ်နှင့် စက်၏ ကုန်ကျစရိတ်ကဲ့သို့) ရှိနိုင်ကြောင်း သတိပြုပါ။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Please refer to Signal’s full <0>Privacy Policy</0> to understand how Signal handles the information you provide when using its applications and services."
+msgstr "Signal ၏ အက်ပ်များနှင့် ဝန်ဆောင်မှုများကို အသုံးပြုသည့်အခါ သင်ပေးသော အချက်အလက်များကို Signal က မည်သို့ ကိုင်တွယ်သည်ကို နားလည်ရန် Signal ၏ <0>ကိုယ်ရေးအချက်အလက်မူဝါဒ</0> အပြည့်အစုံကို ကြည့်ပါ။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Please see more about multiple Admins here."
+msgstr "စီမံသူများစွာအကြောင်း ဤနေရာတွင် ပိုမိုကြည့်ရှုပါ။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Privacy Policy"
+msgstr "ကိုယ်ရေးအချက်အလက်မူဝါဒ"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Public name for the bot; info about the channel; a contact if people need extra support."
+msgstr "ဘော့၏ အများမြင်အမည်၊ ချန်နယ်အကြောင်း အချက်အလက်၊ လူများ နောက်ထပ်အကူအညီ လိုအပ်ပါက ဆက်သွယ်ရန်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Public name, About, Maximum number of downloads; Response time; CSV file with VPN codes"
+msgstr "အများမြင်အမည်၊ အကြောင်း၊ အများဆုံး ဒေါင်းလုဒ်အရေအတွက်၊ တုံ့ပြန်ချိန်၊ VPN ကုဒ်များပါသော CSV ဖိုင်"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Public name; About; Data rights; Activation instructions; CSV file with eSIM codes."
+msgstr "အများမြင်အမည်၊ အကြောင်း၊ ဒေတာအခွင့်အရေးများ၊ အသက်သွင်းရန် လမ်းညွှန်ချက်များ၊ eSIM ကုဒ်များပါသော CSV ဖိုင်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Purpose"
+msgstr "ရည်ရွယ်ချက်"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "rather than using the passcode, as this will allow you to see which devices are linked through the Signal account."
+msgstr "လျှို့ဝှက်ကုဒ်ကို အသုံးပြုမည့်အစား၊ အဘယ်ကြောင့်ဆိုသော် ၎င်းက Signal အကောင့်မှတစ်ဆင့် မည်သည့်စက်များ ချိတ်ဆက်ထားသည်ကို မြင်နိုင်စေမည် ဖြစ်သောကြောင့်။"
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "Ready to go?"
+msgstr "စတင်ရန် အသင့်ဖြစ်ပြီလား။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Receive tips and reports from Signal accounts in the form of a tipline"
+msgstr "သတင်းပေးလိုင်းပုံစံဖြင့် Signal အကောင့်များထံမှ သတင်းများနှင့် အစီရင်ခံစာများ လက်ခံပါ"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Recipients cannot see the identities of other recipients nor of those sending out broadcast messages."
+msgstr "လက်ခံသူများသည် အခြားလက်ခံသူများ၏ ကိုယ်ပိုင်အထောက်အထားကို လည်းကောင်း၊ ထုတ်လွှင့်မက်ဆေ့ချ်များ ပို့သူများ၏ ကိုယ်ပိုင်အထောက်အထားကို လည်းကောင်း မမြင်နိုင်ပါ။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Remember that the profile name and profile picture on the Signal account that you use for you bot will be visible to everyone who interacts with it. Within the Signal app itself,"
+msgstr "သင့်ဘော့အတွက် အသုံးပြုသော Signal အကောင့်ရှိ ပရိုဖိုင်အမည်နှင့် ပရိုဖိုင်ပုံကို ၎င်းနှင့် ဆက်သွယ်သူတိုင်း မြင်ရမည်ကို သတိရပါ။ Signal အက်ပ်ကိုယ်တိုင်အတွင်း၌၊"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Respecting the Terms of Messaging Platforms"
+msgstr "မက်ဆေ့ချ်ပလက်ဖောင်းများ၏ စည်းမျဉ်းများကို လေးစားခြင်း"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Running a broadcast channel"
+msgstr "ထုတ်လွှင့်ချန်နယ် လည်ပတ်ခြင်း"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Security"
+msgstr "လုံခြုံရေး"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "See below for more information on passcodes."
+msgstr "လျှို့ဝှက်ကုဒ်များအကြောင်း နောက်ထပ်အချက်အလက်များကို အောက်တွင် ကြည့်ပါ။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Send a message over Signal to the Bot, with just the password."
+msgstr "Signal မှတစ်ဆင့် ဘော့ထံ လျှို့ဝှက်ကုဒ်တစ်ခုတည်းပါသော မက်ဆေ့ချ်ကို ပို့ပါ။"
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "Send alerts and other information to many recipients at once"
+msgstr "လက်ခံသူများစွာထံ သတိပေးချက်များနှင့် အခြားအချက်အလက်များကို တစ်ပြိုင်နက် ပို့ပါ"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Send messages to many Signal accounts at once, in the form of a broadcast channel"
+msgstr "ထုတ်လွှင့်ချန်နယ်ပုံစံဖြင့် Signal အကောင့်များစွာထံ မက်ဆေ့ချ်များကို တစ်ပြိုင်နက် ပို့ပါ"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Service Availability"
+msgstr "ဝန်ဆောင်မှု ရရှိနိုင်မှု"
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "Set up a channel to receive questions and respond to them"
+msgstr "မေးခွန်းများ လက်ခံပြီး ဖြေကြားရန် ချန်နယ်တစ်ခု သတ်မှတ်ပါ"
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "Set up a channel to receive tips from anonymous senders"
+msgstr "အမည်မဖော်သော ပို့သူများထံမှ သတင်းများ လက်ခံရန် ချန်နယ်တစ်ခု သတ်မှတ်ပါ"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Set up automated responses to individual Signal accounts, in the form of a helpdesk"
+msgstr "အကူအညီဌာနပုံစံဖြင့် Signal အကောင့်တစ်ခုချင်းစီထံ အလိုအလျောက် တုံ့ပြန်မှုများ သတ်မှတ်ပါ"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "setting limitations in each bot type's design of what can be changed within them."
+msgstr "ဘော့အမျိုးအစားတစ်ခုစီ၏ ဒီဇိုင်းတွင် ပြောင်းလဲနိုင်သည့်အရာများကို ကန့်သတ်ထားခြင်း။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Signal account"
+msgstr "Signal အကောင့်"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Signal has instructions here"
+msgstr "Signal တွင် ဤနေရာ၌ လမ်းညွှန်ချက်များ ရှိပါသည်"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Signing up as an Bot Creator"
+msgstr "ဘော့ဖန်တီးသူ အဖြစ် စာရင်းသွင်းခြင်း"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Soon you will be able to change passcodes for greater security."
+msgstr "မကြာမီ လုံခြုံရေးပိုမိုကောင်းမွန်စေရန် လျှို့ဝှက်ကုဒ်များကို ပြောင်းလဲနိုင်ပါမည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "support.signal.org/hc/en-us/articles/360007320551-Linked-Devices"
+msgstr "support.signal.org/hc/en-us/articles/360007320551-Linked-Devices"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "support.signal.org/hc/en-us/articles/360007321111-Unlinking-devices"
+msgstr "support.signal.org/hc/en-us/articles/360007321111-Unlinking-devices"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Terms of Use"
+msgstr "အသုံးပြုမှုစည်းမျဉ်းများ"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Terms of Use & Privacy Policy"
+msgstr "အသုံးပြုမှုစည်းမျဉ်းများနှင့် ကိုယ်ရေးအချက်အလက်မူဝါဒ"
+
+#: app/_components/header.js
+#, fuzzy
+msgid "Terms of Use and Privacy"
+msgstr "အသုံးပြုမှုစည်းမျဉ်းများနှင့် ကိုယ်ရေးအချက်အလက်"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "The <0>Privacy Policy</0> outlines how we collect, use, and safeguard your personal information when you interact with our organization and services."
+msgstr "<0>ကိုယ်ရေးအချက်အလက်မူဝါဒ</0> တွင် သင်သည် ကျွန်ုပ်တို့၏ အဖွဲ့အစည်းနှင့် ဝန်ဆောင်မှုများနှင့် ဆက်သွယ်သည့်အခါ သင့်ကိုယ်ရေးအချက်အလက်များကို ကျွန်ုပ်တို့ မည်သို့ စုဆောင်း၊ အသုံးပြုပြီး ကာကွယ်သည်ကို ဖော်ပြထားပါသည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "The <0>Terms of Use</0> sets out what we offer and what we expect from you if you would like to use Bitpart."
+msgstr "<0>အသုံးပြုမှုစည်းမျဉ်းများ</0> တွင် Bitpart ကို အသုံးပြုလိုပါက ကျွန်ုပ်တို့ ပေးဆောင်သည့်အရာနှင့် သင့်ထံမှ မျှော်လင့်သည့်အရာကို ဖော်ပြထားပါသည်။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "The basics"
+msgstr "အခြေခံများ"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "The code for Bitpart is also"
+msgstr "Bitpart ၏ ကုဒ်သည်လည်း"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "The code for Bitpart is open source and"
+msgstr "Bitpart ၏ ကုဒ်သည် open source ဖြစ်ပြီး"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "The following table explains in more detail the types of data we collect and the legal basis, under current data protection legislation, on which this data is processed."
+msgstr "အောက်ပါဇယားတွင် ကျွန်ုပ်တို့ စုဆောင်းသော ဒေတာအမျိုးအစားများနှင့် လက်ရှိ ဒေတာကာကွယ်ရေးဥပဒေအရ ဤဒေတာကို စီမံဆောင်ရွက်သည့် ဥပဒေဆိုင်ရာ အခြေခံကို ပိုမိုအသေးစိတ် ရှင်းပြထားပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "the instructions above"
+msgstr "အထက်ပါ လမ်းညွှန်ချက်များ"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "The only way to do this currently would be to use functionalities within Signal, such as blocking an account you do not want to receive messages from you."
+msgstr "လက်ရှိတွင် ဤသို့ပြုလုပ်နိုင်သည့် တစ်ခုတည်းသော နည်းလမ်းမှာ သင့်ထံမှ မက်ဆေ့ချ် မလက်ခံစေလိုသော အကောင့်ကို ပိတ်ဆို့ခြင်းကဲ့သို့ Signal အတွင်းရှိ လုပ်ဆောင်ချက်များကို အသုံးပြုခြင်း ဖြစ်ပါသည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "The Signal profile information that is processed by Bitpart and bot creators is what the person chooses to make visible in their Signal account. Bitpart does not store Signal profile information and instead works by assigning random identification numbers to each Bot User."
+msgstr "Bitpart နှင့် ဘော့ဖန်တီးသူများ စီမံဆောင်ရွက်သော Signal ပရိုဖိုင်အချက်အလက်သည် ထိုလူက ၎င်း၏ Signal အကောင့်တွင် မြင်နိုင်အောင် ရွေးချယ်ထားသည့်အရာ ဖြစ်ပါသည်။ Bitpart သည် Signal ပရိုဖိုင်အချက်အလက်ကို မသိမ်းဆည်းဘဲ ဘော့အသုံးပြုသူ တစ်ဦးစီကို ကျပန်း သတ်မှတ်နံပါတ်များ ပေးခြင်းဖြင့် အလုပ်လုပ်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "The team behind Bitpart,"
+msgstr "Bitpart ၏ နောက်ကွယ်ရှိ အဖွဲ့၊"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "The UK Information Commissioner’s Office (ICO) website provides guidance on these rights: <0>https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights</0> "
+msgstr "UK Information Commissioner’s Office (ICO) ဝဘ်ဆိုက်တွင် ဤအခွင့်အရေးများဆိုင်ရာ လမ်းညွှန်ချက်များ ရှိပါသည်- <0>https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights</0> "
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Then go to the Signal profile on the device which your bot was linked to. Navigate to \"Settings\", then \"linked devices\" and click on the bot and \"unlink device\". See detailed instructions on how to do this from Signal:"
+msgstr "ထို့နောက် သင့်ဘော့ ချိတ်ဆက်ထားသော စက်ပေါ်ရှိ Signal ပရိုဖိုင်သို့ သွားပါ။ \"Settings\"၊ ထို့နောက် \"linked devices\" သို့ သွားပြီး ဘော့ကို နှိပ်ကာ \"unlink device\" ကို နှိပ်ပါ။ ဤသို့ပြုလုပ်နည်း အသေးစိတ်လမ်းညွှန်ချက်များကို Signal တွင် ကြည့်ပါ-"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "There are no limits to how many times a passcode can be used. Depending on your risk model, you may want multiple people to use the passcode (for instance, if you have a broadcast bot that you are using for an action and you anticipate that organizers may be detained)."
+msgstr "လျှို့ဝှက်ကုဒ်ကို အသုံးပြုနိုင်သည့် အကြိမ်အရေအတွက် ကန့်သတ်ချက် မရှိပါ။ သင့်အန္တရာယ်ပုံစံပေါ် မူတည်၍ လူများစွာကို လျှို့ဝှက်ကုဒ် အသုံးပြုစေလိုပေမည် (ဥပမာ လှုပ်ရှားမှုတစ်ခုအတွက် အသုံးပြုနေသော ထုတ်လွှင့်ဘော့ ရှိပြီး စည်းရုံးသူများ ဖမ်းဆီးခံရနိုင်သည်ဟု ကြိုတင်မျှော်မှန်းပါက)။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "There are two ways to set up a new Signal account to use for your bot:"
+msgstr "သင့်ဘော့အတွက် အသုံးပြုရန် Signal အကောင့်အသစ် သတ်မှတ်ရန် နည်းလမ်း နှစ်မျိုး ရှိပါသည်-"
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "These formats include:"
+msgstr "ဤပုံစံများတွင် အောက်ပါတို့ ပါဝင်ပါသည်-"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "This error can occur if the Signal account you are using is already connected to a bot. You can only use a Signal account for one bot at a time. Go to your dashboard to view your existing bots. Alternatively you can check the Signal account you are trying to use by messaging it."
+msgstr "သင်အသုံးပြုနေသော Signal အကောင့်သည် ဘော့တစ်ခုနှင့် ချိတ်ဆက်ပြီးဖြစ်ပါက ဤအမှား ဖြစ်ပေါ်နိုင်ပါသည်။ Signal အကောင့်တစ်ခုကို တစ်ကြိမ်လျှင် ဘော့တစ်ခုအတွက်သာ အသုံးပြုနိုင်ပါသည်။ သင့်လက်ရှိဘော့များကို ကြည့်ရန် သင့် dashboard သို့ သွားပါ။ တစ်နည်းအားဖြင့် သင်အသုံးပြုရန် ကြိုးစားနေသော Signal အကောင့်ထံ မက်ဆေ့ချ်ပို့၍ စစ်ဆေးနိုင်ပါသည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "This is necessary for Bitpart to function (i.e. relay the messages) but is not stored"
+msgstr "၎င်းသည် Bitpart အလုပ်လုပ်ရန် (ဆိုလိုသည်မှာ မက်ဆေ့ချ်များကို ပို့ဆောင်ရန်) လိုအပ်သော်လည်း မသိမ်းဆည်းပါ"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "This means that during a protest or other action, the device with the Signal account that the bot is connected to can be left in a safe place - you do not need to take it with you."
+msgstr "ဆိုလိုသည်မှာ ဆန္ဒပြပွဲ သို့မဟုတ် အခြားလှုပ်ရှားမှုတစ်ခုအတွင်း ဘော့ချိတ်ဆက်ထားသော Signal အကောင့်ပါသည့် စက်ကို လုံခြုံသောနေရာတွင် ထားခဲ့နိုင်ပါသည် - ၎င်းကို သင်နှင့်အတူ ယူသွားရန် မလိုပါ။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Throneless Tech"
+msgstr "Throneless Tech"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Throneless Tech is a technology worker-cooperative based in Washington, DC. We provide the Bitpart messaging tool. We can be reached at <0>contact@bitp.art</0>."
+msgstr "Throneless Tech သည် Washington, DC တွင် အခြေစိုက်သော နည်းပညာလုပ်သား သမဝါယမအဖွဲ့ ဖြစ်ပါသည်။ ကျွန်ုပ်တို့သည် Bitpart မက်ဆေ့ချ်ကိရိယာကို ပေးဆောင်ပါသည်။ <0>contact@bitp.art</0> တွင် ကျွန်ုပ်တို့ကို ဆက်သွယ်နိုင်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Tipline"
+msgstr "သတင်းပေးလိုင်း"
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "Tipline "
+msgstr "သတင်းပေးလိုင်း "
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Tipline:"
+msgstr "သတင်းပေးလိုင်း:"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "To completely delete all records of the conversation, a recipient and a Bot Creator will both need to delete messages within their Signal accounts. If you're not sure how to do this,"
+msgstr "စကားဝိုင်း၏ မှတ်တမ်းအားလုံးကို လုံးဝဖျက်ရန် လက်ခံသူနှင့် ဘော့ဖန်တီးသူ နှစ်ဦးစလုံးက ၎င်းတို့၏ Signal အကောင့်များအတွင်း မက်ဆေ့ချ်များကို ဖျက်ရန် လိုအပ်ပါမည်။ ဤသို့ပြုလုပ်နည်း မသေချာပါက၊"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "to register your new phone number and create a new Signal account."
+msgstr "သင့်ဖုန်းနံပါတ်အသစ်ကို မှတ်ပုံတင်ပြီး Signal အကောင့်အသစ် ဖန်တီးရန်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "To relay messages to and from Signal"
+msgstr "Signal သို့ နှင့် Signal မှ မက်ဆေ့ချ်များကို ပို့ဆောင်ရန်"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "to see if we're able to help."
+msgstr "ကျွန်ုပ်တို့ ကူညီနိုင်ခြင်း ရှိမရှိ သိရှိရန်။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Troubleshooting"
+msgstr "ပြဿနာဖြေရှင်းခြင်း"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Type of bot"
+msgstr "ဘော့အမျိုးအစား"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "undergoing a Security Audit from a trusted third-party organization."
+msgstr "ယုံကြည်ရသော ပြင်ပအဖွဲ့အစည်းတစ်ခုထံမှ လုံခြုံရေးစစ်ဆေးမှု ခံယူခြင်း။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "undergoing a Threat Modeling & Risk Assessment from a trusted third-party organization."
+msgstr "ယုံကြည်ရသော ပြင်ပအဖွဲ့အစည်းတစ်ခုထံမှ ခြိမ်းခြောက်မှုပုံစံဆွဲခြင်းနှင့် အန္တရာယ်အကဲဖြတ်ခြင်း ခံယူခြင်း။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Unfortunately, at this time you cannot reset or change a passcode, though this feature will be available soon. Remember, the passcode gives someone access to send out messages (broadcast bot) or receive messages (tipline, helpdesk, VPN & eSIM bots) from people using your bot. <0>Please keep your passcode safe and private</0>."
+msgstr "ကံမကောင်းစွာဖြင့် ယခုအချိန်တွင် လျှို့ဝှက်ကုဒ်ကို ပြန်လည်သတ်မှတ်ခြင်း သို့မဟုတ် ပြောင်းလဲခြင်း မပြုနိုင်သေးပါ၊ သို့သော် ဤလုပ်ဆောင်ချက်ကို မကြာမီ ရရှိနိုင်ပါမည်။ လျှို့ဝှက်ကုဒ်သည် တစ်စုံတစ်ဦးအား သင့်ဘော့ကို အသုံးပြုသူများထံ မက်ဆေ့ချ်များ ပို့ခွင့် (ထုတ်လွှင့်ဘော့) သို့မဟုတ် ၎င်းတို့ထံမှ မက်ဆေ့ချ်များ လက်ခံခွင့် (သတင်းပေးလိုင်း၊ အကူအညီဌာန၊ VPN နှင့် eSIM ဘော့များ) ပေးကြောင်း သတိရပါ။ <0>သင့်လျှို့ဝှက်ကုဒ်ကို လုံခြုံစွာ လျှို့ဝှက်ထားပါ</0>။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Unfortunately, at this time you cannot tell who has the passcode, beyond who you know you as a Bot Creator have distributed it to. We recommend erring on the side of caution and understanding the risks for your specific situation before sharing the passcode. Consider linking devices"
+msgstr "ကံမကောင်းစွာဖြင့် ယခုအချိန်တွင် ဘော့ဖန်တီးသူ အနေဖြင့် သင်ဖြန့်ဝေခဲ့ကြောင်း သိထားသူများမှလွဲ၍ လျှို့ဝှက်ကုဒ်ကို မည်သူ့ထံ ရှိသည်ကို သိနိုင်ခြင်း မရှိပါ။ လျှို့ဝှက်ကုဒ်ကို မမျှဝေမီ သတိထားဘက်မှ ရပ်တည်ပြီး သင့်သီးခြားအခြေအနေအတွက် အန္တရာယ်များကို နားလည်ရန် အကြံပြုပါသည်။ စက်များကို ချိတ်ဆက်ရန် စဉ်းစားပါ"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Username, password, email address (optional)."
+msgstr "အသုံးပြုသူအမည်၊ စကားဝှက်၊ အီးမေးလ်လိပ်စာ (မဖြစ်မနေမဟုတ်)။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Using Bitpart"
+msgstr "Bitpart ကို အသုံးပြုခြင်း"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Using the Signal account and device to which your bot is connected may be important for a number of reasons:"
+msgstr "သင့်ဘော့ ချိတ်ဆက်ထားသော Signal အကောင့်နှင့် စက်ကို အသုံးပြုခြင်းသည် အကြောင်းရင်းများစွာကြောင့် အရေးကြီးနိုင်ပါသည်-"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "VPN distribution"
+msgstr "VPN ဖြန့်ဝေရေး"
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "VPN distribution "
+msgstr "VPN ဖြန့်ဝေရေး "
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We are using the abovementioned third parties purely for the purposes of providing the service. Such third parties process data on our behalf and only under our instructions, and we have in place data processing agreements that fulfil our legal obligations in relation to the use of third party data processors."
+msgstr "အထက်ဖော်ပြပါ ပြင်ပအဖွဲ့များကို ဝန်ဆောင်မှုပေးရန် ရည်ရွယ်ချက်အတွက်သာ အသုံးပြုပါသည်။ ထိုပြင်ပအဖွဲ့များသည် ကျွန်ုပ်တို့ကိုယ်စား ကျွန်ုပ်တို့၏ ညွှန်ကြားချက်အောက်တွင်သာ ဒေတာကို စီမံဆောင်ရွက်ပြီး ပြင်ပ ဒေတာစီမံဆောင်ရွက်သူများ အသုံးပြုခြင်းနှင့် ပတ်သက်သော ကျွန်ုပ်တို့၏ ဥပဒေဆိုင်ရာ တာဝန်များကို ဖြည့်ဆည်းသည့် ဒေတာစီမံဆောင်ရွက်မှု သဘောတူစာချုပ်များ ထားရှိပါသည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We created these formats to prevent misuse of Bitpart. You do not have permission to use Bitpart for another use, and if you do so we can remove your account. Please email us <0>contact@bitp.art</0> if there is another format you would like to see."
+msgstr "Bitpart ကို အလွဲသုံးစားမပြုစေရန် ဤပုံစံများကို ဖန်တီးခဲ့ပါသည်။ Bitpart ကို အခြားအသုံးပြုမှုအတွက် အသုံးပြုခွင့် မရှိပါ၊ ထိုသို့ပြုလုပ်ပါက သင့်အကောင့်ကို ဖယ်ရှားနိုင်ပါသည်။ အခြားပုံစံတစ်ခုကို မြင်လိုပါက <0>contact@bitp.art</0> သို့ အီးမေးလ်ပို့ပါ။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We expect you to use Bitpart in ways that create a positive environment for the people using the chatbots you create on Bitpart. Please use Bitpart in a way that is kind and empathetic."
+msgstr "Bitpart တွင် သင်ဖန်တီးသော ချက်ဘော့များကို အသုံးပြုသူများအတွက် အပြုသဘောဆောင်သော ပတ်ဝန်းကျင်ကို ဖန်တီးပေးသည့် နည်းလမ်းများဖြင့် Bitpart ကို အသုံးပြုရန် မျှော်လင့်ပါသည်။ Bitpart ကို ကြင်နာမှုနှင့် စာနာမှုရှိသော နည်းလမ်းဖြင့် အသုံးပြုပါ။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We have designed Bitpart so that we do not access and read message content. Access to the server is tightly controlled (only four team members have access)."
+msgstr "မက်ဆေ့ချ်အကြောင်းအရာကို ဝင်ရောက်ဖတ်ရှုခြင်း မပြုနိုင်စေရန် Bitpart ကို ဒီဇိုင်းထုတ်ထားပါသည်။ ဆာဗာသို့ ဝင်ရောက်ခွင့်ကို တင်းကျပ်စွာ ထိန်းချုပ်ထားပါသည် (အဖွဲ့ဝင် လေးဦးသာ ဝင်ရောက်ခွင့်ရှိသည်)။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "we have taken safety measures"
+msgstr "လုံခြုံရေးအစီအမံများ ဆောင်ရွက်ထားပါသည်"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "We have tried our best to balance potential abuse without compromising user privacy."
+msgstr "အသုံးပြုသူ၏ ကိုယ်ရေးအချက်အလက်လုံခြုံမှုကို မထိခိုက်စေဘဲ ဖြစ်နိုင်ချေရှိသော အလွဲသုံးစားမှုကို ချိန်ညှိရန် အစွမ်းကုန် ကြိုးစားခဲ့ပါသည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We may modify this Privacy Policy from time to time and will publish the most current version on our platform. If a modification meaningfully reduces your rights, we'll notify people whose personal data we hold and is affected."
+msgstr "ဤကိုယ်ရေးအချက်အလက်မူဝါဒကို အခါအားလျော်စွာ ပြင်ဆင်နိုင်ပြီး နောက်ဆုံးဗားရှင်းကို ကျွန်ုပ်တို့၏ ပလက်ဖောင်းတွင် ထုတ်ပြန်ပါမည်။ ပြင်ဆင်မှုတစ်ခုက သင့်အခွင့်အရေးများကို သိသိသာသာ လျှော့ချပါက ကျွန်ုပ်တို့ထံရှိပြီး သက်ရောက်မှုရှိသော ကိုယ်ရေးအချက်အလက်ပိုင်ရှင်များထံ အသိပေးပါမည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We may share personal data with additional third parties when we are legally required to do so."
+msgstr "ဥပဒေအရ လိုအပ်သည့်အခါ ကိုယ်ရေးအချက်အလက်များကို အခြားပြင်ပအဖွဲ့များနှင့် မျှဝေနိုင်ပါသည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We practice privacy by design and collect as little data as possible. The information we do collect is used to provide Bitpart’s services and functionality, such as account data so that you save and come back to the chatbot you create; message data so that messages are relayed by Bitpart; and any data you share when contacting us for support."
+msgstr "ကျွန်ုပ်တို့သည် ဒီဇိုင်းကတည်းက ကိုယ်ရေးအချက်အလက်ကို ကာကွယ်ခြင်း (privacy by design) ကို ကျင့်သုံးပြီး ဒေတာကို တတ်နိုင်သမျှ နည်းနည်းသာ စုဆောင်းပါသည်။ ကျွန်ုပ်တို့ စုဆောင်းသော အချက်အလက်များကို Bitpart ၏ ဝန်ဆောင်မှုများနှင့် လုပ်ဆောင်ချက်များ ပေးရန် အသုံးပြုပါသည်၊ ဥပမာ သင်ဖန်တီးသော ချက်ဘော့ကို သိမ်းဆည်းပြီး ပြန်လာနိုင်ရန် အကောင့်ဒေတာ၊ Bitpart က မက်ဆေ့ချ်များကို ပို့ဆောင်နိုင်ရန် မက်ဆေ့ချ်ဒေတာနှင့် အကူအညီအတွက် ကျွန်ုပ်တို့ကို ဆက်သွယ်သည့်အခါ သင်မျှဝေသော ဒေတာမှန်သမျှ။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "We recommend getting a new phone number by purchasing a physical SIM card or eSIM which can receive SMS messages. The Signal app only works with one phone number at a time, so you will need a mobile device to run the Signal app on."
+msgstr "SMS မက်ဆေ့ချ်များ လက်ခံနိုင်သော ရုပ်ပိုင်း SIM ကတ် သို့မဟုတ် eSIM ဝယ်ယူခြင်းဖြင့် ဖုန်းနံပါတ်အသစ် ရယူရန် အကြံပြုပါသည်။ Signal အက်ပ်သည် တစ်ကြိမ်လျှင် ဖုန်းနံပါတ်တစ်ခုဖြင့်သာ အလုပ်လုပ်သောကြောင့် Signal အက်ပ်ကို လည်ပတ်ရန် မိုဘိုင်းစက်တစ်ခု လိုအပ်ပါမည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We recommend that Bot Creators and Bot Users take measures to minimise risks and protect their privacy within Signal, such as <0>setting disappearing message timers</0> on conversations; and considering using a pseudonym as your Signal name (see how to <1>edit your Profile settings</1> )."
+msgstr "ဘော့ဖန်တီးသူများနှင့် ဘော့အသုံးပြုသူများသည် Signal အတွင်း အန္တရာယ်များကို လျှော့ချရန်နှင့် ကိုယ်ရေးအချက်အလက်ကို ကာကွယ်ရန် အစီအမံများ ဆောင်ရွက်ရန် အကြံပြုပါသည်၊ ဥပမာ စကားဝိုင်းများတွင် <0>ပျောက်သွားသည့်မက်ဆေ့ချ် အချိန်မှတ်ကိရိယာ သတ်မှတ်ခြင်း</0> နှင့် သင့် Signal အမည်အဖြစ် အမည်ဝှက်ကို အသုံးပြုရန် စဉ်းစားခြင်း (<1>သင့်ပရိုဖိုင်ဆက်တင်များကို ပြင်ဆင်နည်း</1> ကို ကြည့်ပါ )။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We recommend that Bot Creators provide Bot Users with information on any additional processing of their personal data, carried out outside of and independently from the Bitpart tool."
+msgstr "Bitpart ကိရိယာ၏ ပြင်ပတွင် သီးခြားလွတ်လပ်စွာ ဆောင်ရွက်သော ၎င်းတို့၏ ကိုယ်ရေးအချက်အလက် နောက်ထပ်စီမံဆောင်ရွက်မှုမှန်သမျှအကြောင်း အချက်အလက်ကို ဘော့ဖန်တီးသူများက ဘော့အသုံးပြုသူများထံ ပေးရန် အကြံပြုပါသည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We seek to only ever ask for the minimum amount of data needed for any associated purpose, and we delete that data promptly once it is no longer required."
+msgstr "ဆက်စပ်ရည်ရွယ်ချက်တစ်ခုခုအတွက် လိုအပ်သော အနည်းဆုံးဒေတာကိုသာ တောင်းရန် ကြိုးစားပြီး ထိုဒေတာ မလိုအပ်တော့သည်နှင့် အမြန်ဖျက်ပါသည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We seek to protect your right to delete your personal information from our platform."
+msgstr "ကျွန်ုပ်တို့၏ ပလက်ဖောင်းမှ သင့်ကိုယ်ရေးအချက်အလက်များကို ဖျက်ပိုင်ခွင့်ကို ကာကွယ်ရန် ကြိုးစားပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "We understand that using Bitpart requires trust - especially this hosted platform."
+msgstr "Bitpart ကို အသုံးပြုခြင်းသည် ယုံကြည်မှု လိုအပ်ကြောင်း နားလည်ပါသည် - အထူးသဖြင့် ဤလက်ခံထားသော ပလက်ဖောင်းအတွက်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We use a combination of physical, technical, and administrative safeguards to protect the information we collect. We carefully choose our services and tools at Bitpart. It’s important that they follow good security practices, like HTTPS, two-factor authentication and the ability to set a strong password. We've reviewed the privacy policies and security practices of everything we use, such as the hosting services."
+msgstr "ကျွန်ုပ်တို့ စုဆောင်းသော အချက်အလက်များကို ကာကွယ်ရန် ရုပ်ပိုင်း၊ နည်းပညာနှင့် စီမံခန့်ခွဲရေးဆိုင်ရာ အကာအကွယ်များ ပေါင်းစပ်အသုံးပြုပါသည်။ Bitpart တွင် ကျွန်ုပ်တို့၏ ဝန်ဆောင်မှုများနှင့် ကိရိယာများကို ဂရုတစိုက် ရွေးချယ်ပါသည်။ ၎င်းတို့သည် HTTPS၊ နှစ်ဆင့်အထောက်အထားစစ်ဆေးခြင်းနှင့် ခိုင်မာသော စကားဝှက် သတ်မှတ်နိုင်ခြင်းကဲ့သို့ ကောင်းမွန်သော လုံခြုံရေးအလေ့အကျင့်များကို လိုက်နာရန် အရေးကြီးပါသည်။ hosting ဝန်ဆောင်မှုများကဲ့သို့ ကျွန်ုပ်တို့ အသုံးပြုသမျှ၏ ကိုယ်ရေးအချက်အလက်မူဝါဒများနှင့် လုံခြုံရေးအလေ့အကျင့်များကို သုံးသပ်ပြီးဖြစ်ပါသည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We use a third party hosting service for the data repository for Bitpart, to process and store the data needed to run Bitpart (such as message data, randomly generated numbers used to identify unique Bot Users interacting with a bot, metadata from conversations, etc)."
+msgstr "Bitpart ကို လည်ပတ်ရန် လိုအပ်သော ဒေတာများ (မက်ဆေ့ချ်ဒေတာ၊ ဘော့နှင့် ဆက်သွယ်သော ဘော့အသုံးပြုသူ တစ်ဦးချင်းကို ခွဲခြားရန် အသုံးပြုသည့် ကျပန်းထုတ်လုပ်ထားသော နံပါတ်များ၊ စကားဝိုင်းများမှ မက်တာဒေတာ စသည်) ကို စီမံဆောင်ရွက်ရန်နှင့် သိမ်းဆည်းရန် Bitpart ၏ ဒေတာသိုလှောင်ရာအတွက် ပြင်ပ hosting ဝန်ဆောင်မှုတစ်ခုကို အသုံးပြုပါသည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We use another third party hosting service for our email server, to process and store data that is needed to support users of Bitpart make enquiries or seek help over email."
+msgstr "Bitpart အသုံးပြုသူများ အီးမေးလ်မှတစ်ဆင့် စုံစမ်းမေးမြန်းခြင်း သို့မဟုတ် အကူအညီရှာခြင်းကို ပံ့ပိုးရန် လိုအပ်သော ဒေတာကို စီမံဆောင်ရွက်ရန်နှင့် သိမ်းဆည်းရန် ကျွန်ုပ်တို့၏ အီးမေးလ်ဆာဗာအတွက် အခြားပြင်ပ hosting ဝန်ဆောင်မှုတစ်ခုကို အသုံးပြုပါသည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We use robust and state of the art security measures to ensure that data on the Bitpart website and server cannot be hacked, but there is always a chance. Please bear this in mind when using Bitpart."
+msgstr "Bitpart ဝဘ်ဆိုက်နှင့် ဆာဗာပေါ်ရှိ ဒေတာများကို ဟက်ခ်မခံရစေရန် ခိုင်မာပြီး ခေတ်မီသော လုံခြုံရေးအစီအမံများကို အသုံးပြုသော်လည်း အမြဲတမ်း ဖြစ်နိုင်ခြေ ရှိနေပါသည်။ Bitpart ကို အသုံးပြုသည့်အခါ ဤအချက်ကို သတိရပါ။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We used a variety of different resources and inspirations to draft the above Terms and Privacy Policy. We would like to acknowledge and thank <0>Gender Rights in Tech</0>, <1>Terms-we-Serve-With</1>, <2>Tunnel Bear</2>, <3>Contributor Covenant</3>, <4>IAPP</4>, <5>White Fuse</5>, and <6>Projects By If</6> for their examples. We would also like to thank <7>Superbloom</7> for their support in drafting the Privacy Policy."
+msgstr "အထက်ပါ စည်းမျဉ်းများနှင့် ကိုယ်ရေးအချက်အလက်မူဝါဒကို ရေးဆွဲရန် အရင်းအမြစ်များနှင့် စိတ်အားတက်ကြွမှုများ အမျိုးမျိုးကို အသုံးပြုခဲ့ပါသည်။ ၎င်းတို့၏ ဥပမာများအတွက် <0>Gender Rights in Tech</0>၊ <1>Terms-we-Serve-With</1>၊ <2>Tunnel Bear</2>၊ <3>Contributor Covenant</3>၊ <4>IAPP</4>၊ <5>White Fuse</5> နှင့် <6>Projects By If</6> တို့ကို အသိအမှတ်ပြု ကျေးဇူးတင်ပါသည်။ ကိုယ်ရေးအချက်အလက်မူဝါဒ ရေးဆွဲရာတွင် ပံ့ပိုးပေးသည့်အတွက် <7>Superbloom</7> ကိုလည်း ကျေးဇူးတင်ပါသည်။"
+
+#: app/[locale]/about/page.js
+#, fuzzy
+msgid "We were inspired to develop Bitpart by the need we saw for it within communities we are a part of and work with. Dormant, similar projects such as Ionosphere and Signalboost also brought us inspiration."
+msgstr "ကျွန်ုပ်တို့ ပါဝင်ပြီး အတူလုပ်ကိုင်နေသော အသိုင်းအဝိုင်းများအတွင်း ၎င်းအတွက် လိုအပ်ချက်ကို မြင်ခဲ့သောကြောင့် Bitpart ကို ဖော်ဆောင်ရန် စိတ်အားတက်ကြွခဲ့ပါသည်။ Ionosphere နှင့် Signalboost ကဲ့သို့ ရပ်နားထားသော အလားတူပရောဂျက်များကလည်း ကျွန်ုပ်တို့ကို စိတ်အားတက်ကြွစေခဲ့ပါသည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "We will do our best to keep Bitpart working smoothly. In some instances there may be delays or outages for reasons beyond our control (like emergencies, network problems, third party services, etc.) If the issue lies with Bitpart, we will inform you and get things working again as soon as possible."
+msgstr "Bitpart ကို ချောမွေ့စွာ အလုပ်လုပ်နေစေရန် အစွမ်းကုန် ကြိုးစားပါမည်။ အချို့ကိစ္စများတွင် ကျွန်ုပ်တို့ ထိန်းချုပ်၍မရသော အကြောင်းရင်းများ (အရေးပေါ်အခြေအနေများ၊ ကွန်ရက်ပြဿနာများ၊ ပြင်ပဝန်ဆောင်မှုများ စသည်) ကြောင့် နှောင့်နှေးမှုများ သို့မဟုတ် ပြတ်တောက်မှုများ ရှိနိုင်ပါသည်။ ပြဿနာသည် Bitpart တွင် ရှိပါက သင့်ထံ အသိပေးပြီး အမြန်ဆုံး ပြန်လည်အလုပ်လုပ်အောင် ဆောင်ရွက်ပါမည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "We’re taking all precautions, but there are some inherent risks. Depending on your privacy needs, context, and technological capacity, you may want to consider setting up your own instance of Bitpart using"
+msgstr "ကြိုတင်ကာကွယ်မှုအားလုံးကို ဆောင်ရွက်နေသော်လည်း မွေးရာပါ အန္တရာယ်အချို့ ရှိပါသည်။ သင့်ကိုယ်ရေးအချက်အလက်ဆိုင်ရာ လိုအပ်ချက်များ၊ အခြေအနေနှင့် နည်းပညာစွမ်းရည်ပေါ် မူတည်၍ သင့်ကိုယ်ပိုင် Bitpart instance ကို သတ်မှတ်ရန် စဉ်းစားလိုပေမည်၊ အသုံးပြုရန်"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Website (dashboard) functionality"
+msgstr "ဝဘ်ဆိုက် (dashboard) လုပ်ဆောင်ချက်"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Website login/out collected through cookies"
+msgstr "cookie များမှတစ်ဆင့် စုဆောင်းသော ဝဘ်ဆိုက် ဝင်ရောက်/ထွက်ခြင်း"
+
+#: app/[locale]/page.js
+#, fuzzy
+msgid "welcome to bitpart."
+msgstr "bitpart မှ ကြိုဆိုပါသည်။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "What can I use a Bitpart bot for?"
+msgstr "Bitpart ဘော့ကို ဘာအတွက် အသုံးပြုနိုင်သနည်း။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "What does it cost to use Bitpart?"
+msgstr "Bitpart ကို အသုံးပြုရန် ကုန်ကျစရိတ် မည်မျှနည်း။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "What is Bitpart?"
+msgstr "Bitpart ဆိုသည်မှာ ဘာလဲ။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "What languages are available for Bitpart?"
+msgstr "Bitpart အတွက် မည်သည့်ဘာသာစကားများ ရရှိနိုင်သနည်း။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "What languages does Bitpart come in?"
+msgstr "Bitpart ကို မည်သည့်ဘာသာစကားများဖြင့် ရရှိနိုင်သနည်း။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "When setting up a bot using your Bitpart dashboard, you will be requested to add a Signal account as a linked device. You'll therefore be able to see all bot conversations on the device you used to set up your bot, and any other linked devices."
+msgstr "သင့် Bitpart dashboard ကို အသုံးပြု၍ ဘော့တစ်ခု သတ်မှတ်သည့်အခါ Signal အကောင့်တစ်ခုကို ချိတ်ဆက်ထားသောစက်အဖြစ် ထည့်ရန် တောင်းဆိုပါမည်။ ထို့ကြောင့် သင့်ဘော့ကို သတ်မှတ်ရန် အသုံးပြုခဲ့သော စက်နှင့် အခြားချိတ်ဆက်ထားသော စက်များပေါ်တွင် ဘော့စကားဝိုင်းအားလုံးကို မြင်နိုင်ပါမည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "When We Share Your Data"
+msgstr "သင့်ဒေတာကို ကျွန်ုပ်တို့ မျှဝေသည့်အခါ"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "When you use Bitpart, we collect the following information:"
+msgstr "Bitpart ကို အသုံးပြုသည့်အခါ အောက်ပါအချက်အလက်များကို စုဆောင်းပါသည်-"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Where does Bitpart store my data?"
+msgstr "Bitpart သည် ကျွန်ုပ်၏ဒေတာကို မည်သည့်နေရာတွင် သိမ်းဆည်းသနည်း။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "While Bitpart can delete records that a conversation took place between a Bot User and a Bitpart chatbot, it is not able to control what data a Bot Creator’s device collects and processes (such as all conversations and message content), where and how a Bot Creator stores data, or to delete data from a Bot Creator’s device."
+msgstr "ဘော့အသုံးပြုသူ တစ်ဦးနှင့် Bitpart ချက်ဘော့အကြား စကားဝိုင်းတစ်ခု ဖြစ်ပေါ်ခဲ့ကြောင်း မှတ်တမ်းများကို Bitpart က ဖျက်နိုင်သော်လည်း ဘော့ဖန်တီးသူ၏ စက်က မည်သည့်ဒေတာ (စကားဝိုင်းအားလုံးနှင့် မက်ဆေ့ချ်အကြောင်းအရာကဲ့သို့) ကို စုဆောင်းစီမံသည်၊ ဘော့ဖန်တီးသူ က ဒေတာကို မည်သည့်နေရာတွင် မည်သို့ သိမ်းဆည်းသည်ကို ထိန်းချုပ်နိုင်ခြင်း မရှိသလို ဘော့ဖန်တီးသူ၏ စက်မှ ဒေတာကိုလည်း ဖျက်နိုင်ခြင်း မရှိပါ။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "While we use these precautions to safeguard your information, we cannot guarantee the security of the networks, systems, servers, devices, and databases we operate or that are operated on our behalf."
+msgstr "သင့်အချက်အလက်များကို ကာကွယ်ရန် ဤကြိုတင်ကာကွယ်မှုများကို အသုံးပြုသော်လည်း ကျွန်ုပ်တို့ လည်ပတ်သော သို့မဟုတ် ကျွန်ုပ်တို့ကိုယ်စား လည်ပတ်သော ကွန်ရက်များ၊ စနစ်များ၊ ဆာဗာများ၊ စက်များနှင့် ဒေတာဘေ့စ်များ၏ လုံခြုံရေးကို အာမမခံနိုင်ပါ။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Who are we?"
+msgstr "ကျွန်ုပ်တို့ မည်သူများနည်း။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Why do I get an error message when I try to connect my bot to the Signal account?"
+msgstr "ကျွန်ုပ်၏ဘော့ကို Signal အကောင့်နှင့် ချိတ်ဆက်ရန် ကြိုးစားသည့်အခါ အဘယ်ကြောင့် အမှားမက်ဆေ့ချ် ရရှိသနည်း။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Why Do We Collect Your Data?"
+msgstr "သင့်ဒေတာကို ကျွန်ုပ်တို့ အဘယ်ကြောင့် စုဆောင်းသနည်း။"
+
+#: app/[locale]/faq/page.js
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Why shouldn’t I use my personal number/personal Signal account for the bot?"
+msgstr "ဘော့အတွက် ကျွန်ုပ်၏ ကိုယ်ပိုင်နံပါတ်/ကိုယ်ပိုင် Signal အကောင့်ကို အဘယ်ကြောင့် မသုံးသင့်သနည်း။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "With this method, you can use a virtual (VoIP) number, so long as it receives SMS or calls. Setting up the CLI does require some technical capacity and familiarity with the terminal. The commandline interface and documentation are"
+msgstr "ဤနည်းလမ်းဖြင့် SMS သို့မဟုတ် ဖုန်းခေါ်ဆိုမှုများ လက်ခံနိုင်သရွေ့ virtual (VoIP) နံပါတ်ကို အသုံးပြုနိုင်ပါသည်။ CLI ကို သတ်မှတ်ရန် နည်းပညာစွမ်းရည်အချို့နှင့် terminal ကို ရင်းနှီးကျွမ်းဝင်မှု လိုအပ်ပါသည်။ Commandline interface နှင့် စာရွက်စာတမ်းများမှာ"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Within each conversation with a Bitpart bot, a Bot User is able to opt whether to agree to Bitpart’s data policy or delete their data by sending “Delete” to the bot. Selecting to delete their data will end the conversation and the bot will delete the Bot User’s data from Bitpart’s server."
+msgstr "Bitpart ဘော့နှင့် စကားဝိုင်းတစ်ခုစီအတွင်း ဘော့အသုံးပြုသူ တစ်ဦးသည် Bitpart ၏ ဒေတာမူဝါဒကို သဘောတူမည်လား၊ သို့မဟုတ် ဘော့ထံ “ဖျက်” ဟု ပို့ခြင်းဖြင့် ၎င်း၏ဒေတာကို ဖျက်မည်လား ရွေးချယ်နိုင်ပါသည်။ ဒေတာဖျက်ရန် ရွေးချယ်ပါက စကားဝိုင်း အဆုံးသတ်ပြီး ဘော့က ဘော့အသုံးပြုသူ၏ ဒေတာကို Bitpart ၏ ဆာဗာမှ ဖျက်ပါမည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Yes, a person using your helpdesk can opt to speak directly with an Admin, should they have a question that is beyond the scope of the helpdesk’s automated responses. The Bot Creator can set up Admins to whom messages are forwarded for these requests."
+msgstr "ရပါသည်၊ သင့်အကူအညီဌာနကို အသုံးပြုသူတစ်ဦးသည် အကူအညီဌာန၏ အလိုအလျောက်တုံ့ပြန်မှုများ၏ နယ်ပယ်ထက် ကျော်လွန်သော မေးခွန်းရှိပါက စီမံသူ တစ်ဦးနှင့် တိုက်ရိုက် စကားပြောရန် ရွေးချယ်နိုင်ပါသည်။ ဤတောင်းဆိုမှုများအတွက် မက်ဆေ့ချ်များ ထပ်ဆင့်ပို့မည့် စီမံသူများကို ဘော့ဖန်တီးသူ က သတ်မှတ်နိုင်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Yes, if a Bot User needs additional help, they can opt to speak to a human (the Bot Creator or an Admin). The Bot Creator can set up Admins to whom messages are forwarded for these requests."
+msgstr "ရပါသည်၊ ဘော့အသုံးပြုသူ တစ်ဦး နောက်ထပ်အကူအညီ လိုအပ်ပါက လူတစ်ဦး (ဘော့ဖန်တီးသူ သို့မဟုတ် စီမံသူ) နှင့် စကားပြောရန် ရွေးချယ်နိုင်ပါသည်။ ဤတောင်းဆိုမှုများအတွက် မက်ဆေ့ချ်များ ထပ်ဆင့်ပို့မည့် စီမံသူများကို ဘော့ဖန်တီးသူ က သတ်မှတ်နိုင်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Yes, if a Bot User needs additional\\ help, they can opt to speak to a human (the Bot Creator or an Admin). The Bot Creator can set up Admins to whom messages are forwarded for these requests."
+msgstr "ရပါသည်၊ ဘော့အသုံးပြုသူ တစ်ဦး နောက်ထပ်အကူအညီ လိုအပ်ပါက လူတစ်ဦး (ဘော့ဖန်တီးသူ သို့မဟုတ် စီမံသူ) နှင့် စကားပြောရန် ရွေးချယ်နိုင်ပါသည်။ ဤတောင်းဆိုမှုများအတွက် မက်ဆေ့ချ်များ ထပ်ဆင့်ပို့မည့် စီမံသူများကို ဘော့ဖန်တီးသူ က သတ်မှတ်နိုင်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Yes, if your account has an email address. Use the <0>Forgot your password?</0> link on the login page and we'll email you a link to choose a new password. Once you've confirmed an email address, reset links are only sent to that confirmed address. You can add or change your email address from your Settings page while logged in."
+msgstr "ရပါသည်၊ သင့်အကောင့်တွင် အီးမေးလ်လိပ်စာ ရှိပါက။ ဝင်ရောက်ရန်စာမျက်နှာရှိ <0>စကားဝှက် မေ့နေပါသလား။</0> လင့်ခ်ကို အသုံးပြုပါ၊ စကားဝှက်အသစ် ရွေးရန် လင့်ခ်ကို အီးမေးလ်ပို့ပေးပါမည်။ အီးမေးလ်လိပ်စာကို အတည်ပြုပြီးသည်နှင့် ပြန်လည်သတ်မှတ်ရန် လင့်ခ်များကို အတည်ပြုပြီးသော ထိုလိပ်စာသို့သာ ပို့ပါသည်။ ဝင်ရောက်ထားစဉ် သင့်ဆက်တင်စာမျက်နှာမှ အီးမေးလ်လိပ်စာကို ထည့်ခြင်း သို့မဟုတ် ပြောင်းခြင်း ပြုလုပ်နိုင်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Yes. At the end of the “Create your bot” process, the last step (\"Use your Bot\") gives you a passcode. A Bot Creator can share the passcode with those members of their team that would be administering the bot, referred to here as \"Admins.\""
+msgstr "ရပါသည်။ “သင့်ဘော့ကို ဖန်တီးပါ” လုပ်ငန်းစဉ်၏ အဆုံးတွင် နောက်ဆုံးအဆင့် (\"သင့်ဘော့ကို အသုံးပြုပါ\") က လျှို့ဝှက်ကုဒ်တစ်ခု ပေးပါသည်။ ဘော့ဖန်တီးသူ တစ်ဦးသည် ဘော့ကို စီမံခန့်ခွဲမည့် ၎င်း၏အဖွဲ့ဝင်များ (ဤနေရာတွင် \"စီမံသူများ\" ဟု ခေါ်သည်) နှင့် လျှို့ဝှက်ကုဒ်ကို မျှဝေနိုင်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Yes. Tips can be forwarded to members of your team (Admins). An Admin or Bot Creator can also follow up with the person who sent the tip, if they opted in to be contacted. "
+msgstr "ရပါသည်။ သတင်းများကို သင့်အဖွဲ့ဝင်များ (စီမံသူများ) ထံ ထပ်ဆင့်ပို့နိုင်ပါသည်။ သတင်းပေးသူက ဆက်သွယ်ခံရန် သဘောတူထားပါက စီမံသူ သို့မဟုတ် ဘော့ဖန်တီးသူ က ၎င်းထံ နောက်ဆက်တွဲ ဆက်သွယ်နိုင်ပါသည်။ "
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Yes. You will be asked to link a Signal account when creating a Bitpart bot. The Signal account with which you create your bot will be the same number you use to interact with your Bot Users on your Signal app."
+msgstr "လိုအပ်ပါသည်။ Bitpart ဘော့တစ်ခု ဖန်တီးသည့်အခါ Signal အကောင့်တစ်ခုကို ချိတ်ဆက်ရန် တောင်းဆိုပါမည်။ သင့်ဘော့ကို ဖန်တီးသည့် Signal အကောင့်သည် သင့် Signal အက်ပ်တွင် သင့် ဘော့အသုံးပြုသူများနှင့် ဆက်သွယ်ရန် အသုံးပြုမည့် နံပါတ်နှင့် တူညီပါမည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "Yes. Your Bitpart bot will continue to work even if the device that the Signal account your bot is connected to is turned off. We recommend turning on your device at least once every 30 days to make sure that the Signal account running your bot is working. For better responsiveness and management, you may also wish to frequently check the Signal account your bot is connected to."
+msgstr "ရပါသည်။ သင့်ဘော့ ချိတ်ဆက်ထားသော Signal အကောင့်ပါသည့် စက်ကို ပိတ်ထားသော်လည်း သင့် Bitpart ဘော့သည် ဆက်လက်အလုပ်လုပ်ပါမည်။ သင့်ဘော့ကို လည်ပတ်နေသော Signal အကောင့် အလုပ်လုပ်နေကြောင်း သေချာစေရန် အနည်းဆုံး 30 ရက်တစ်ကြိမ် သင့်စက်ကို ဖွင့်ရန် အကြံပြုပါသည်။ ပိုမိုကောင်းမွန်သော တုံ့ပြန်မှုနှင့် စီမံခန့်ခွဲမှုအတွက် သင့်ဘော့ ချိတ်ဆက်ထားသော Signal အကောင့်ကိုလည်း မကြာခဏ စစ်ဆေးလိုပေမည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "You are able to see all bot conversations on the primary device (where you set up the Signal account you use for your bot) and any other linked devices. The conversations are not visible on the Bitpart site. There is no list of users (as Bitpart does not collect or store this information). The best way to see who has interacted with your bot is by checking the Signal account your bot uses on the primary device (i.e. a phone) or any other linked devices."
+msgstr "မူလစက် (သင့်ဘော့အတွက် အသုံးပြုသော Signal အကောင့်ကို သတ်မှတ်ခဲ့သည့်နေရာ) နှင့် အခြားချိတ်ဆက်ထားသော စက်များပေါ်တွင် ဘော့စကားဝိုင်းအားလုံးကို မြင်နိုင်ပါသည်။ စကားဝိုင်းများကို Bitpart ဆိုက်တွင် မမြင်ရပါ။ အသုံးပြုသူစာရင်း မရှိပါ (Bitpart သည် ဤအချက်အလက်ကို မစုဆောင်း မသိမ်းဆည်းသောကြောင့်)။ သင့်ဘော့နှင့် မည်သူ ဆက်သွယ်ခဲ့သည်ကို ကြည့်ရန် အကောင်းဆုံးနည်းလမ်းမှာ မူလစက် (ဆိုလိုသည်မှာ ဖုန်း) သို့မဟုတ် အခြားချိတ်ဆက်ထားသော စက်များပေါ်ရှိ သင့်ဘော့အသုံးပြုသော Signal အကောင့်ကို စစ်ဆေးခြင်း ဖြစ်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "You can delete a bot, and set up a new bot which uses the same number and Signal username. Please be mindful of who you might have already shared the number and Signal username with previously. Please note that when you delete a bot, it deletes all past conversations on the Bitpart server but not on the Signal account and device, unless you do this manually."
+msgstr "ဘော့တစ်ခုကို ဖျက်ပြီး တူညီသော နံပါတ်နှင့် Signal အသုံးပြုသူအမည်ကို အသုံးပြုသည့် ဘော့အသစ်တစ်ခု သတ်မှတ်နိုင်ပါသည်။ ယခင်က နံပါတ်နှင့် Signal အသုံးပြုသူအမည်ကို မည်သူနှင့် မျှဝေခဲ့ပြီးဖြစ်နိုင်သည်ကို သတိထားပါ။ ဘော့တစ်ခုကို ဖျက်သည့်အခါ Bitpart ဆာဗာပေါ်ရှိ ယခင်စကားဝိုင်းအားလုံးကို ဖျက်သော်လည်း သင်ကိုယ်တိုင် မဖျက်ပါက Signal အကောင့်နှင့် စက်ပေါ်တွင်မူ မဖျက်ကြောင်း သတိပြုပါ။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "you can edit your profile"
+msgstr "သင့်ပရိုဖိုင်ကို ပြင်ဆင်နိုင်ပါသည်"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "You cannot see who is subscribed to your broadcast channel in the form of a 'list,' and Bitpart does not collect or store this data. You are able to see all conversations on the primary device (where you set up the Signal account you use for your bot) and any other linked devices."
+msgstr "သင့်ထုတ်လွှင့်ချန်နယ်ကို မည်သူ စာရင်းသွင်းထားသည်ကို 'စာရင်း' ပုံစံဖြင့် မမြင်နိုင်ပါ၊ Bitpart သည် ဤဒေတာကို မစုဆောင်း မသိမ်းဆည်းပါ။ မူလစက် (သင့်ဘော့အတွက် အသုံးပြုသော Signal အကောင့်ကို သတ်မှတ်ခဲ့သည့်နေရာ) နှင့် အခြားချိတ်ဆက်ထားသော စက်များပေါ်တွင် စကားဝိုင်းအားလုံးကို မြင်နိုင်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "You cannot upload a list of contacts to the broadcast bot. Instead, you will have to share the Signal username or phone number to which your bot is connected, and individuals must actively opt in to your broadcast channel. Bitpart is designed this way to better protect your privacy, and that of your channel subscribers."
+msgstr "ထုတ်လွှင့်ဘော့သို့ အဆက်အသွယ်စာရင်းကို အပ်လုဒ်လုပ်၍ မရပါ။ ၎င်းအစား သင့်ဘော့ ချိတ်ဆက်ထားသော Signal အသုံးပြုသူအမည် သို့မဟုတ် ဖုန်းနံပါတ်ကို မျှဝေရမည်ဖြစ်ပြီး လူတစ်ဦးချင်းက သင့်ထုတ်လွှင့်ချန်နယ်သို့ ကိုယ်တိုင် စာရင်းသွင်းရပါမည်။ သင်နှင့် သင့်ချန်နယ်စာရင်းသွင်းသူများ၏ ကိုယ်ရေးအချက်အလက်ကို ပိုမိုကာကွယ်ရန် Bitpart ကို ဤသို့ ဒီဇိုင်းထုတ်ထားပါသည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "You have a range of rights over your data, which include the following:"
+msgstr "သင့်ဒေတာအပေါ် သင့်တွင် အခွင့်အရေးအမျိုးမျိုး ရှိပြီး အောက်ပါတို့ ပါဝင်ပါသည်-"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "You have the right of access to your information."
+msgstr "သင့်အချက်အလက်များကို ကြည့်ရှုပိုင်ခွင့် ရှိပါသည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "You have the right to ask for rectification and/or deletion of your information."
+msgstr "သင့်အချက်အလက်များကို ပြင်ဆင်ရန် နှင့်/သို့မဟုတ် ဖျက်ရန် တောင်းဆိုပိုင်ခွင့် ရှိပါသည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "You have the right to have the processing of your personal data restricted."
+msgstr "သင့်ကိုယ်ရေးအချက်အလက် စီမံဆောင်ရွက်မှုကို ကန့်သတ်စေပိုင်ခွင့် ရှိပါသည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "You have the right to object to the processing of your personal data."
+msgstr "သင့်ကိုယ်ရေးအချက်အလက် စီမံဆောင်ရွက်မှုကို ကန့်ကွက်ပိုင်ခွင့် ရှိပါသည်။"
+
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "You need to create an account in order to use Bitpart. We ask you for username and password, with the option to add an email. You can delete chatbots you have created in the dashboard of your account, and delete your account at any time by emailing us (<0>contact@bitp.art</0>)."
+msgstr "Bitpart ကို အသုံးပြုရန် အကောင့်တစ်ခု ဖန်တီးရန် လိုအပ်ပါသည်။ အသုံးပြုသူအမည်နှင့် စကားဝှက်ကို တောင်းပြီး အီးမေးလ် ထည့်ရန် ရွေးချယ်နိုင်ပါသည်။ သင်ဖန်တီးထားသော ချက်ဘော့များကို သင့်အကောင့်၏ dashboard တွင် ဖျက်နိုင်ပြီး ကျွန်ုပ်တို့ထံ အီးမေးလ်ပို့ခြင်းဖြင့် (<0>contact@bitp.art</0>) သင့်အကောင့်ကို အချိန်မရွေး ဖျက်နိုင်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "You should receive a confirmation from the bot."
+msgstr "ဘော့ထံမှ အတည်ပြုချက်တစ်ခု လက်ခံရရှိသင့်ပါသည်။"
+
+#: app/[locale]/faq/page.js
+#, fuzzy
+msgid "your dashboard"
+msgstr "သင့် dashboard"
+
+#: app/[locale]/tou-and-privacy/page.js
+#: app/[locale]/tou-and-privacy/page.js
+#, fuzzy
+msgid "Your Data Rights"
+msgstr "သင့်ဒေတာအခွင့်အရေးများ"
